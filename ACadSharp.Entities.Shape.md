@@ -12,9 +12,15 @@ Represents a <see cref="T:ACadSharp.Entities.Shape" /> entity.
 | Thickness | Thickness | 
 | InsertionPoint | Insertion point (in WCS) | 
 | Size | Size | 
-| Name | Shape name | 
+| ShapeStyle | Shape name | 
 | Rotation | Rotation angle | 
 | RelativeXScale | Relative X scale factor | 
 | ObliqueAngle | Oblique angle | 
 | Normal | Extrusion direction | 
+
+## Methods
+
+| Name | Summary | 
+| :- | :- | 
+| Clone |  | 
 

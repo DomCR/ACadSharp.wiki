@@ -5,6 +5,7 @@
 | Name | Summary | 
 | :- | :- | 
 | [GroupCollection](ACadSharp.Objects.Collections.GroupCollection) |  | 
+| [ImageDefinitionCollection](ACadSharp.Objects.Collections.ImageDefinitionCollection) |  | 
 | [LayoutCollection](ACadSharp.Objects.Collections.LayoutCollection) |  | 
 | [MLeaderStyleCollection](ACadSharp.Objects.Collections.MLeaderStyleCollection) |  | 
 | [MLineStyleCollection](ACadSharp.Objects.Collections.MLineStyleCollection) |  | 

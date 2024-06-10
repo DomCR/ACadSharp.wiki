@@ -14,6 +14,8 @@
 | [FaceLightingQualityType](ACadSharp.Objects.FaceLightingQualityType) |  | 
 | [FaceModifierType](ACadSharp.Objects.FaceModifierType) |  | 
 | [Group](ACadSharp.Objects.Group) | Represents a <see cref="T:ACadSharp.Objects.Group" /> object. | 
+| [ImageDefinition](ACadSharp.Objects.ImageDefinition) | Represents a <see cref="T:ACadSharp.Objects.ImageDefinition" /> object. | 
+| [ImageDefinitionReactor](ACadSharp.Objects.ImageDefinitionReactor) | Represents a <see cref="T:ACadSharp.Objects.ImageDefinitionReactor" /> object. | 
 | [Layout](ACadSharp.Objects.Layout) | Represents a <see cref="T:ACadSharp.Objects.Layout" /> object | 
 | [LayoutFlags](ACadSharp.Objects.LayoutFlags) | Layout flags | 
 | [LeaderContentType](ACadSharp.Objects.LeaderContentType) |  | 
@@ -34,6 +36,7 @@ object, that are embedded into the MultiLeader entity. |
 | [PlotRotation](ACadSharp.Objects.PlotRotation) | Plot rotation | 
 | [PlotSettings](ACadSharp.Objects.PlotSettings) | Represents a <see cref="T:ACadSharp.Objects.PlotSettings" /> object | 
 | [PlotType](ACadSharp.Objects.PlotType) | Defines the portion of paper space to output to the media | 
+| [ResolutionUnit](ACadSharp.Objects.ResolutionUnit) | Resolution units for images. | 
 | [Scale](ACadSharp.Objects.Scale) | Represents a <see cref="T:ACadSharp.Objects.Scale" /> object | 
 | [ScaledType](ACadSharp.Objects.ScaledType) |  | 
 | [ShadePlotMode](ACadSharp.Objects.ShadePlotMode) | Defines the shade plot mode | 

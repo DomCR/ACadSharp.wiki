@@ -109,7 +109,9 @@ C# library to read/write cad files like dxf/dwg.
 | [BackgroundFillFlags](ACadSharp.Entities.BackgroundFillFlags) | Represents a background fill flags | 
 | [BlockContentConnectionType](ACadSharp.Entities.BlockContentConnectionType) |  | 
 | [BoundaryPathFlags](ACadSharp.Entities.BoundaryPathFlags) | Defines the boundary path type of the hatch. | 
+| [CadImageBase](ACadSharp.Entities.CadImageBase) |  | 
 | [Circle](ACadSharp.Entities.Circle) | Represents a <see cref="T:ACadSharp.Entities.Circle" /> entity. | 
+| [ClipMode](ACadSharp.Entities.ClipMode) | Represents the clip mode. | 
 | [ClipType](ACadSharp.Entities.ClipType) | Clipping boundary type | 
 | [ColumnType](ACadSharp.Entities.ColumnType) | Represents the type of columns. | 
 | [Dimension](ACadSharp.Entities.Dimension) | Represents a <see cref="T:ACadSharp.Entities.Dimension" /> entity. | 
@@ -160,6 +162,7 @@ C# library to read/write cad files like dxf/dwg.
 | [Polyline2D](ACadSharp.Entities.Polyline2D) | Represents a <see cref="T:ACadSharp.Entities.Polyline2D" /> entity. | 
 | [Polyline3D](ACadSharp.Entities.Polyline3D) | Represents a <see cref="T:ACadSharp.Entities.Polyline3D" /> entity. | 
 | [PolylineFlags](ACadSharp.Entities.PolylineFlags) | Defines the polyline flags. | 
+| [RasterImage](ACadSharp.Entities.RasterImage) | Represents a <see cref="T:ACadSharp.Entities.RasterImage" /> entity. | 
 | [Ray](ACadSharp.Entities.Ray) | Represents a <see cref="T:ACadSharp.Entities.Ray" /> entity. | 
 | [Seqend](ACadSharp.Entities.Seqend) | Represents a <see cref="T:ACadSharp.Entities.Seqend" /> entity | 
 | [ShadowMode](ACadSharp.Entities.ShadowMode) |  | 
@@ -244,15 +247,6 @@ C# library to read/write cad files like dxf/dwg.
 | [NotificationType](ACadSharp.IO.NotificationType) |  | 
 
 
-## [ACadSharp.IO.DWG Namespace](ACadSharp.IO.DWG)
-
-### Classes
-
-| Name | Summary | 
-| :- | :- | 
-| [DwgLocalSectionMap](ACadSharp.IO.DWG.DwgLocalSectionMap) |  | 
-
-
 ## [ACadSharp.Objects Namespace](ACadSharp.Objects)
 
 ### Classes
@@ -269,6 +263,8 @@ C# library to read/write cad files like dxf/dwg.
 | [FaceLightingQualityType](ACadSharp.Objects.FaceLightingQualityType) |  | 
 | [FaceModifierType](ACadSharp.Objects.FaceModifierType) |  | 
 | [Group](ACadSharp.Objects.Group) | Represents a <see cref="T:ACadSharp.Objects.Group" /> object. | 
+| [ImageDefinition](ACadSharp.Objects.ImageDefinition) | Represents a <see cref="T:ACadSharp.Objects.ImageDefinition" /> object. | 
+| [ImageDefinitionReactor](ACadSharp.Objects.ImageDefinitionReactor) | Represents a <see cref="T:ACadSharp.Objects.ImageDefinitionReactor" /> object. | 
 | [Layout](ACadSharp.Objects.Layout) | Represents a <see cref="T:ACadSharp.Objects.Layout" /> object | 
 | [LayoutFlags](ACadSharp.Objects.LayoutFlags) | Layout flags | 
 | [LeaderContentType](ACadSharp.Objects.LeaderContentType) |  | 
@@ -289,6 +285,7 @@ object, that are embedded into the MultiLeader entity. |
 | [PlotRotation](ACadSharp.Objects.PlotRotation) | Plot rotation | 
 | [PlotSettings](ACadSharp.Objects.PlotSettings) | Represents a <see cref="T:ACadSharp.Objects.PlotSettings" /> object | 
 | [PlotType](ACadSharp.Objects.PlotType) | Defines the portion of paper space to output to the media | 
+| [ResolutionUnit](ACadSharp.Objects.ResolutionUnit) | Resolution units for images. | 
 | [Scale](ACadSharp.Objects.Scale) | Represents a <see cref="T:ACadSharp.Objects.Scale" /> object | 
 | [ScaledType](ACadSharp.Objects.ScaledType) |  | 
 | [ShadePlotMode](ACadSharp.Objects.ShadePlotMode) | Defines the shade plot mode | 
@@ -305,6 +302,7 @@ object, that are embedded into the MultiLeader entity. |
 | Name | Summary | 
 | :- | :- | 
 | [GroupCollection](ACadSharp.Objects.Collections.GroupCollection) |  | 
+| [ImageDefinitionCollection](ACadSharp.Objects.Collections.ImageDefinitionCollection) |  | 
 | [LayoutCollection](ACadSharp.Objects.Collections.LayoutCollection) |  | 
 | [MLeaderStyleCollection](ACadSharp.Objects.Collections.MLeaderStyleCollection) |  | 
 | [MLineStyleCollection](ACadSharp.Objects.Collections.MLineStyleCollection) |  | 
@@ -386,7 +384,7 @@ object, that are embedded into the MultiLeader entity. |
 
 | Name | Summary | 
 | :- | :- | 
-| [BoundingBox](CSMath.BoundingBox) | Bounding box representation aligned to XYZ axis | 
+| [BoundingBox](CSMath.BoundingBox) | Bounding box representation aligned to XYZ axis. | 
 | [IVector](CSMath.IVector) |  | 
 | [MathUtils](CSMath.MathUtils) |  | 
 | [Matrix4](CSMath.Matrix4) | 4x4 Matrix | 

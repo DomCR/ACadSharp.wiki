@@ -14,7 +14,9 @@
 | [BackgroundFillFlags](ACadSharp.Entities.BackgroundFillFlags) | Represents a background fill flags | 
 | [BlockContentConnectionType](ACadSharp.Entities.BlockContentConnectionType) |  | 
 | [BoundaryPathFlags](ACadSharp.Entities.BoundaryPathFlags) | Defines the boundary path type of the hatch. | 
+| [CadImageBase](ACadSharp.Entities.CadImageBase) |  | 
 | [Circle](ACadSharp.Entities.Circle) | Represents a <see cref="T:ACadSharp.Entities.Circle" /> entity. | 
+| [ClipMode](ACadSharp.Entities.ClipMode) | Represents the clip mode. | 
 | [ClipType](ACadSharp.Entities.ClipType) | Clipping boundary type | 
 | [ColumnType](ACadSharp.Entities.ColumnType) | Represents the type of columns. | 
 | [Dimension](ACadSharp.Entities.Dimension) | Represents a <see cref="T:ACadSharp.Entities.Dimension" /> entity. | 
@@ -65,6 +67,7 @@
 | [Polyline2D](ACadSharp.Entities.Polyline2D) | Represents a <see cref="T:ACadSharp.Entities.Polyline2D" /> entity. | 
 | [Polyline3D](ACadSharp.Entities.Polyline3D) | Represents a <see cref="T:ACadSharp.Entities.Polyline3D" /> entity. | 
 | [PolylineFlags](ACadSharp.Entities.PolylineFlags) | Defines the polyline flags. | 
+| [RasterImage](ACadSharp.Entities.RasterImage) | Represents a <see cref="T:ACadSharp.Entities.RasterImage" /> entity. | 
 | [Ray](ACadSharp.Entities.Ray) | Represents a <see cref="T:ACadSharp.Entities.Ray" /> entity. | 
 | [Seqend](ACadSharp.Entities.Seqend) | Represents a <see cref="T:ACadSharp.Entities.Seqend" /> entity | 
 | [ShadowMode](ACadSharp.Entities.ShadowMode) |  | 

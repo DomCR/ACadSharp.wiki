@@ -6,7 +6,6 @@
 - [ACadSharp.Exceptions](ACadSharp.Exceptions)
 - [ACadSharp.Header](ACadSharp.Header)
 - [ACadSharp.IO](ACadSharp.IO)
-- [ACadSharp.IO.DWG](ACadSharp.IO.DWG)
 - [ACadSharp.Objects](ACadSharp.Objects)
 - [ACadSharp.Objects.Collections](ACadSharp.Objects.Collections)
 - [ACadSharp.Tables](ACadSharp.Tables)

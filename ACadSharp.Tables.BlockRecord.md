@@ -19,8 +19,9 @@ Represents a <see cref="T:ACadSharp.Tables.BlockRecord" /> entry
 | HasAttributes | Flag indicating if the Block has Attributes attached | 
 | Viewports | Viewports attached to this block | 
 | Entities | Entities owned by this block | 
-| BlockEntity |  | 
-| BlockEnd |  | 
+| SortEntitiesTable | Sort entities table for this block record. | 
+| BlockEntity | Block entity for this record | 
+| BlockEnd | End block entity for this Block record. | 
 
 ## Methods
 

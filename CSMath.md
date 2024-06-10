@@ -4,7 +4,7 @@
 
 | Name | Summary | 
 | :- | :- | 
-| [BoundingBox](CSMath.BoundingBox) | Bounding box representation aligned to XYZ axis | 
+| [BoundingBox](CSMath.BoundingBox) | Bounding box representation aligned to XYZ axis. | 
 | [IVector](CSMath.IVector) |  | 
 | [MathUtils](CSMath.MathUtils) |  | 
 | [Matrix4](CSMath.Matrix4) | 4x4 Matrix | 

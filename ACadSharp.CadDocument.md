@@ -23,6 +23,7 @@ A CAD drawing
 | Groups | The collection of all groups in the drawing.  | 
 | Scales | The collection of all scales in the drawing.  | 
 | MLineStyles | The collection of all Multi line styles in the drawing.  | 
+| ImageDefinitions |  | 
 | MLeaderStyles | The collection of all Multi leader styles in the drawing.  | 
 | RootDictionary | Root dictionary of the document | 
 | Entities | Collection with all the entities in the drawing | 
