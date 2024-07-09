@@ -9,6 +9,7 @@ Represents a <see cref="T:ACadSharp.Tables.TextStyle" /> entry
 | ObjectType |  | 
 | ObjectName |  | 
 | SubclassMarker |  | 
+| Name |  | 
 | Flags | Style state flags. | 
 | Filename | Primary font file name. | 
 | BigFontFilename | Bigfont file name, blank if none. | 

@@ -16,4 +16,5 @@ Represents a <see cref="T:ACadSharp.Entities.PolyfaceMesh" /> entity.
 | Name | Summary | 
 | :- | :- | 
 | Explode |  | 
+| Clone |  | 
 

@@ -37,5 +37,6 @@ A CAD drawing
 | GetCadObject | Gets an object in the document by it's handle | 
 | GetCadObject | Gets an object in the document by it's handle | 
 | TryGetCadObject | Gets an object in the document by it's handle | 
+| CreateDefaults |  | 
 | UpdateCollections | Updates the collections in the document and link them to it's dictionary | 
 

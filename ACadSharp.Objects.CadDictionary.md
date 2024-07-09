@@ -20,7 +20,10 @@ Represents a <see cref="T:ACadSharp.Objects.CadDictionary" /> object.
 | Name | Summary | 
 | :- | :- | 
 | Add | Add a <see cref="T:ACadSharp.Objects.NonGraphicalObject" /> to the collection, this method triggers <see cref="E:ACadSharp.Objects.CadDictionary.OnAdd" /> | 
-| Remove | Removes a <see cref="T:ACadSharp.CadObject" /> from the collection, this method triggers <see cref="E:ACadSharp.Objects.CadDictionary.OnRemove" /> | 
+| Add | Add a <see cref="T:ACadSharp.Objects.NonGraphicalObject" /> to the collection, this method triggers <see cref="E:ACadSharp.Objects.CadDictionary.OnAdd" /> | 
+| TryAdd | Tries to add the <see cref="T:ACadSharp.Objects.NonGraphicalObject" /> entry if the key doesn't exits. | 
+| TryAdd | Tries to add the <see cref="T:ACadSharp.Objects.NonGraphicalObject" /> entry using the name as key. | 
+| Remove | Removes a <see cref="T:ACadSharp.Objects.NonGraphicalObject" /> from the collection, this method triggers <see cref="E:ACadSharp.Objects.CadDictionary.OnRemove" /> | 
 | GetEntry | Gets the value associated with the specific key | 
 | TryGetEntry | Gets the value associated with the specific key | 
 | GetEnumerator |  | 

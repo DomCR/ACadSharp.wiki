@@ -1,6 +1,6 @@
 # ACadSharp
 
-ACadSharp 2.3.1.0 Library
+ACadSharp 2.3.2.0 Library
 
 C# library to read/write cad files like dxf/dwg.
 
@@ -198,6 +198,7 @@ C# library to read/write cad files like dxf/dwg.
 
 | Name | Summary | 
 | :- | :- | 
+| [CadNotSupportedException](ACadSharp.Exceptions.CadNotSupportedException) |  | 
 | [DwgException](ACadSharp.Exceptions.DwgException) |  | 
 | [DwgNotSupportedException](ACadSharp.Exceptions.DwgNotSupportedException) |  | 
 | [DxfException](ACadSharp.Exceptions.DxfException) |  | 

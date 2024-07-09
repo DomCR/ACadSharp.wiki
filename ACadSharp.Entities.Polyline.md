@@ -22,4 +22,5 @@ Represents a <see cref="T:ACadSharp.Entities.Polyline" /> entity
 | Name | Summary | 
 | :- | :- | 
 | Explode |  | 
+| Clone |  | 
 
