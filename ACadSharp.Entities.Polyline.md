@@ -2,25 +2,35 @@
 
 Represents a <see cref="T:ACadSharp.Entities.Polyline" /> entity
 
+## Definition
+
+**Namespace:** [ACadSharp.Entities](ACadSharp.Entities)
+
+**C#**
+
+```C#
+public abstractclass Polyline
+```
+
 ## Properties
 
-| Name | Summary | 
-| :- | :- | 
-| ObjectName |  | 
-| Elevation |  | 
-| Thickness |  | 
-| Normal |  | 
-| Flags | Polyline flags | 
-| StartWidth | Start width | 
-| EndWidth | End width | 
-| SmoothSurface | Curves and smooth surface type | 
-| Vertices | Vertices that form this polyline. | 
-| IsClosed |  | 
+| Returns | Name | Summary | 
+| :-: | :- | :- | 
+| `Double` | [Elevation](ACadSharp.Entities.Polyline.Elevation) | The current elevation of the object. | 
+| `Double` | [EndWidth](ACadSharp.Entities.Polyline.EndWidth) | End width | 
+| `PolylineFlags` | [Flags](ACadSharp.Entities.Polyline.Flags) | Polyline flags | 
+| `Boolean` | [IsClosed](ACadSharp.Entities.Polyline.IsClosed) | Indicates that the polyline is closed | 
+| `XYZ` | [Normal](ACadSharp.Entities.Polyline.Normal) | Specifies the three-dimensional normal unit vector for the object. | 
+| `String` | [ObjectName](ACadSharp.Entities.Polyline.ObjectName) |  | 
+| `SmoothSurfaceType` | [SmoothSurface](ACadSharp.Entities.Polyline.SmoothSurface) | Curves and smooth surface type | 
+| `Double` | [StartWidth](ACadSharp.Entities.Polyline.StartWidth) | Start width | 
+| `Double` | [Thickness](ACadSharp.Entities.Polyline.Thickness) | Specifies the distance a 2D object is extruded above or below its elevation. | 
+| `SeqendCollection`1` | [Vertices](ACadSharp.Entities.Polyline.Vertices) | Vertices that form this polyline. | 
 
 ## Methods
 
-| Name | Summary | 
-| :- | :- | 
-| Explode |  | 
-| Clone |  | 
+| Returns | Name | Summary | 
+| :-: | :- | :- | 
+| `CadObject` | [Clone](ACadSharp.Entities.Polyline.Clone) |  | 
+| `IEnumerable`1` | [Explode](ACadSharp.Entities.Polyline.Explode) |  | 
 

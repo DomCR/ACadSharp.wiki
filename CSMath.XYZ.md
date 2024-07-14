@@ -2,23 +2,33 @@
 
 
 
+## Definition
+
+**Namespace:** [CSMath](CSMath)
+
+**C#**
+
+```C#
+public sealedstruct XYZ
+```
+
 ## Properties
 
-| Name | Summary | 
-| :- | :- | 
-| X | Specifies the X-value of the vector component | 
-| Y | Specifies the Y-value of the vector component | 
-| Z | Specifies the Z-value of the vector component | 
-| Dimension |  | 
-| Item |  | 
+| Returns | Name | Summary | 
+| :-: | :- | :- | 
+| `UInt32` | [Dimension](CSMath.XYZ.Dimension) | Get the dimension of the <see cref="T:CSMath.IVector" />. | 
+| `Double` | [Item](CSMath.XYZ.Item(System.Int32)) | Value of the coordinate at the specified index. | 
+| `Double` | [X](CSMath.XYZ.X) | Specifies the X-value of the vector component | 
+| `Double` | [Y](CSMath.XYZ.Y) | Specifies the Y-value of the vector component | 
+| `Double` | [Z](CSMath.XYZ.Z) | Specifies the Z-value of the vector component | 
 
 ## Methods
 
-| Name | Summary | 
-| :- | :- | 
-| Equals |  | 
-| Equals | Indicates whether this instance and a specified object are equal with in a specific precison. | 
-| Equals |  | 
-| GetHashCode |  | 
-| ToString |  | 
+| Returns | Name | Summary | 
+| :-: | :- | :- | 
+| `Boolean` | [Equals(CSMath.XYZ, System.Int32)](CSMath.XYZ.Equals(CSMath.XYZ,_System.Int32)) | Indicates whether this instance and a specified object are equal with in a specific precison. | 
+| `Boolean` | [Equals(CSMath.XYZ)](CSMath.XYZ.Equals(CSMath.XYZ)) |  | 
+| `Boolean` | [Equals(System.Object)](CSMath.XYZ.Equals(System.Object)) |  | 
+| `Int32` | [GetHashCode](CSMath.XYZ.GetHashCode) |  | 
+| `String` | [ToString](CSMath.XYZ.ToString) |  | 
 

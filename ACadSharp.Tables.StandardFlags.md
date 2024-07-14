@@ -2,3 +2,14 @@
 
 Standard flags for tables
 
+## Definition
+
+**Namespace:** [ACadSharp.Tables](ACadSharp.Tables)
+
+**C#**
+
+```C#
+[Flags]
+public sealedenum StandardFlags
+```
+

@@ -2,24 +2,39 @@
 
 Represents a <see cref="T:ACadSharp.Entities.LwPolyline" /> entity
 
+## Remarks
+
+Object name <see cref="F:ACadSharp.DxfFileToken.EntityLwPolyline" /> <br />
+Dxf class name <see cref="F:ACadSharp.DxfSubclassMarker.LwPolyline" />
+
+## Definition
+
+**Namespace:** [ACadSharp.Entities](ACadSharp.Entities)
+
+**C#**
+
+```C#
+public class LwPolyline
+```
+
 ## Properties
 
-| Name | Summary | 
-| :- | :- | 
-| ObjectType |  | 
-| ObjectName |  | 
-| SubclassMarker |  | 
-| Flags | Polyline flags | 
-| ConstantWidth | Constant width | 
-| Elevation | The current elevation of the object. | 
-| Thickness | Specifies the distance a 2D object is extruded above or below its elevation. | 
-| Normal | Specifies the three-dimensional normal unit vector for the object. | 
-| Vertices | Vertices that form this LwPolyline | 
-| IsClosed |  | 
+| Returns | Name | Summary | 
+| :-: | :- | :- | 
+| `Double` | [ConstantWidth](ACadSharp.Entities.LwPolyline.ConstantWidth) | Constant width | 
+| `Double` | [Elevation](ACadSharp.Entities.LwPolyline.Elevation) | The current elevation of the object. | 
+| `LwPolylineFlags` | [Flags](ACadSharp.Entities.LwPolyline.Flags) | Polyline flags | 
+| `Boolean` | [IsClosed](ACadSharp.Entities.LwPolyline.IsClosed) | Indicates that the polyline is closed | 
+| `XYZ` | [Normal](ACadSharp.Entities.LwPolyline.Normal) | Specifies the three-dimensional normal unit vector for the object. | 
+| `String` | [ObjectName](ACadSharp.Entities.LwPolyline.ObjectName) |  | 
+| `ObjectType` | [ObjectType](ACadSharp.Entities.LwPolyline.ObjectType) |  | 
+| `String` | [SubclassMarker](ACadSharp.Entities.LwPolyline.SubclassMarker) |  | 
+| `Double` | [Thickness](ACadSharp.Entities.LwPolyline.Thickness) | Specifies the distance a 2D object is extruded above or below its elevation. | 
+| `List`1` | [Vertices](ACadSharp.Entities.LwPolyline.Vertices) | Vertices that form this LwPolyline | 
 
 ## Methods
 
-| Name | Summary | 
-| :- | :- | 
-| Explode |  | 
+| Returns | Name | Summary | 
+| :-: | :- | :- | 
+| `IEnumerable`1` | [Explode](ACadSharp.Entities.LwPolyline.Explode) |  | 
 

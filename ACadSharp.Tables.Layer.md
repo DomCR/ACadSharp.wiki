@@ -2,25 +2,40 @@
 
 Represents a <see cref="T:ACadSharp.Tables.Layer" /> entry
 
+## Remarks
+
+Object name <see cref="F:ACadSharp.DxfFileToken.TableLayer" /> <br />
+Dxf class name <see cref="F:ACadSharp.DxfSubclassMarker.Layer" />
+
+## Definition
+
+**Namespace:** [ACadSharp.Tables](ACadSharp.Tables)
+
+**C#**
+
+```C#
+public class Layer
+```
+
 ## Properties
 
-| Name | Summary | 
-| :- | :- | 
-| ObjectType |  | 
-| ObjectName |  | 
-| SubclassMarker |  | 
-| Flags | Layer state flags. | 
-| Color | Color | 
-| LineType | The linetype of an object. The default linetype is the linetype of the layer (ByLayer). | 
-| PlotFlag | Specifies if the layer is plottable. | 
-| LineWeight | Specifies the lineweight of an individual object or the default lineweight for the drawing. | 
-| PlotStyleName | PlotStyleName object | 
-| Material | Hard-pointer ID/handle to Material object | 
-| IsOn | Indicates if the Layer is visible in the model | 
+| Returns | Name | Summary | 
+| :-: | :- | :- | 
+| `Color` | [Color](ACadSharp.Tables.Layer.Color) | Color | 
+| `LayerFlags` | [Flags](ACadSharp.Tables.Layer.Flags) | Layer state flags. | 
+| `Boolean` | [IsOn](ACadSharp.Tables.Layer.IsOn) | Indicates if the Layer is visible in the model | 
+| `LineType` | [LineType](ACadSharp.Tables.Layer.LineType) | The linetype of an object. The default linetype is the linetype of the layer (ByLayer). | 
+| `LineweightType` | [LineWeight](ACadSharp.Tables.Layer.LineWeight) | Specifies the lineweight of an individual object or the default lineweight for the drawing. | 
+| `Material` | [Material](ACadSharp.Tables.Layer.Material) | Hard-pointer ID/handle to Material object | 
+| `String` | [ObjectName](ACadSharp.Tables.Layer.ObjectName) |  | 
+| `ObjectType` | [ObjectType](ACadSharp.Tables.Layer.ObjectType) |  | 
+| `Boolean` | [PlotFlag](ACadSharp.Tables.Layer.PlotFlag) | Specifies if the layer is plottable. | 
+| `UInt64` | [PlotStyleName](ACadSharp.Tables.Layer.PlotStyleName) | PlotStyleName object | 
+| `String` | [SubclassMarker](ACadSharp.Tables.Layer.SubclassMarker) |  | 
 
 ## Methods
 
-| Name | Summary | 
-| :- | :- | 
-| Clone |  | 
+| Returns | Name | Summary | 
+| :-: | :- | :- | 
+| `CadObject` | [Clone](ACadSharp.Tables.Layer.Clone) |  | 
 

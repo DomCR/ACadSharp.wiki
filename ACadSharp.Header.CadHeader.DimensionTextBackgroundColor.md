@@ -1,0 +1,22 @@
+# DimensionTextBackgroundColor Property
+
+Undocumented
+
+## Remarks
+
+System variable DIMTFILLCLR
+
+## Definition
+
+**Namespace:** [ACadSharp.Header.CadHeader](ACadSharp.Header.CadHeader)
+
+**C#**
+
+```C#
+public Color DimensionTextBackgroundColor { get; set; }
+```
+
+### Property Value
+
+Color
+

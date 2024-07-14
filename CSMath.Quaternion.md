@@ -2,21 +2,31 @@
 
 Four dimensional vector which is used to efficiently rotate an object about the (x,y,z) vector by the angle theta, where w = cos(theta/2).
 
+## Definition
+
+**Namespace:** [CSMath](CSMath)
+
+**C#**
+
+```C#
+public sealedstruct Quaternion
+```
+
 ## Properties
 
-| Name | Summary | 
-| :- | :- | 
-| X | Specifies the X-value of the vector component of the Quaternion. | 
-| Y | Specifies the Y-value of the vector component of the Quaternion. | 
-| Z | Specifies the Z-value of the vector component of the Quaternion. | 
-| W | Specifies the rotation component of the Quaternion. | 
+| Returns | Name | Summary | 
+| :-: | :- | :- | 
+| `Double` | [W](CSMath.Quaternion.W) | Specifies the rotation component of the Quaternion. | 
+| `Double` | [X](CSMath.Quaternion.X) | Specifies the X-value of the vector component of the Quaternion. | 
+| `Double` | [Y](CSMath.Quaternion.Y) | Specifies the Y-value of the vector component of the Quaternion. | 
+| `Double` | [Z](CSMath.Quaternion.Z) | Specifies the Z-value of the vector component of the Quaternion. | 
 
 ## Methods
 
-| Name | Summary | 
-| :- | :- | 
-| ToMatrix | Create a rotation matrix | 
-| ToString |  | 
-| Equals |  | 
-| Equals | Indicates whether the current object is equal to another object of the same type. | 
+| Returns | Name | Summary | 
+| :-: | :- | :- | 
+| `Boolean` | [Equals(CSMath.Quaternion, System.Int32)](CSMath.Quaternion.Equals(CSMath.Quaternion,_System.Int32)) | Indicates whether the current object is equal to another object of the same type. | 
+| `Boolean` | [Equals(CSMath.Quaternion)](CSMath.Quaternion.Equals(CSMath.Quaternion)) |  | 
+| `Matrix4` | [ToMatrix](CSMath.Quaternion.ToMatrix) | Create a rotation matrix | 
+| `String` | [ToString](CSMath.Quaternion.ToString) |  | 
 

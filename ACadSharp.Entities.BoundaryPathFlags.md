@@ -2,3 +2,18 @@
 
 Defines the boundary path type of the hatch.
 
+## Remarks
+
+Bit flag.
+
+## Definition
+
+**Namespace:** [ACadSharp.Entities](ACadSharp.Entities)
+
+**C#**
+
+```C#
+[Flags]
+public sealedenum BoundaryPathFlags
+```
+

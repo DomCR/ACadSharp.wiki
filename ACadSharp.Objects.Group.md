@@ -2,15 +2,30 @@
 
 Represents a <see cref="T:ACadSharp.Objects.Group" /> object.
 
+## Remarks
+
+Object name <see cref="F:ACadSharp.DxfFileToken.TableGroup" /> <br />
+Dxf class name <see cref="F:ACadSharp.DxfSubclassMarker.Group" />
+
+## Definition
+
+**Namespace:** [ACadSharp.Objects](ACadSharp.Objects)
+
+**C#**
+
+```C#
+public class Group
+```
+
 ## Properties
 
-| Name | Summary | 
-| :- | :- | 
-| ObjectType |  | 
-| ObjectName |  | 
-| SubclassMarker |  | 
-| Description | Group description | 
-| IsUnnamed | If the group has an automatic generated name | 
-| Selectable | If the group is selectable | 
-| Entities | Entities in this group | 
+| Returns | Name | Summary | 
+| :-: | :- | :- | 
+| `String` | [Description](ACadSharp.Objects.Group.Description) | Group description | 
+| `Dictionary`2` | [Entities](ACadSharp.Objects.Group.Entities) | Entities in this group | 
+| `Boolean` | [IsUnnamed](ACadSharp.Objects.Group.IsUnnamed) | If the group has an automatic generated name | 
+| `String` | [ObjectName](ACadSharp.Objects.Group.ObjectName) |  | 
+| `ObjectType` | [ObjectType](ACadSharp.Objects.Group.ObjectType) |  | 
+| `Boolean` | [Selectable](ACadSharp.Objects.Group.Selectable) | If the group is selectable | 
+| `String` | [SubclassMarker](ACadSharp.Objects.Group.SubclassMarker) |  | 
 

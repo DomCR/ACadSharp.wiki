@@ -2,54 +2,69 @@
 
 Represents a <see cref="T:ACadSharp.Entities.Viewport" /> entity.
 
+## Remarks
+
+Object name <see cref="F:ACadSharp.DxfFileToken.EntityViewport" /> <br />
+Dxf class name <see cref="F:ACadSharp.DxfSubclassMarker.Viewport" />
+
+## Definition
+
+**Namespace:** [ACadSharp.Entities](ACadSharp.Entities)
+
+**C#**
+
+```C#
+public class Viewport
+```
+
 ## Properties
 
-| Name | Summary | 
-| :- | :- | 
-| ObjectType |  | 
-| ObjectName |  | 
-| SubclassMarker |  | 
-| Center | Center point(in WCS) | 
-| Width | Width in paper space units | 
-| Height | Height in paper space units | 
-| Id | Viewport ID | 
-| ViewCenter | View center point(in DCS) | 
-| SnapBase | Snap base point | 
-| SnapSpacing | Snap spacing | 
-| GridSpacing | Grid spacing | 
-| ViewDirection | View direction vector(in WCS) | 
-| ViewTarget | View target point(in WCS) | 
-| LensLength | Perspective lens length | 
-| FrontClipPlane | Front clip plane Z value | 
-| BackClipPlane | Back clip plane Z value | 
-| ViewHeight | View height(in model space units) | 
-| SnapAngle | Snap angle | 
-| TwistAngle | View twist angle | 
-| CircleZoomPercent | Circle zoom percent | 
-| FrozenLayers | Frozen layer object ID/handle(multiple entries may exist) | 
-| Status | Viewport status. | 
-| Boundary | Hard-pointer ID/handle to entity that serves as the viewport's clipping boundary (only present if viewport is non-rectangular) | 
-| StyleSheetName | Plot style sheet name assigned to this viewport | 
-| RenderMode | Render mode | 
-| UcsPerViewport | UCS per viewport flag | 
-| DisplayUcsIcon | Display UCS icon at UCS origin flag | 
-| UcsOrigin | UCS origin | 
-| UcsXAxis | UCS X-axis | 
-| UcsYAxis | UCS Y-axis | 
-| UcsOrthographicType | Orthographic type of UCS | 
-| Elevation | Viewport elevation | 
-| ShadePlotMode | Orthographic type of UCS | 
-| MajorGridLineFrequency | Frequency of major grid lines compared to minor grid lines | 
-| VisualStyle | Visual style | 
-| UseDefaultLighting | Default lighting flag.On when no user lights are specified. | 
-| DefaultLightingType | Default lighting type. | 
-| Brightness | View brightness | 
-| Constrast | View contrast | 
-| AmbientLightColor | Ambient light color.Write only if not black color. | 
+| Returns | Name | Summary | 
+| :-: | :- | :- | 
+| `Color` | [AmbientLightColor](ACadSharp.Entities.Viewport.AmbientLightColor) | Ambient light color.Write only if not black color. | 
+| `Double` | [BackClipPlane](ACadSharp.Entities.Viewport.BackClipPlane) | Back clip plane Z value | 
+| `Entity` | [Boundary](ACadSharp.Entities.Viewport.Boundary) | Hard-pointer ID/handle to entity that serves as the viewport's clipping boundary (only present if viewport is non-rectangular) | 
+| `Double` | [Brightness](ACadSharp.Entities.Viewport.Brightness) | View brightness | 
+| `XYZ` | [Center](ACadSharp.Entities.Viewport.Center) | Center point(in WCS) | 
+| `Int16` | [CircleZoomPercent](ACadSharp.Entities.Viewport.CircleZoomPercent) | Circle zoom percent | 
+| `Double` | [Constrast](ACadSharp.Entities.Viewport.Constrast) | View contrast | 
+| `LightingType` | [DefaultLightingType](ACadSharp.Entities.Viewport.DefaultLightingType) | Default lighting type. | 
+| `Boolean` | [DisplayUcsIcon](ACadSharp.Entities.Viewport.DisplayUcsIcon) | Display UCS icon at UCS origin flag | 
+| `Double` | [Elevation](ACadSharp.Entities.Viewport.Elevation) | Viewport elevation | 
+| `Double` | [FrontClipPlane](ACadSharp.Entities.Viewport.FrontClipPlane) | Front clip plane Z value | 
+| `List`1` | [FrozenLayers](ACadSharp.Entities.Viewport.FrozenLayers) | Frozen layer object ID/handle(multiple entries may exist) | 
+| `XY` | [GridSpacing](ACadSharp.Entities.Viewport.GridSpacing) | Grid spacing | 
+| `Double` | [Height](ACadSharp.Entities.Viewport.Height) | Height in paper space units | 
+| `Int16` | [Id](ACadSharp.Entities.Viewport.Id) | Viewport ID | 
+| `Double` | [LensLength](ACadSharp.Entities.Viewport.LensLength) | Perspective lens length | 
+| `Int16` | [MajorGridLineFrequency](ACadSharp.Entities.Viewport.MajorGridLineFrequency) | Frequency of major grid lines compared to minor grid lines | 
+| `String` | [ObjectName](ACadSharp.Entities.Viewport.ObjectName) |  | 
+| `ObjectType` | [ObjectType](ACadSharp.Entities.Viewport.ObjectType) |  | 
+| `RenderMode` | [RenderMode](ACadSharp.Entities.Viewport.RenderMode) | Render mode | 
+| `ShadePlotMode` | [ShadePlotMode](ACadSharp.Entities.Viewport.ShadePlotMode) | Orthographic type of UCS | 
+| `Double` | [SnapAngle](ACadSharp.Entities.Viewport.SnapAngle) | Snap angle | 
+| `XY` | [SnapBase](ACadSharp.Entities.Viewport.SnapBase) | Snap base point | 
+| `XY` | [SnapSpacing](ACadSharp.Entities.Viewport.SnapSpacing) | Snap spacing | 
+| `ViewportStatusFlags` | [Status](ACadSharp.Entities.Viewport.Status) | Viewport status. | 
+| `String` | [StyleSheetName](ACadSharp.Entities.Viewport.StyleSheetName) | Plot style sheet name assigned to this viewport | 
+| `String` | [SubclassMarker](ACadSharp.Entities.Viewport.SubclassMarker) |  | 
+| `Double` | [TwistAngle](ACadSharp.Entities.Viewport.TwistAngle) | View twist angle | 
+| `XYZ` | [UcsOrigin](ACadSharp.Entities.Viewport.UcsOrigin) | UCS origin | 
+| `OrthographicType` | [UcsOrthographicType](ACadSharp.Entities.Viewport.UcsOrthographicType) | Orthographic type of UCS | 
+| `Boolean` | [UcsPerViewport](ACadSharp.Entities.Viewport.UcsPerViewport) | UCS per viewport flag | 
+| `XYZ` | [UcsXAxis](ACadSharp.Entities.Viewport.UcsXAxis) | UCS X-axis | 
+| `XYZ` | [UcsYAxis](ACadSharp.Entities.Viewport.UcsYAxis) | UCS Y-axis | 
+| `Boolean` | [UseDefaultLighting](ACadSharp.Entities.Viewport.UseDefaultLighting) | Default lighting flag.On when no user lights are specified. | 
+| `XY` | [ViewCenter](ACadSharp.Entities.Viewport.ViewCenter) | View center point(in DCS) | 
+| `XYZ` | [ViewDirection](ACadSharp.Entities.Viewport.ViewDirection) | View direction vector(in WCS) | 
+| `Double` | [ViewHeight](ACadSharp.Entities.Viewport.ViewHeight) | View height(in model space units) | 
+| `XYZ` | [ViewTarget](ACadSharp.Entities.Viewport.ViewTarget) | View target point(in WCS) | 
+| `VisualStyle` | [VisualStyle](ACadSharp.Entities.Viewport.VisualStyle) | Visual style | 
+| `Double` | [Width](ACadSharp.Entities.Viewport.Width) | Width in paper space units | 
 
 ## Methods
 
-| Name | Summary | 
-| :- | :- | 
-| Clone |  | 
+| Returns | Name | Summary | 
+| :-: | :- | :- | 
+| `CadObject` | [Clone](ACadSharp.Entities.Viewport.Clone) |  | 
 

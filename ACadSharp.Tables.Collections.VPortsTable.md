@@ -2,16 +2,26 @@
 
 
 
+## Definition
+
+**Namespace:** [ACadSharp.Tables.Collections](ACadSharp.Tables.Collections)
+
+**C#**
+
+```C#
+public class VPortsTable
+```
+
 ## Properties
 
-| Name | Summary | 
-| :- | :- | 
-| ObjectType |  | 
-| ObjectName |  | 
+| Returns | Name | Summary | 
+| :-: | :- | :- | 
+| `String` | [ObjectName](ACadSharp.Tables.Collections.VPortsTable.ObjectName) |  | 
+| `ObjectType` | [ObjectType](ACadSharp.Tables.Collections.VPortsTable.ObjectType) |  | 
 
 ## Methods
 
-| Name | Summary | 
-| :- | :- | 
-| Add |  | 
+| Returns | Name | Summary | 
+| :-: | :- | :- | 
+| `Void` | [Add(ACadSharp.Tables.VPort)](ACadSharp.Tables.Collections.VPortsTable.Add(ACadSharp.Tables.VPort)) |  | 
 

@@ -2,23 +2,33 @@
 
 
 
+## Definition
+
+**Namespace:** [ACadSharp.Entities](ACadSharp.Entities)
+
+**C#**
+
+```C#
+public interface IEntity
+```
+
 ## Properties
 
-| Name | Summary | 
-| :- | :- | 
-| Layer | Specifies the layer for an object. | 
-| Color | The True Color object of the object. | 
-| LineWeight | Specifies the lineweight of an individual object or the default lineweight for the drawing. | 
-| LinetypeScale | Linetype scale for this entity. | 
-| IsInvisible | Specifies the visibility of an object or the application. | 
-| Transparency | Transparency value. | 
-| LineType | Linetype name (present if not BYLAYER). 
+| Returns | Name | Summary | 
+| :-: | :- | :- | 
+| `Color` | [Color](ACadSharp.Entities.IEntity.Color) | The True Color object of the object. | 
+| `Boolean` | [IsInvisible](ACadSharp.Entities.IEntity.IsInvisible) | Specifies the visibility of an object or the application. | 
+| `Layer` | [Layer](ACadSharp.Entities.IEntity.Layer) | Specifies the layer for an object. | 
+| `LineType` | [LineType](ACadSharp.Entities.IEntity.LineType) | Linetype name (present if not BYLAYER). 
 The special name BYBLOCK indicates a floating linetype (optional) | 
-| Material | Material object (present if not BYLAYER) | 
+| `Double` | [LinetypeScale](ACadSharp.Entities.IEntity.LinetypeScale) | Linetype scale for this entity. | 
+| `LineweightType` | [LineWeight](ACadSharp.Entities.IEntity.LineWeight) | Specifies the lineweight of an individual object or the default lineweight for the drawing. | 
+| `Material` | [Material](ACadSharp.Entities.IEntity.Material) | Material object (present if not BYLAYER) | 
+| `Transparency` | [Transparency](ACadSharp.Entities.IEntity.Transparency) | Transparency value. | 
 
 ## Methods
 
-| Name | Summary | 
-| :- | :- | 
-| MatchProperties | Match entity properties to another entity | 
+| Returns | Name | Summary | 
+| :-: | :- | :- | 
+| `Void` | [MatchProperties(ACadSharp.Entities.IEntity)](ACadSharp.Entities.IEntity.MatchProperties(ACadSharp.Entities.IEntity)) | Match entity properties to another entity | 
 

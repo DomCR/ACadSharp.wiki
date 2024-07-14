@@ -2,31 +2,46 @@
 
 Represents a <see cref="T:ACadSharp.Entities.Hatch" /> entity.
 
+## Remarks
+
+Object name <see cref="F:ACadSharp.DxfFileToken.EntityHatch" /> <br />
+Dxf class name <see cref="F:ACadSharp.DxfSubclassMarker.Hatch" />
+
+## Definition
+
+**Namespace:** [ACadSharp.Entities](ACadSharp.Entities)
+
+**C#**
+
+```C#
+public class Hatch
+```
+
 ## Properties
 
-| Name | Summary | 
-| :- | :- | 
-| ObjectType |  | 
-| ObjectName |  | 
-| SubclassMarker |  | 
-| Elevation | The current elevation of the object. | 
-| Normal | Specifies the three-dimensional normal unit vector for the object. | 
-| Pattern | Pattern of this hatch. | 
-| IsSolid | Solid fill flag | 
-| IsAssociative | Associativity flag | 
-| Style | Hatch style | 
-| PatternType | Hatch pattern type | 
-| PatternAngle | Hatch pattern angle (pattern fill only) | 
-| PatternScale | Hatch pattern scale or spacing(pattern fill only) | 
-| IsDouble | Hatch pattern double flag (pattern fill only) | 
-| PixelSize | Pixel size used to determine the density to perform various intersection and ray casting operations in hatch pattern computation for associative hatches and hatches created with the Flood method of hatching | 
-| SeedPoints | Seed points codes (in OCS) | 
-| GradientColor | Gradient color pattern, if exists | 
-| Paths | Boundary paths (loops) | 
+| Returns | Name | Summary | 
+| :-: | :- | :- | 
+| `Double` | [Elevation](ACadSharp.Entities.Hatch.Elevation) | The current elevation of the object. | 
+| `HatchGradientPattern` | [GradientColor](ACadSharp.Entities.Hatch.GradientColor) | Gradient color pattern, if exists | 
+| `Boolean` | [IsAssociative](ACadSharp.Entities.Hatch.IsAssociative) | Associativity flag | 
+| `Boolean` | [IsDouble](ACadSharp.Entities.Hatch.IsDouble) | Hatch pattern double flag (pattern fill only) | 
+| `Boolean` | [IsSolid](ACadSharp.Entities.Hatch.IsSolid) | Solid fill flag | 
+| `XYZ` | [Normal](ACadSharp.Entities.Hatch.Normal) | Specifies the three-dimensional normal unit vector for the object. | 
+| `String` | [ObjectName](ACadSharp.Entities.Hatch.ObjectName) |  | 
+| `ObjectType` | [ObjectType](ACadSharp.Entities.Hatch.ObjectType) |  | 
+| `List`1` | [Paths](ACadSharp.Entities.Hatch.Paths) | Boundary paths (loops) | 
+| `HatchPattern` | [Pattern](ACadSharp.Entities.Hatch.Pattern) | Pattern of this hatch. | 
+| `Double` | [PatternAngle](ACadSharp.Entities.Hatch.PatternAngle) | Hatch pattern angle (pattern fill only) | 
+| `Double` | [PatternScale](ACadSharp.Entities.Hatch.PatternScale) | Hatch pattern scale or spacing(pattern fill only) | 
+| `HatchPatternType` | [PatternType](ACadSharp.Entities.Hatch.PatternType) | Hatch pattern type | 
+| `Double` | [PixelSize](ACadSharp.Entities.Hatch.PixelSize) | Pixel size used to determine the density to perform various intersection and ray casting operations in hatch pattern computation for associative hatches and hatches created with the Flood method of hatching | 
+| `List`1` | [SeedPoints](ACadSharp.Entities.Hatch.SeedPoints) | Seed points codes (in OCS) | 
+| `HatchStyleType` | [Style](ACadSharp.Entities.Hatch.Style) | Hatch style | 
+| `String` | [SubclassMarker](ACadSharp.Entities.Hatch.SubclassMarker) |  | 
 
 ## Methods
 
-| Name | Summary | 
-| :- | :- | 
-| Clone |  | 
+| Returns | Name | Summary | 
+| :-: | :- | :- | 
+| `CadObject` | [Clone](ACadSharp.Entities.Hatch.Clone) |  | 
 

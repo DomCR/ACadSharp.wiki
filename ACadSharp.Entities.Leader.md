@@ -2,31 +2,46 @@
 
 Represents a <see cref="T:ACadSharp.Entities.Leader" /> entity.
 
+## Remarks
+
+Object name <see cref="F:ACadSharp.DxfFileToken.EntityLeader" /> <br />
+Dxf class name <see cref="F:ACadSharp.DxfSubclassMarker.Leader" />
+
+## Definition
+
+**Namespace:** [ACadSharp.Entities](ACadSharp.Entities)
+
+**C#**
+
+```C#
+public class Leader
+```
+
 ## Properties
 
-| Name | Summary | 
-| :- | :- | 
-| ObjectType |  | 
-| ObjectName |  | 
-| SubclassMarker |  | 
-| Style | Dimension Style | 
-| ArrowHeadEnabled | Arrowhead flag | 
-| PathType | Leader Path Type | 
-| CreationType | Leader creation flag, AssociatedAnnotation type | 
-| HookLineDirection | Hookline direction flag | 
-| HasHookline | Hookline flag | 
-| TextHeight | Text annotation height | 
-| TextWidth | Text annotation width | 
-| Vertices | Vertices in leader | 
-| AssociatedAnnotation | Hard reference to associated annotation (mtext, tolerance, or insert entity) | 
-| Normal | Normal vector | 
-| HorizontalDirection | Horizontal direction for leader | 
-| BlockOffset | Offset of last leader vertex from block reference insertion point | 
-| AnnotationOffset | Offset of last leader vertex from annotation placement point | 
+| Returns | Name | Summary | 
+| :-: | :- | :- | 
+| `XYZ` | [AnnotationOffset](ACadSharp.Entities.Leader.AnnotationOffset) | Offset of last leader vertex from annotation placement point | 
+| `Boolean` | [ArrowHeadEnabled](ACadSharp.Entities.Leader.ArrowHeadEnabled) | Arrowhead flag | 
+| `Entity` | [AssociatedAnnotation](ACadSharp.Entities.Leader.AssociatedAnnotation) | Hard reference to associated annotation (mtext, tolerance, or insert entity) | 
+| `XYZ` | [BlockOffset](ACadSharp.Entities.Leader.BlockOffset) | Offset of last leader vertex from block reference insertion point | 
+| `LeaderCreationType` | [CreationType](ACadSharp.Entities.Leader.CreationType) | Leader creation flag, AssociatedAnnotation type | 
+| `Boolean` | [HasHookline](ACadSharp.Entities.Leader.HasHookline) | Hookline flag | 
+| `Boolean` | [HookLineDirection](ACadSharp.Entities.Leader.HookLineDirection) | Hookline direction flag | 
+| `XYZ` | [HorizontalDirection](ACadSharp.Entities.Leader.HorizontalDirection) | Horizontal direction for leader | 
+| `XYZ` | [Normal](ACadSharp.Entities.Leader.Normal) | Normal vector | 
+| `String` | [ObjectName](ACadSharp.Entities.Leader.ObjectName) |  | 
+| `ObjectType` | [ObjectType](ACadSharp.Entities.Leader.ObjectType) |  | 
+| `LeaderPathType` | [PathType](ACadSharp.Entities.Leader.PathType) | Leader Path Type | 
+| `DimensionStyle` | [Style](ACadSharp.Entities.Leader.Style) | Dimension Style | 
+| `String` | [SubclassMarker](ACadSharp.Entities.Leader.SubclassMarker) |  | 
+| `Double` | [TextHeight](ACadSharp.Entities.Leader.TextHeight) | Text annotation height | 
+| `Double` | [TextWidth](ACadSharp.Entities.Leader.TextWidth) | Text annotation width | 
+| `List`1` | [Vertices](ACadSharp.Entities.Leader.Vertices) | Vertices in leader | 
 
 ## Methods
 
-| Name | Summary | 
-| :- | :- | 
-| Clone |  | 
+| Returns | Name | Summary | 
+| :-: | :- | :- | 
+| `CadObject` | [Clone](ACadSharp.Entities.Leader.Clone) |  | 
 

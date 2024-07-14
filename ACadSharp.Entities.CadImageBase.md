@@ -2,28 +2,38 @@
 
 
 
+## Definition
+
+**Namespace:** [ACadSharp.Entities](ACadSharp.Entities)
+
+**C#**
+
+```C#
+public abstractclass CadImageBase
+```
+
 ## Properties
 
-| Name | Summary | 
-| :- | :- | 
-| ClassVersion | Class version | 
-| InsertPoint | Insertion point(in WCS) | 
-| UVector | U-vector of a single pixel(points along the visual bottom of the image, starting at the insertion point) (in WCS) | 
-| VVector | V-vector of a single pixel(points along the visual left side of the image, starting at the insertion point) (in WCS) | 
-| Size | Image size in pixels | 
-| Flags | Image display properties | 
-| ClippingState | Clipping state | 
-| Brightness | Brightness | 
-| Contrast | Contrast | 
-| Fade | Fade | 
-| ClipMode | Clipping state | 
-| ClipType | Clipping boundary type | 
-| ClipBoundaryVertices | Clip boundary vertices | 
-| Definition | Image definition. | 
+| Returns | Name | Summary | 
+| :-: | :- | :- | 
+| `Byte` | [Brightness](ACadSharp.Entities.CadImageBase.Brightness) | Brightness | 
+| `Int32` | [ClassVersion](ACadSharp.Entities.CadImageBase.ClassVersion) | Class version | 
+| `List`1` | [ClipBoundaryVertices](ACadSharp.Entities.CadImageBase.ClipBoundaryVertices) | Clip boundary vertices | 
+| `ClipMode` | [ClipMode](ACadSharp.Entities.CadImageBase.ClipMode) | Clipping state | 
+| `Boolean` | [ClippingState](ACadSharp.Entities.CadImageBase.ClippingState) | Clipping state | 
+| `ClipType` | [ClipType](ACadSharp.Entities.CadImageBase.ClipType) | Clipping boundary type | 
+| `Byte` | [Contrast](ACadSharp.Entities.CadImageBase.Contrast) | Contrast | 
+| `ImageDefinition` | [Definition](ACadSharp.Entities.CadImageBase.Definition) | Image definition. | 
+| `Byte` | [Fade](ACadSharp.Entities.CadImageBase.Fade) | Fade | 
+| `ImageDisplayFlags` | [Flags](ACadSharp.Entities.CadImageBase.Flags) | Image display properties | 
+| `XYZ` | [InsertPoint](ACadSharp.Entities.CadImageBase.InsertPoint) | Insertion point(in WCS) | 
+| `XY` | [Size](ACadSharp.Entities.CadImageBase.Size) | Image size in pixels | 
+| `XYZ` | [UVector](ACadSharp.Entities.CadImageBase.UVector) | U-vector of a single pixel(points along the visual bottom of the image, starting at the insertion point) (in WCS) | 
+| `XYZ` | [VVector](ACadSharp.Entities.CadImageBase.VVector) | V-vector of a single pixel(points along the visual left side of the image, starting at the insertion point) (in WCS) | 
 
 ## Methods
 
-| Name | Summary | 
-| :- | :- | 
-| Clone |  | 
+| Returns | Name | Summary | 
+| :-: | :- | :- | 
+| `CadObject` | [Clone](ACadSharp.Entities.CadImageBase.Clone) |  | 
 

@@ -2,16 +2,31 @@
 
 Represents a <see cref="T:ACadSharp.Entities.DimensionAngular2Line" /> entity.
 
+## Remarks
+
+Object name <see cref="F:ACadSharp.DxfFileToken.EntityDimension" /> <br />
+Dxf class name <see cref="F:ACadSharp.DxfSubclassMarker.Angular2LineDimension" />
+
+## Definition
+
+**Namespace:** [ACadSharp.Entities](ACadSharp.Entities)
+
+**C#**
+
+```C#
+public class DimensionAngular2Line
+```
+
 ## Properties
 
-| Name | Summary | 
-| :- | :- | 
-| ObjectType |  | 
-| ObjectName |  | 
-| SubclassMarker |  | 
-| FirstPoint | Definition point for linear and angular dimensions (in WCS) | 
-| SecondPoint | Definition point for linear and angular dimensions (in WCS) | 
-| AngleVertex | Definition point for diameter, radius, and angular dimensions (in WCS) | 
-| DimensionArc | Point defining dimension arc for angular dimensions (in OCS) | 
-| Measurement |  | 
+| Returns | Name | Summary | 
+| :-: | :- | :- | 
+| `XYZ` | [AngleVertex](ACadSharp.Entities.DimensionAngular2Line.AngleVertex) | Definition point for diameter, radius, and angular dimensions (in WCS) | 
+| `XYZ` | [DimensionArc](ACadSharp.Entities.DimensionAngular2Line.DimensionArc) | Point defining dimension arc for angular dimensions (in OCS) | 
+| `XYZ` | [FirstPoint](ACadSharp.Entities.DimensionAngular2Line.FirstPoint) | Definition point for linear and angular dimensions (in WCS) | 
+| `Double` | [Measurement](ACadSharp.Entities.DimensionAngular2Line.Measurement) |  | 
+| `String` | [ObjectName](ACadSharp.Entities.DimensionAngular2Line.ObjectName) |  | 
+| `ObjectType` | [ObjectType](ACadSharp.Entities.DimensionAngular2Line.ObjectType) |  | 
+| `XYZ` | [SecondPoint](ACadSharp.Entities.DimensionAngular2Line.SecondPoint) | Definition point for linear and angular dimensions (in WCS) | 
+| `String` | [SubclassMarker](ACadSharp.Entities.DimensionAngular2Line.SubclassMarker) |  | 
 

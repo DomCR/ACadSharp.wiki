@@ -2,24 +2,35 @@
 
 The standard class for a basic CAD entity or a graphical object.
 
+## Definition
+
+**Namespace:** [ACadSharp.Entities](ACadSharp.Entities)
+
+**C#**
+
+```C#
+public abstractclass Entity
+```
+
 ## Properties
 
-| Name | Summary | 
-| :- | :- | 
-| SubclassMarker |  | 
-| Layer |  | 
-| Color |  | 
-| LineWeight |  | 
-| LinetypeScale |  | 
-| IsInvisible |  | 
-| Transparency |  | 
-| LineType |  | 
-| Material |  | 
+| Returns | Name | Summary | 
+| :-: | :- | :- | 
+| `Color` | [Color](ACadSharp.Entities.Entity.Color) | The True Color object of the object. | 
+| `Boolean` | [IsInvisible](ACadSharp.Entities.Entity.IsInvisible) | Specifies the visibility of an object or the application. | 
+| `Layer` | [Layer](ACadSharp.Entities.Entity.Layer) | Specifies the layer for an object. | 
+| `LineType` | [LineType](ACadSharp.Entities.Entity.LineType) | Linetype name (present if not BYLAYER). 
+The special name BYBLOCK indicates a floating linetype (optional) | 
+| `Double` | [LinetypeScale](ACadSharp.Entities.Entity.LinetypeScale) | Linetype scale for this entity. | 
+| `LineweightType` | [LineWeight](ACadSharp.Entities.Entity.LineWeight) | Specifies the lineweight of an individual object or the default lineweight for the drawing. | 
+| `Material` | [Material](ACadSharp.Entities.Entity.Material) | Material object (present if not BYLAYER) | 
+| `String` | [SubclassMarker](ACadSharp.Entities.Entity.SubclassMarker) |  | 
+| `Transparency` | [Transparency](ACadSharp.Entities.Entity.Transparency) | Transparency value. | 
 
 ## Methods
 
-| Name | Summary | 
-| :- | :- | 
-| MatchProperties |  | 
-| Clone |  | 
+| Returns | Name | Summary | 
+| :-: | :- | :- | 
+| `CadObject` | [Clone](ACadSharp.Entities.Entity.Clone) |  | 
+| `Void` | [MatchProperties(ACadSharp.Entities.IEntity)](ACadSharp.Entities.Entity.MatchProperties(ACadSharp.Entities.IEntity)) |  | 
 

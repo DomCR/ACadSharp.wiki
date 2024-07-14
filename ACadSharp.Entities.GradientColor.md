@@ -2,16 +2,26 @@
 
 
 
+## Definition
+
+**Namespace:** [ACadSharp.Entities](ACadSharp.Entities)
+
+**C#**
+
+```C#
+public class GradientColor
+```
+
 ## Properties
 
-| Name | Summary | 
-| :- | :- | 
-| Value | Gradient value | 
-| Color | Color for this gradient | 
+| Returns | Name | Summary | 
+| :-: | :- | :- | 
+| `Color` | [Color](ACadSharp.Entities.GradientColor.Color) | Color for this gradient | 
+| `Double` | [Value](ACadSharp.Entities.GradientColor.Value) | Gradient value | 
 
 ## Methods
 
-| Name | Summary | 
-| :- | :- | 
-| Clone |  | 
+| Returns | Name | Summary | 
+| :-: | :- | :- | 
+| `GradientColor` | [Clone](ACadSharp.Entities.GradientColor.Clone) |  | 
 

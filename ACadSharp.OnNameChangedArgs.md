@@ -2,10 +2,20 @@
 
 
 
+## Definition
+
+**Namespace:** [ACadSharp](ACadSharp)
+
+**C#**
+
+```C#
+public class OnNameChangedArgs
+```
+
 ## Properties
 
-| Name | Summary | 
-| :- | :- | 
-| OldName | Old object name | 
-| NewName | New name to be assign at the object | 
+| Returns | Name | Summary | 
+| :-: | :- | :- | 
+| `String` | [NewName](ACadSharp.OnNameChangedArgs.NewName) | New name to be assign at the object | 
+| `String` | [OldName](ACadSharp.OnNameChangedArgs.OldName) | Old object name | 
 

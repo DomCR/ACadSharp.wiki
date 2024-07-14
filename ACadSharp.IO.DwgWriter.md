@@ -2,10 +2,20 @@
 
 
 
+## Definition
+
+**Namespace:** [ACadSharp.IO](ACadSharp.IO)
+
+**C#**
+
+```C#
+public class DwgWriter
+```
+
 ## Methods
 
-| Name | Summary | 
-| :- | :- | 
-| Write |  | 
-| Dispose |  | 
+| Returns | Name | Summary | 
+| :-: | :- | :- | 
+| `Void` | [Dispose](ACadSharp.IO.DwgWriter.Dispose) |  | 
+| `Void` | [Write](ACadSharp.IO.DwgWriter.Write) | Write the <see cref="T:ACadSharp.CadDocument" /> | 
 

@@ -2,19 +2,29 @@
 
 
 
+## Definition
+
+**Namespace:** [ACadSharp.Entities](ACadSharp.Entities)
+
+**C#**
+
+```C#
+public interface IPolyline
+```
+
 ## Properties
 
-| Name | Summary | 
-| :- | :- | 
-| IsClosed | Indicates that the polyline is closed | 
-| Vertices |  | 
-| Elevation | The current elevation of the object. | 
-| Normal | Specifies the three-dimensional normal unit vector for the object. | 
-| Thickness | Specifies the distance a 2D object is extruded above or below its elevation. | 
+| Returns | Name | Summary | 
+| :-: | :- | :- | 
+| `Double` | [Elevation](ACadSharp.Entities.IPolyline.Elevation) | The current elevation of the object. | 
+| `Boolean` | [IsClosed](ACadSharp.Entities.IPolyline.IsClosed) | Indicates that the polyline is closed | 
+| `XYZ` | [Normal](ACadSharp.Entities.IPolyline.Normal) | Specifies the three-dimensional normal unit vector for the object. | 
+| `Double` | [Thickness](ACadSharp.Entities.IPolyline.Thickness) | Specifies the distance a 2D object is extruded above or below its elevation. | 
+| `IEnumerable`1` | [Vertices](ACadSharp.Entities.IPolyline.Vertices) |  | 
 
 ## Methods
 
-| Name | Summary | 
-| :- | :- | 
-| Explode |  | 
+| Returns | Name | Summary | 
+| :-: | :- | :- | 
+| `IEnumerable`1` | [Explode](ACadSharp.Entities.IPolyline.Explode) |  | 
 

@@ -2,13 +2,28 @@
 
 Represents a <see cref="T:ACadSharp.Entities.Arc" /> entity.
 
+## Remarks
+
+Object name <see cref="F:ACadSharp.DxfFileToken.EntityArc" /> <br />
+Dxf class name <see cref="F:ACadSharp.DxfSubclassMarker.Arc" />
+
+## Definition
+
+**Namespace:** [ACadSharp.Entities](ACadSharp.Entities)
+
+**C#**
+
+```C#
+public class Arc
+```
+
 ## Properties
 
-| Name | Summary | 
-| :- | :- | 
-| ObjectType |  | 
-| ObjectName |  | 
-| SubclassMarker |  | 
-| StartAngle | The start angle in radians. | 
-| EndAngle | The end angle in radians.  | 
+| Returns | Name | Summary | 
+| :-: | :- | :- | 
+| `Double` | [EndAngle](ACadSharp.Entities.Arc.EndAngle) | The end angle in radians.  | 
+| `String` | [ObjectName](ACadSharp.Entities.Arc.ObjectName) |  | 
+| `ObjectType` | [ObjectType](ACadSharp.Entities.Arc.ObjectType) |  | 
+| `Double` | [StartAngle](ACadSharp.Entities.Arc.StartAngle) | The start angle in radians. | 
+| `String` | [SubclassMarker](ACadSharp.Entities.Arc.SubclassMarker) |  | 
 

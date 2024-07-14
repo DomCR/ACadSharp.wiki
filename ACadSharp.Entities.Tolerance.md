@@ -2,16 +2,31 @@
 
 Represents a <see cref="T:ACadSharp.Entities.Tolerance" /> entity.
 
+## Remarks
+
+Object name <see cref="F:ACadSharp.DxfFileToken.EntityTolerance" /> <br />
+Dxf class name <see cref="F:ACadSharp.DxfSubclassMarker.Tolerance" />
+
+## Definition
+
+**Namespace:** [ACadSharp.Entities](ACadSharp.Entities)
+
+**C#**
+
+```C#
+public class Tolerance
+```
+
 ## Properties
 
-| Name | Summary | 
-| :- | :- | 
-| ObjectType |  | 
-| ObjectName |  | 
-| SubclassMarker |  | 
-| Style | Dimension style | 
-| InsertionPoint | Insertion point (in WCS) | 
-| Direction | X-axis direction vector (in WCS) | 
-| Normal | Specifies the three-dimensional normal unit vector for the object. | 
-| Text | Visual representation of the tolerance | 
+| Returns | Name | Summary | 
+| :-: | :- | :- | 
+| `XYZ` | [Direction](ACadSharp.Entities.Tolerance.Direction) | X-axis direction vector (in WCS) | 
+| `XYZ` | [InsertionPoint](ACadSharp.Entities.Tolerance.InsertionPoint) | Insertion point (in WCS) | 
+| `XYZ` | [Normal](ACadSharp.Entities.Tolerance.Normal) | Specifies the three-dimensional normal unit vector for the object. | 
+| `String` | [ObjectName](ACadSharp.Entities.Tolerance.ObjectName) |  | 
+| `ObjectType` | [ObjectType](ACadSharp.Entities.Tolerance.ObjectType) |  | 
+| `DimensionStyle` | [Style](ACadSharp.Entities.Tolerance.Style) | Dimension style | 
+| `String` | [SubclassMarker](ACadSharp.Entities.Tolerance.SubclassMarker) |  | 
+| `String` | [Text](ACadSharp.Entities.Tolerance.Text) | Visual representation of the tolerance | 
 

@@ -2,10 +2,24 @@
 
 Represents a <see cref="T:ACadSharp.Entities.Seqend" /> entity
 
+## Remarks
+
+Object name <see cref="F:ACadSharp.DxfFileToken.EntitySeqend" /> <br />
+
+## Definition
+
+**Namespace:** [ACadSharp.Entities](ACadSharp.Entities)
+
+**C#**
+
+```C#
+public class Seqend
+```
+
 ## Properties
 
-| Name | Summary | 
-| :- | :- | 
-| ObjectType |  | 
-| ObjectName |  | 
+| Returns | Name | Summary | 
+| :-: | :- | :- | 
+| `String` | [ObjectName](ACadSharp.Entities.Seqend.ObjectName) |  | 
+| `ObjectType` | [ObjectType](ACadSharp.Entities.Seqend.ObjectType) |  | 
 

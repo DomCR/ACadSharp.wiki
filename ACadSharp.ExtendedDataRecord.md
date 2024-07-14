@@ -2,10 +2,20 @@
 
 
 
+## Definition
+
+**Namespace:** [ACadSharp](ACadSharp)
+
+**C#**
+
+```C#
+public class ExtendedDataRecord
+```
+
 ## Properties
 
-| Name | Summary | 
-| :- | :- | 
-| Code |  | 
-| Value |  | 
+| Returns | Name | Summary | 
+| :-: | :- | :- | 
+| `DxfCode` | [Code](ACadSharp.ExtendedDataRecord.Code) |  | 
+| `Object` | [Value](ACadSharp.ExtendedDataRecord.Value) |  | 
 

@@ -2,9 +2,19 @@
 
 
 
+## Definition
+
+**Namespace:** [ACadSharp](ACadSharp)
+
+**C#**
+
+```C#
+public interface ISeqendCollection
+```
+
 ## Properties
 
-| Name | Summary | 
-| :- | :- | 
-| Seqend |  | 
+| Returns | Name | Summary | 
+| :-: | :- | :- | 
+| `Seqend` | [Seqend](ACadSharp.ISeqendCollection.Seqend) |  | 
 

@@ -2,13 +2,28 @@
 
 Represents a <see cref="T:ACadSharp.Objects.XRecord" /> object
 
+## Remarks
+
+Object name <see cref="F:ACadSharp.DxfFileToken.ObjectXRecord" /> <br />
+Dxf class name <see cref="F:ACadSharp.DxfSubclassMarker.XRecord" />
+
+## Definition
+
+**Namespace:** [ACadSharp.Objects](ACadSharp.Objects)
+
+**C#**
+
+```C#
+public class XRecord
+```
+
 ## Properties
 
-| Name | Summary | 
-| :- | :- | 
-| ObjectType |  | 
-| ObjectName |  | 
-| SubclassMarker |  | 
-| ClonningFlags | Duplicate record cloning flag (determines how to merge duplicate entries) | 
-| Entries |  | 
+| Returns | Name | Summary | 
+| :-: | :- | :- | 
+| `DictionaryCloningFlags` | [ClonningFlags](ACadSharp.Objects.XRecord.ClonningFlags) | Duplicate record cloning flag (determines how to merge duplicate entries) | 
+| `List`1` | [Entries](ACadSharp.Objects.XRecord.Entries) |  | 
+| `String` | [ObjectName](ACadSharp.Objects.XRecord.ObjectName) |  | 
+| `ObjectType` | [ObjectType](ACadSharp.Objects.XRecord.ObjectType) |  | 
+| `String` | [SubclassMarker](ACadSharp.Objects.XRecord.SubclassMarker) |  | 
 

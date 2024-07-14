@@ -1,0 +1,22 @@
+# DimensionAltMzs Property
+
+Undocumented
+
+## Remarks
+
+System variable DIMALTMZS
+
+## Definition
+
+**Namespace:** [ACadSharp.Header.CadHeader](ACadSharp.Header.CadHeader)
+
+**C#**
+
+```C#
+public String DimensionAltMzs { get; set; }
+```
+
+### Property Value
+
+String
+

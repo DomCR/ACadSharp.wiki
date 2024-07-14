@@ -1,0 +1,26 @@
+# ShadeDiffuseToAmbientPercentage Property
+
+Percent ambient/diffuse light
+
+## Remarks
+
+System variable SHADEDIF
+
+## Definition
+
+**Namespace:** [ACadSharp.Header.CadHeader](ACadSharp.Header.CadHeader)
+
+**C#**
+
+```C#
+public Int16 ShadeDiffuseToAmbientPercentage { get; set; }
+```
+
+### Property Value
+
+Int16
+
+## Value
+
+range 1-100
+

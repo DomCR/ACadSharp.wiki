@@ -2,16 +2,26 @@
 
 
 
+## Definition
+
+**Namespace:** [ACadSharp.IO](ACadSharp.IO)
+
+**C#**
+
+```C#
+public abstractclass CadWriterBase
+```
+
 ## Properties
 
-| Name | Summary | 
-| :- | :- | 
-| CloseStream | Notifies the writer to close the stream once the operation is completed | 
+| Returns | Name | Summary | 
+| :-: | :- | :- | 
+| `Boolean` | [CloseStream](ACadSharp.IO.CadWriterBase.CloseStream) | Notifies the writer to close the stream once the operation is completed | 
 
 ## Methods
 
-| Name | Summary | 
-| :- | :- | 
-| Write |  | 
-| Dispose |  | 
+| Returns | Name | Summary | 
+| :-: | :- | :- | 
+| `Void` | [Dispose](ACadSharp.IO.CadWriterBase.Dispose) |  | 
+| `Void` | [Write](ACadSharp.IO.CadWriterBase.Write) | Write the <see cref="T:ACadSharp.CadDocument" /> | 
 

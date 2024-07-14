@@ -1,0 +1,18 @@
+# Width Property
+
+Width factor
+
+## Definition
+
+**Namespace:** [ACadSharp.Tables.TextStyle](ACadSharp.Tables.TextStyle)
+
+**C#**
+
+```C#
+public Double Width { get; set; }
+```
+
+### Property Value
+
+Double
+

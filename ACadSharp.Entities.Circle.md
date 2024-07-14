@@ -2,15 +2,30 @@
 
 Represents a <see cref="T:ACadSharp.Entities.Circle" /> entity.
 
+## Remarks
+
+Object name <see cref="F:ACadSharp.DxfFileToken.EntityCircle" /> <br />
+Dxf class name <see cref="F:ACadSharp.DxfSubclassMarker.Circle" />
+
+## Definition
+
+**Namespace:** [ACadSharp.Entities](ACadSharp.Entities)
+
+**C#**
+
+```C#
+public class Circle
+```
+
 ## Properties
 
-| Name | Summary | 
-| :- | :- | 
-| ObjectType |  | 
-| ObjectName |  | 
-| SubclassMarker |  | 
-| Normal | Specifies the three-dimensional normal unit vector for the object. | 
-| Thickness | Specifies the distance a 2D object is extruded above or below its elevation. | 
-| Center | Specifies the center of an arc, circle, ellipse, view, or viewport. | 
-| Radius | Specifies the radius of an arc, circle, or position marker. | 
+| Returns | Name | Summary | 
+| :-: | :- | :- | 
+| `XYZ` | [Center](ACadSharp.Entities.Circle.Center) | Specifies the center of an arc, circle, ellipse, view, or viewport. | 
+| `XYZ` | [Normal](ACadSharp.Entities.Circle.Normal) | Specifies the three-dimensional normal unit vector for the object. | 
+| `String` | [ObjectName](ACadSharp.Entities.Circle.ObjectName) |  | 
+| `ObjectType` | [ObjectType](ACadSharp.Entities.Circle.ObjectType) |  | 
+| `Double` | [Radius](ACadSharp.Entities.Circle.Radius) | Specifies the radius of an arc, circle, or position marker. | 
+| `String` | [SubclassMarker](ACadSharp.Entities.Circle.SubclassMarker) |  | 
+| `Double` | [Thickness](ACadSharp.Entities.Circle.Thickness) | Specifies the distance a 2D object is extruded above or below its elevation. | 
 

@@ -2,13 +2,28 @@
 
 Represents a <see cref="T:ACadSharp.Entities.Ray" /> entity.
 
+## Remarks
+
+Object name <see cref="F:ACadSharp.DxfFileToken.EntityRay" /> <br />
+Dxf class name <see cref="F:ACadSharp.DxfSubclassMarker.Ray" />
+
+## Definition
+
+**Namespace:** [ACadSharp.Entities](ACadSharp.Entities)
+
+**C#**
+
+```C#
+public class Ray
+```
+
 ## Properties
 
-| Name | Summary | 
-| :- | :- | 
-| ObjectType |  | 
-| ObjectName |  | 
-| SubclassMarker |  | 
-| StartPoint | Start point(in WCS) | 
-| Direction | Unit direction vector(in WCS) | 
+| Returns | Name | Summary | 
+| :-: | :- | :- | 
+| `XYZ` | [Direction](ACadSharp.Entities.Ray.Direction) | Unit direction vector(in WCS) | 
+| `String` | [ObjectName](ACadSharp.Entities.Ray.ObjectName) |  | 
+| `ObjectType` | [ObjectType](ACadSharp.Entities.Ray.ObjectType) |  | 
+| `XYZ` | [StartPoint](ACadSharp.Entities.Ray.StartPoint) | Start point(in WCS) | 
+| `String` | [SubclassMarker](ACadSharp.Entities.Ray.SubclassMarker) |  | 
 

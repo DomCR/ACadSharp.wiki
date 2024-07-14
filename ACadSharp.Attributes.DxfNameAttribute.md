@@ -2,9 +2,20 @@
 
 Mark the class as a dxf class equivalent
 
+## Definition
+
+**Namespace:** [ACadSharp.Attributes](ACadSharp.Attributes)
+
+**C#**
+
+```C#
+[AttributeUsage(Class))]
+public sealedclass DxfNameAttribute
+```
+
 ## Properties
 
-| Name | Summary | 
-| :- | :- | 
-| Name | Dxf name | 
+| Returns | Name | Summary | 
+| :-: | :- | :- | 
+| `String` | [Name](ACadSharp.Attributes.DxfNameAttribute.Name) | Dxf name | 
 

@@ -2,11 +2,21 @@
 
 
 
+## Definition
+
+**Namespace:** [ACadSharp](ACadSharp)
+
+**C#**
+
+```C#
+public sealedstruct Transparency
+```
+
 ## Properties
 
-| Name | Summary | 
-| :- | :- | 
-| IsByLayer | Defines if the transparency is defined by layer. | 
-| IsByBlock | Defines if the transparency is defined by block. | 
-| Value | Gets or sets the transparency value. | 
+| Returns | Name | Summary | 
+| :-: | :- | :- | 
+| `Boolean` | [IsByBlock](ACadSharp.Transparency.IsByBlock) | Defines if the transparency is defined by block. | 
+| `Boolean` | [IsByLayer](ACadSharp.Transparency.IsByLayer) | Defines if the transparency is defined by layer. | 
+| `Int16` | [Value](ACadSharp.Transparency.Value) | Gets or sets the transparency value. | 
 

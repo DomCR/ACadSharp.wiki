@@ -2,14 +2,29 @@
 
 Represents a <see cref="T:ACadSharp.Entities.DimensionDiameter" /> entity.
 
+## Remarks
+
+Object name <see cref="F:ACadSharp.DxfFileToken.EntityDimension" /> <br />
+Dxf class name <see cref="F:ACadSharp.DxfSubclassMarker.DiametricDimension" />
+
+## Definition
+
+**Namespace:** [ACadSharp.Entities](ACadSharp.Entities)
+
+**C#**
+
+```C#
+public class DimensionDiameter
+```
+
 ## Properties
 
-| Name | Summary | 
-| :- | :- | 
-| ObjectType |  | 
-| ObjectName |  | 
-| SubclassMarker |  | 
-| AngleVertex | Definition point for diameter, radius, and angular dimensions(in WCS) | 
-| LeaderLength | Leader length for radius and diameter dimensions | 
-| Measurement |  | 
+| Returns | Name | Summary | 
+| :-: | :- | :- | 
+| `XYZ` | [AngleVertex](ACadSharp.Entities.DimensionDiameter.AngleVertex) | Definition point for diameter, radius, and angular dimensions(in WCS) | 
+| `Double` | [LeaderLength](ACadSharp.Entities.DimensionDiameter.LeaderLength) | Leader length for radius and diameter dimensions | 
+| `Double` | [Measurement](ACadSharp.Entities.DimensionDiameter.Measurement) |  | 
+| `String` | [ObjectName](ACadSharp.Entities.DimensionDiameter.ObjectName) |  | 
+| `ObjectType` | [ObjectType](ACadSharp.Entities.DimensionDiameter.ObjectType) |  | 
+| `String` | [SubclassMarker](ACadSharp.Entities.DimensionDiameter.SubclassMarker) |  | 
 

@@ -1,0 +1,22 @@
+# UserShort3 Property
+
+Integer variable intended for use by third-party developers
+
+## Remarks
+
+System variable USERI3
+
+## Definition
+
+**Namespace:** [ACadSharp.Header.CadHeader](ACadSharp.Header.CadHeader)
+
+**C#**
+
+```C#
+public Int16 UserShort3 { get; set; }
+```
+
+### Property Value
+
+Int16
+

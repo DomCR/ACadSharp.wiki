@@ -2,10 +2,20 @@
 
 
 
+## Definition
+
+**Namespace:** [ACadSharp](ACadSharp)
+
+**C#**
+
+```C#
+public abstractclass DxfMapBase
+```
+
 ## Properties
 
-| Name | Summary | 
-| :- | :- | 
-| Name | Name of the subclass map | 
-| DxfProperties | Properties linked to a dxf code | 
+| Returns | Name | Summary | 
+| :-: | :- | :- | 
+| `Dictionary`2` | [DxfProperties](ACadSharp.DxfMapBase.DxfProperties) | Properties linked to a dxf code | 
+| `String` | [Name](ACadSharp.DxfMapBase.Name) | Name of the subclass map | 
 

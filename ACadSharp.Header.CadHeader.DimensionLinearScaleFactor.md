@@ -1,0 +1,22 @@
+# DimensionLinearScaleFactor Property
+
+Linear measurements scale factor
+
+## Remarks
+
+System variable DIMLFAC
+
+## Definition
+
+**Namespace:** [ACadSharp.Header.CadHeader](ACadSharp.Header.CadHeader)
+
+**C#**
+
+```C#
+public Double DimensionLinearScaleFactor { get; set; }
+```
+
+### Property Value
+
+Double
+

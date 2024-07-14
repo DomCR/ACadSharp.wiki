@@ -2,17 +2,27 @@
 
 Bounding box representation aligned to XYZ axis.
 
+## Definition
+
+**Namespace:** [CSMath](CSMath)
+
+**C#**
+
+```C#
+public sealedstruct BoundingBox
+```
+
 ## Properties
 
-| Name | Summary | 
-| :- | :- | 
-| Min | Get the min corner of the bounding box. | 
-| Max | Get the max corner of the bounding box. | 
-| Center | Center of the box. | 
+| Returns | Name | Summary | 
+| :-: | :- | :- | 
+| `XYZ` | [Center](CSMath.BoundingBox.Center) | Center of the box. | 
+| `XYZ` | [Max](CSMath.BoundingBox.Max) | Get the max corner of the bounding box. | 
+| `XYZ` | [Min](CSMath.BoundingBox.Min) | Get the min corner of the bounding box. | 
 
 ## Methods
 
-| Name | Summary | 
-| :- | :- | 
-| Merge | Merge 2 boxes into the common one. | 
+| Returns | Name | Summary | 
+| :-: | :- | :- | 
+| `BoundingBox` | [Merge(CSMath.BoundingBox)](CSMath.BoundingBox.Merge(CSMath.BoundingBox)) | Merge 2 boxes into the common one. | 
 

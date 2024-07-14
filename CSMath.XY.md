@@ -2,23 +2,33 @@
 
 
 
+## Definition
+
+**Namespace:** [CSMath](CSMath)
+
+**C#**
+
+```C#
+public sealedstruct XY
+```
+
 ## Properties
 
-| Name | Summary | 
-| :- | :- | 
-| X | Specifies the X-value of the vector component | 
-| Y | Specifies the Y-value of the vector component | 
-| Dimension |  | 
-| Item |  | 
+| Returns | Name | Summary | 
+| :-: | :- | :- | 
+| `UInt32` | [Dimension](CSMath.XY.Dimension) | Get the dimension of the <see cref="T:CSMath.IVector" />. | 
+| `Double` | [Item](CSMath.XY.Item(System.Int32)) | Value of the coordinate at the specified index. | 
+| `Double` | [X](CSMath.XY.X) | Specifies the X-value of the vector component | 
+| `Double` | [Y](CSMath.XY.Y) | Specifies the Y-value of the vector component | 
 
 ## Methods
 
-| Name | Summary | 
-| :- | :- | 
-| GetAngle | Get the angle | 
-| Equals |  | 
-| Equals | Indicates whether this instance and a specified object are equal with in a specific precison. | 
-| Equals |  | 
-| GetHashCode |  | 
-| ToString |  | 
+| Returns | Name | Summary | 
+| :-: | :- | :- | 
+| `Boolean` | [Equals(CSMath.XY, System.Int32)](CSMath.XY.Equals(CSMath.XY,_System.Int32)) | Indicates whether this instance and a specified object are equal with in a specific precison. | 
+| `Boolean` | [Equals(CSMath.XY)](CSMath.XY.Equals(CSMath.XY)) |  | 
+| `Boolean` | [Equals(System.Object)](CSMath.XY.Equals(System.Object)) |  | 
+| `Double` | [GetAngle](CSMath.XY.GetAngle) | Get the angle | 
+| `Int32` | [GetHashCode](CSMath.XY.GetHashCode) |  | 
+| `String` | [ToString](CSMath.XY.ToString) |  | 
 

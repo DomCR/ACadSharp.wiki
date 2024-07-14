@@ -2,22 +2,37 @@
 
 Represents a <see cref="T:ACadSharp.Tables.LineType" /> entry
 
+## Remarks
+
+Object name <see cref="F:ACadSharp.DxfFileToken.TableLinetype" /> <br />
+Dxf class name <see cref="F:ACadSharp.DxfSubclassMarker.Linetype" />
+
+## Definition
+
+**Namespace:** [ACadSharp.Tables](ACadSharp.Tables)
+
+**C#**
+
+```C#
+public class LineType
+```
+
 ## Properties
 
-| Name | Summary | 
-| :- | :- | 
-| ObjectType |  | 
-| ObjectName |  | 
-| SubclassMarker |  | 
-| Description | Descriptive text for linetype | 
-| PatternLen | Total pattern length | 
-| Alignment | Alignment code | 
-| Segments | Linetype Segments | 
+| Returns | Name | Summary | 
+| :-: | :- | :- | 
+| `Char` | [Alignment](ACadSharp.Tables.LineType.Alignment) | Alignment code | 
+| `String` | [Description](ACadSharp.Tables.LineType.Description) | Descriptive text for linetype | 
+| `String` | [ObjectName](ACadSharp.Tables.LineType.ObjectName) |  | 
+| `ObjectType` | [ObjectType](ACadSharp.Tables.LineType.ObjectType) |  | 
+| `Double` | [PatternLen](ACadSharp.Tables.LineType.PatternLen) | Total pattern length | 
+| `IEnumerable`1` | [Segments](ACadSharp.Tables.LineType.Segments) | Linetype Segments | 
+| `String` | [SubclassMarker](ACadSharp.Tables.LineType.SubclassMarker) |  | 
 
 ## Methods
 
-| Name | Summary | 
-| :- | :- | 
-| AddSegment |  | 
-| Clone |  | 
+| Returns | Name | Summary | 
+| :-: | :- | :- | 
+| `Void` | [AddSegment(ACadSharp.Tables.LineType.Segment)](ACadSharp.Tables.LineType.AddSegment(ACadSharp.Tables.LineType.Segment)) |  | 
+| `CadObject` | [Clone](ACadSharp.Tables.LineType.Clone) |  | 
 

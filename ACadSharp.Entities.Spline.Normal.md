@@ -1,0 +1,22 @@
+# Normal Property
+
+Specifies the three-dimensional normal unit vector for the object.
+
+## Remarks
+
+omitted if the spline is nonplanar
+
+## Definition
+
+**Namespace:** [ACadSharp.Entities.Spline](ACadSharp.Entities.Spline)
+
+**C#**
+
+```C#
+public XYZ Normal { get; set; }
+```
+
+### Property Value
+
+XYZ
+

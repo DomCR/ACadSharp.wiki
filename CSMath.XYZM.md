@@ -2,24 +2,34 @@
 
 
 
+## Definition
+
+**Namespace:** [CSMath](CSMath)
+
+**C#**
+
+```C#
+public sealedstruct XYZM
+```
+
 ## Properties
 
-| Name | Summary | 
-| :- | :- | 
-| X | Specifies the X-value of the vector component | 
-| Y | Specifies the Y-value of the vector component | 
-| Z | Specifies the Z-value of the vector component | 
-| M | Specifies the M-value of the vector component | 
-| Dimension |  | 
-| Item |  | 
+| Returns | Name | Summary | 
+| :-: | :- | :- | 
+| `UInt32` | [Dimension](CSMath.XYZM.Dimension) | Get the dimension of the <see cref="T:CSMath.IVector" />. | 
+| `Double` | [Item](CSMath.XYZM.Item(System.Int32)) | Value of the coordinate at the specified index. | 
+| `Double` | [M](CSMath.XYZM.M) | Specifies the M-value of the vector component | 
+| `Double` | [X](CSMath.XYZM.X) | Specifies the X-value of the vector component | 
+| `Double` | [Y](CSMath.XYZM.Y) | Specifies the Y-value of the vector component | 
+| `Double` | [Z](CSMath.XYZM.Z) | Specifies the Z-value of the vector component | 
 
 ## Methods
 
-| Name | Summary | 
-| :- | :- | 
-| Equals |  | 
-| Equals | Indicates whether this instance and a specified object are equal with in a specific precison. | 
-| Equals |  | 
-| GetHashCode |  | 
-| ToString |  | 
+| Returns | Name | Summary | 
+| :-: | :- | :- | 
+| `Boolean` | [Equals(CSMath.XYZM, System.Int32)](CSMath.XYZM.Equals(CSMath.XYZM,_System.Int32)) | Indicates whether this instance and a specified object are equal with in a specific precison. | 
+| `Boolean` | [Equals(CSMath.XYZM)](CSMath.XYZM.Equals(CSMath.XYZM)) |  | 
+| `Boolean` | [Equals(System.Object)](CSMath.XYZM.Equals(System.Object)) |  | 
+| `Int32` | [GetHashCode](CSMath.XYZM.GetHashCode) |  | 
+| `String` | [ToString](CSMath.XYZM.ToString) |  | 
 

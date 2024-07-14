@@ -2,17 +2,27 @@
 
 
 
+## Definition
+
+**Namespace:** [ACadSharp.Tables](ACadSharp.Tables)
+
+**C#**
+
+```C#
+public abstractclass TableEntry
+```
+
 ## Properties
 
-| Name | Summary | 
-| :- | :- | 
-| SubclassMarker |  | 
-| Name | Specifies the name of the object | 
-| Flags | Standard flags | 
+| Returns | Name | Summary | 
+| :-: | :- | :- | 
+| `StandardFlags` | [Flags](ACadSharp.Tables.TableEntry.Flags) | Standard flags | 
+| `String` | [Name](ACadSharp.Tables.TableEntry.Name) | Specifies the name of the object | 
+| `String` | [SubclassMarker](ACadSharp.Tables.TableEntry.SubclassMarker) |  | 
 
 ## Methods
 
-| Name | Summary | 
-| :- | :- | 
-| ToString |  | 
+| Returns | Name | Summary | 
+| :-: | :- | :- | 
+| `String` | [ToString](ACadSharp.Tables.TableEntry.ToString) |  | 
 

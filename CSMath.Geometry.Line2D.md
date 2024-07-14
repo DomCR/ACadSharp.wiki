@@ -2,16 +2,26 @@
 
 
 
+## Definition
+
+**Namespace:** [CSMath.Geometry](CSMath.Geometry)
+
+**C#**
+
+```C#
+public sealedstruct Line2D
+```
+
 ## Properties
 
-| Name | Summary | 
-| :- | :- | 
-| Origin |  | 
-| Direction |  | 
+| Returns | Name | Summary | 
+| :-: | :- | :- | 
+| `XY` | [Direction](CSMath.Geometry.Line2D.Direction) |  | 
+| `XY` | [Origin](CSMath.Geometry.Line2D.Origin) |  | 
 
 ## Methods
 
-| Name | Summary | 
-| :- | :- | 
-| Equals |  | 
+| Returns | Name | Summary | 
+| :-: | :- | :- | 
+| `Boolean` | [Equals(CSMath.Geometry.Line2D)](CSMath.Geometry.Line2D.Equals(CSMath.Geometry.Line2D)) |  | 
 

@@ -2,9 +2,19 @@
 
 
 
+## Definition
+
+**Namespace:** [ACadSharp.IO](ACadSharp.IO)
+
+**C#**
+
+```C#
+public class DxfReaderConfiguration
+```
+
 ## Properties
 
-| Name | Summary | 
-| :- | :- | 
-| ClearChache | Clears the cache after the reading | 
+| Returns | Name | Summary | 
+| :-: | :- | :- | 
+| `Boolean` | [ClearChache](ACadSharp.IO.DxfReaderConfiguration.ClearChache) | Clears the cache after the reading | 
 

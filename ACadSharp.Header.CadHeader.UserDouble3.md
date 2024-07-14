@@ -1,0 +1,22 @@
+# UserDouble3 Property
+
+Real variable intended for use by third-party developers
+
+## Remarks
+
+System variable $USERR3
+
+## Definition
+
+**Namespace:** [ACadSharp.Header.CadHeader](ACadSharp.Header.CadHeader)
+
+**C#**
+
+```C#
+public Double UserDouble3 { get; set; }
+```
+
+### Property Value
+
+Double
+

@@ -2,9 +2,19 @@
 
 
 
+## Definition
+
+**Namespace:** [ACadSharp](ACadSharp)
+
+**C#**
+
+```C#
+public class ExtendedData
+```
+
 ## Properties
 
-| Name | Summary | 
-| :- | :- | 
-| Data |  | 
+| Returns | Name | Summary | 
+| :-: | :- | :- | 
+| `List`1` | [Data](ACadSharp.ExtendedData.Data) |  | 
 

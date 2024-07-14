@@ -1,0 +1,18 @@
+# Center Property
+
+View center point (in DCS)
+
+## Definition
+
+**Namespace:** [ACadSharp.Tables.View](ACadSharp.Tables.View)
+
+**C#**
+
+```C#
+public XY Center { get; set; }
+```
+
+### Property Value
+
+XY
+

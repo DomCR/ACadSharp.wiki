@@ -2,10 +2,20 @@
 
 
 
+## Definition
+
+**Namespace:** [ACadSharp.IO](ACadSharp.IO)
+
+**C#**
+
+```C#
+public interface ICadReader
+```
+
 ## Methods
 
-| Name | Summary | 
-| :- | :- | 
-| ReadHeader | Read the Cad header section of the file | 
-| Read | Read the cad document | 
+| Returns | Name | Summary | 
+| :-: | :- | :- | 
+| `CadDocument` | [Read](ACadSharp.IO.ICadReader.Read) | Read the cad document | 
+| `CadHeader` | [ReadHeader](ACadSharp.IO.ICadReader.ReadHeader) | Read the Cad header section of the file | 
 

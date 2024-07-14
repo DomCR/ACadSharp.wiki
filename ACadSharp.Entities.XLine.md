@@ -2,13 +2,28 @@
 
 Represents a <see cref="T:ACadSharp.Entities.XLine" /> entity.
 
+## Remarks
+
+Object name <see cref="F:ACadSharp.DxfFileToken.EntityXline" /> <br />
+Dxf class name <see cref="F:ACadSharp.DxfSubclassMarker.XLine" />
+
+## Definition
+
+**Namespace:** [ACadSharp.Entities](ACadSharp.Entities)
+
+**C#**
+
+```C#
+public class XLine
+```
+
 ## Properties
 
-| Name | Summary | 
-| :- | :- | 
-| ObjectType |  | 
-| ObjectName |  | 
-| SubclassMarker |  | 
-| FirstPoint | First point(in WCS) | 
-| Direction | Unit direction vector(in WCS) | 
+| Returns | Name | Summary | 
+| :-: | :- | :- | 
+| `XYZ` | [Direction](ACadSharp.Entities.XLine.Direction) | Unit direction vector(in WCS) | 
+| `XYZ` | [FirstPoint](ACadSharp.Entities.XLine.FirstPoint) | First point(in WCS) | 
+| `String` | [ObjectName](ACadSharp.Entities.XLine.ObjectName) |  | 
+| `ObjectType` | [ObjectType](ACadSharp.Entities.XLine.ObjectType) |  | 
+| `String` | [SubclassMarker](ACadSharp.Entities.XLine.SubclassMarker) |  | 
 

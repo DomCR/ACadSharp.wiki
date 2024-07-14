@@ -2,10 +2,20 @@
 
 
 
+## Definition
+
+**Namespace:** [ACadSharp.Tables.Collections](ACadSharp.Tables.Collections)
+
+**C#**
+
+```C#
+public class AppIdsTable
+```
+
 ## Properties
 
-| Name | Summary | 
-| :- | :- | 
-| ObjectType |  | 
-| ObjectName |  | 
+| Returns | Name | Summary | 
+| :-: | :- | :- | 
+| `String` | [ObjectName](ACadSharp.Tables.Collections.AppIdsTable.ObjectName) |  | 
+| `ObjectType` | [ObjectType](ACadSharp.Tables.Collections.AppIdsTable.ObjectType) |  | 
 

@@ -1,0 +1,22 @@
+# DefaultEntry Property
+
+Default object
+
+## Remarks
+
+Currently only used for plot style dictionary's default entry, named “Normal”
+
+## Definition
+
+**Namespace:** [ACadSharp.Objects.CadDictionaryWithDefault](ACadSharp.Objects.CadDictionaryWithDefault)
+
+**C#**
+
+```C#
+public CadObject DefaultEntry { get; set; }
+```
+
+### Property Value
+
+CadObject
+

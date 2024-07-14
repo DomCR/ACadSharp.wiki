@@ -2,25 +2,35 @@
 
 Represents an element in a CadDocument
 
+## Definition
+
+**Namespace:** [ACadSharp](ACadSharp)
+
+**C#**
+
+```C#
+public abstractclass CadObject
+```
+
 ## Properties
 
-| Name | Summary | 
-| :- | :- | 
-| ObjectType | Get the object type | 
-| ObjectName | The CAD class name of an object | 
-| SubclassMarker | Object Subclass marker | 
-| Handle |  | 
-| Owner | Soft-pointer ID/handle to owner object | 
-| XDictionary | Extended Dictionary object. | 
-| Reactors | Objects that are attached to this object | 
-| ExtendedData | Extended data attached to this object | 
-| Document | Document where this element belongs | 
+| Returns | Name | Summary | 
+| :-: | :- | :- | 
+| `CadDocument` | [Document](ACadSharp.CadObject.Document) | Document where this element belongs | 
+| `ExtendedDataDictionary` | [ExtendedData](ACadSharp.CadObject.ExtendedData) | Extended data attached to this object | 
+| `UInt64` | [Handle](ACadSharp.CadObject.Handle) | Unique handle for this object | 
+| `String` | [ObjectName](ACadSharp.CadObject.ObjectName) | The CAD class name of an object | 
+| `ObjectType` | [ObjectType](ACadSharp.CadObject.ObjectType) | Get the object type | 
+| `IHandledCadObject` | [Owner](ACadSharp.CadObject.Owner) | Soft-pointer ID/handle to owner object | 
+| `Dictionary`2` | [Reactors](ACadSharp.CadObject.Reactors) | Objects that are attached to this object | 
+| `String` | [SubclassMarker](ACadSharp.CadObject.SubclassMarker) | Object Subclass marker | 
+| `CadDictionary` | [XDictionary](ACadSharp.CadObject.XDictionary) | Extended Dictionary object. | 
 
 ## Methods
 
-| Name | Summary | 
-| :- | :- | 
-| CreateExtendedDictionary | Creates the extended dictionary if null. | 
-| Clone | Creates a new object that is a copy of the current instance. | 
-| ToString |  | 
+| Returns | Name | Summary | 
+| :-: | :- | :- | 
+| `CadObject` | [Clone](ACadSharp.CadObject.Clone) | Creates a new object that is a copy of the current instance. | 
+| `CadDictionary` | [CreateExtendedDictionary](ACadSharp.CadObject.CreateExtendedDictionary) | Creates the extended dictionary if null. | 
+| `String` | [ToString](ACadSharp.CadObject.ToString) |  | 
 

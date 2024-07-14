@@ -2,23 +2,38 @@
 
 Represents a <see cref="T:ACadSharp.Entities.Spline" /> entity.
 
+## Remarks
+
+Object name <see cref="F:ACadSharp.DxfFileToken.EntitySpline" /> <br />
+Dxf class name <see cref="F:ACadSharp.DxfSubclassMarker.Spline" />
+
+## Definition
+
+**Namespace:** [ACadSharp.Entities](ACadSharp.Entities)
+
+**C#**
+
+```C#
+public class Spline
+```
+
 ## Properties
 
-| Name | Summary | 
-| :- | :- | 
-| ObjectType |  | 
-| ObjectName |  | 
-| SubclassMarker |  | 
-| Normal | Specifies the three-dimensional normal unit vector for the object. | 
-| Flags | Spline flags | 
-| Degree | Degree of the spline curve | 
-| Knots | Number of knots | 
-| ControlPoints | Number of control points (in WCS) | 
-| FitPoints | Number of fit points (in WCS) | 
-| KnotTolerance | Knot tolerance | 
-| ControlPointTolerance | Control-point tolerance | 
-| FitTolerance | Fit tolerance | 
-| StartTangent | Start tangent—may be omitted in WCS | 
-| EndTangent | End tangent—may be omitted in WCS | 
-| Weights | Weight(if not 1); with multiple group pairs, they are present if all are not 1 | 
+| Returns | Name | Summary | 
+| :-: | :- | :- | 
+| `List`1` | [ControlPoints](ACadSharp.Entities.Spline.ControlPoints) | Number of control points (in WCS) | 
+| `Double` | [ControlPointTolerance](ACadSharp.Entities.Spline.ControlPointTolerance) | Control-point tolerance | 
+| `Int32` | [Degree](ACadSharp.Entities.Spline.Degree) | Degree of the spline curve | 
+| `XYZ` | [EndTangent](ACadSharp.Entities.Spline.EndTangent) | End tangent—may be omitted in WCS | 
+| `List`1` | [FitPoints](ACadSharp.Entities.Spline.FitPoints) | Number of fit points (in WCS) | 
+| `Double` | [FitTolerance](ACadSharp.Entities.Spline.FitTolerance) | Fit tolerance | 
+| `SplineFlags` | [Flags](ACadSharp.Entities.Spline.Flags) | Spline flags | 
+| `List`1` | [Knots](ACadSharp.Entities.Spline.Knots) | Number of knots | 
+| `Double` | [KnotTolerance](ACadSharp.Entities.Spline.KnotTolerance) | Knot tolerance | 
+| `XYZ` | [Normal](ACadSharp.Entities.Spline.Normal) | Specifies the three-dimensional normal unit vector for the object. | 
+| `String` | [ObjectName](ACadSharp.Entities.Spline.ObjectName) |  | 
+| `ObjectType` | [ObjectType](ACadSharp.Entities.Spline.ObjectType) |  | 
+| `XYZ` | [StartTangent](ACadSharp.Entities.Spline.StartTangent) | Start tangent—may be omitted in WCS | 
+| `String` | [SubclassMarker](ACadSharp.Entities.Spline.SubclassMarker) |  | 
+| `List`1` | [Weights](ACadSharp.Entities.Spline.Weights) | Weight(if not 1); with multiple group pairs, they are present if all are not 1 | 
 

@@ -2,9 +2,20 @@
 
 Simple attribute class for storing String Values
 
+## Definition
+
+**Namespace:** [CSUtilities.Attributes](CSUtilities.Attributes)
+
+**C#**
+
+```C#
+[AttributeUsage(Field))]
+public sealedclass StringValueAttribute
+```
+
 ## Properties
 
-| Name | Summary | 
-| :- | :- | 
-| Value | Gets the value | 
+| Returns | Name | Summary | 
+| :-: | :- | :- | 
+| `String` | [Value](CSUtilities.Attributes.StringValueAttribute.Value) | Gets the value | 
 

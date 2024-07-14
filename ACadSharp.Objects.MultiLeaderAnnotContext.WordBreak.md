@@ -1,0 +1,18 @@
+# WordBreak Property
+
+Word break
+
+## Definition
+
+**Namespace:** [ACadSharp.Objects.MultiLeaderAnnotContext](ACadSharp.Objects.MultiLeaderAnnotContext)
+
+**C#**
+
+```C#
+public Boolean WordBreak { get; set; }
+```
+
+### Property Value
+
+Boolean
+

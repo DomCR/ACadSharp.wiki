@@ -2,11 +2,26 @@
 
 Represents a <see cref="T:ACadSharp.Entities.Solid" /> entity.
 
+## Remarks
+
+Object name <see cref="F:ACadSharp.DxfFileToken.Entity3DSolid" /> <br />
+Dxf class name <see cref="F:ACadSharp.DxfSubclassMarker.ModelerGeometry" />
+
+## Definition
+
+**Namespace:** [ACadSharp.Entities](ACadSharp.Entities)
+
+**C#**
+
+```C#
+public class Solid3D
+```
+
 ## Properties
 
-| Name | Summary | 
-| :- | :- | 
-| ObjectType |  | 
-| ObjectName |  | 
-| SubclassMarker |  | 
+| Returns | Name | Summary | 
+| :-: | :- | :- | 
+| `String` | [ObjectName](ACadSharp.Entities.Solid3D.ObjectName) |  | 
+| `ObjectType` | [ObjectType](ACadSharp.Entities.Solid3D.ObjectType) |  | 
+| `String` | [SubclassMarker](ACadSharp.Entities.Solid3D.SubclassMarker) |  | 
 

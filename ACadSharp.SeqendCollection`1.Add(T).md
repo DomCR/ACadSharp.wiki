@@ -1,0 +1,18 @@
+# Add(T) Method
+
+
+
+## Definition
+
+**Namespace:** [ACadSharp.SeqendCollection`1](ACadSharp.SeqendCollection`1)
+
+**C#**
+
+```C#
+public overrideVoid Add(T)
+```
+
+### Return Value
+
+Void
+

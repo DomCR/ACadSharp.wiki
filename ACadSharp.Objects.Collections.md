@@ -9,6 +9,6 @@
 | [LayoutCollection](ACadSharp.Objects.Collections.LayoutCollection) |  | 
 | [MLeaderStyleCollection](ACadSharp.Objects.Collections.MLeaderStyleCollection) |  | 
 | [MLineStyleCollection](ACadSharp.Objects.Collections.MLineStyleCollection) |  | 
-| [ObjectDictionaryCollection\<T\>](ACadSharp.Objects.Collections.ObjectDictionaryCollection_T_) | Object collection linked to a dictionary | 
+| [ObjectDictionaryCollection`1](ACadSharp.Objects.Collections.ObjectDictionaryCollection`1) | Object collection linked to a dictionary | 
 | [ScaleCollection](ACadSharp.Objects.Collections.ScaleCollection) |  | 
 

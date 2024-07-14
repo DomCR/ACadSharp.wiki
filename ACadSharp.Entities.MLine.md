@@ -2,24 +2,39 @@
 
 Represents a <see cref="T:ACadSharp.Entities.MLine" /> entity.
 
+## Remarks
+
+Object name <see cref="F:ACadSharp.DxfFileToken.EntityMLine" /> <br />
+Dxf class name <see cref="F:ACadSharp.DxfSubclassMarker.MLine" />
+
+## Definition
+
+**Namespace:** [ACadSharp.Entities](ACadSharp.Entities)
+
+**C#**
+
+```C#
+public class MLine
+```
+
 ## Properties
 
-| Name | Summary | 
-| :- | :- | 
-| ObjectType |  | 
-| ObjectName |  | 
-| SubclassMarker |  | 
-| Style | MLine Style | 
-| ScaleFactor | Scale factor | 
-| Justification | Justification | 
-| Flags | Flags | 
-| StartPoint | Start point(in WCS) | 
-| Normal | Extrusion direction | 
-| Vertices | Vertices in the MLine | 
+| Returns | Name | Summary | 
+| :-: | :- | :- | 
+| `MLineFlags` | [Flags](ACadSharp.Entities.MLine.Flags) | Flags | 
+| `MLineJustification` | [Justification](ACadSharp.Entities.MLine.Justification) | Justification | 
+| `XYZ` | [Normal](ACadSharp.Entities.MLine.Normal) | Extrusion direction | 
+| `String` | [ObjectName](ACadSharp.Entities.MLine.ObjectName) |  | 
+| `ObjectType` | [ObjectType](ACadSharp.Entities.MLine.ObjectType) |  | 
+| `Double` | [ScaleFactor](ACadSharp.Entities.MLine.ScaleFactor) | Scale factor | 
+| `XYZ` | [StartPoint](ACadSharp.Entities.MLine.StartPoint) | Start point(in WCS) | 
+| `MLineStyle` | [Style](ACadSharp.Entities.MLine.Style) | MLine Style | 
+| `String` | [SubclassMarker](ACadSharp.Entities.MLine.SubclassMarker) |  | 
+| `List`1` | [Vertices](ACadSharp.Entities.MLine.Vertices) | Vertices in the MLine | 
 
 ## Methods
 
-| Name | Summary | 
-| :- | :- | 
-| Clone |  | 
+| Returns | Name | Summary | 
+| :-: | :- | :- | 
+| `CadObject` | [Clone](ACadSharp.Entities.MLine.Clone) |  | 
 

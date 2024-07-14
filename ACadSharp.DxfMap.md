@@ -2,15 +2,25 @@
 
 
 
+## Definition
+
+**Namespace:** [ACadSharp](ACadSharp)
+
+**C#**
+
+```C#
+public class DxfMap
+```
+
 ## Properties
 
-| Name | Summary | 
-| :- | :- | 
-| SubClasses |  | 
+| Returns | Name | Summary | 
+| :-: | :- | :- | 
+| `Dictionary`2` | [SubClasses](ACadSharp.DxfMap.SubClasses) |  | 
 
 ## Methods
 
-| Name | Summary | 
-| :- | :- | 
-| ToString |  | 
+| Returns | Name | Summary | 
+| :-: | :- | :- | 
+| `String` | [ToString](ACadSharp.DxfMap.ToString) |  | 
 

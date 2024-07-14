@@ -2,18 +2,28 @@
 
 
 
+## Definition
+
+**Namespace:** [ACadSharp.Entities](ACadSharp.Entities)
+
+**C#**
+
+```C#
+public class HatchPattern
+```
+
 ## Properties
 
-| Name | Summary | 
-| :- | :- | 
-| Name |  | 
-| Angle |  | 
-| Scale |  | 
-| Lines |  | 
+| Returns | Name | Summary | 
+| :-: | :- | :- | 
+| `Double` | [Angle](ACadSharp.Entities.HatchPattern.Angle) |  | 
+| `List`1` | [Lines](ACadSharp.Entities.HatchPattern.Lines) |  | 
+| `String` | [Name](ACadSharp.Entities.HatchPattern.Name) |  | 
+| `Double` | [Scale](ACadSharp.Entities.HatchPattern.Scale) |  | 
 
 ## Methods
 
-| Name | Summary | 
-| :- | :- | 
-| Clone |  | 
+| Returns | Name | Summary | 
+| :-: | :- | :- | 
+| `HatchPattern` | [Clone](ACadSharp.Entities.HatchPattern.Clone) |  | 
 

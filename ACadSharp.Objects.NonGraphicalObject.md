@@ -2,15 +2,25 @@
 
 The standard class for a basic CAD non-graphical object.
 
+## Definition
+
+**Namespace:** [ACadSharp.Objects](ACadSharp.Objects)
+
+**C#**
+
+```C#
+public abstractclass NonGraphicalObject
+```
+
 ## Properties
 
-| Name | Summary | 
-| :- | :- | 
-| Name |  | 
+| Returns | Name | Summary | 
+| :-: | :- | :- | 
+| `String` | [Name](ACadSharp.Objects.NonGraphicalObject.Name) | Name identifier for this object | 
 
 ## Methods
 
-| Name | Summary | 
-| :- | :- | 
-| ToString |  | 
+| Returns | Name | Summary | 
+| :-: | :- | :- | 
+| `String` | [ToString](ACadSharp.Objects.NonGraphicalObject.ToString) |  | 
 

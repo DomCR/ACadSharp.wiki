@@ -2,31 +2,46 @@
 
 Represents a <see cref="T:ACadSharp.Tables.BlockRecord" /> entry
 
+## Remarks
+
+Object name <see cref="F:ACadSharp.DxfFileToken.TableBlockRecord" /> <br />
+Dxf class name <see cref="F:ACadSharp.DxfSubclassMarker.BlockRecord" />
+
+## Definition
+
+**Namespace:** [ACadSharp.Tables](ACadSharp.Tables)
+
+**C#**
+
+```C#
+public class BlockRecord
+```
+
 ## Properties
 
-| Name | Summary | 
-| :- | :- | 
-| ObjectType |  | 
-| ObjectName |  | 
-| SubclassMarker |  | 
-| Units | Block insertion units | 
-| Flags |  | 
-| IsExplodable | Specifies whether the block can be exploded | 
-| CanScale | Specifies the scaling allowed for the block | 
-| Preview | DXF: Binary data for bitmap preview | 
-| Layout | Associated Layout | 
-| AttributeDefinitions | Attribute definitions in this block | 
-| HasAttributes | Flag indicating if the Block has Attributes attached | 
-| Viewports | Viewports attached to this block | 
-| Entities | Entities owned by this block | 
-| SortEntitiesTable | Sort entities table for this block record. | 
-| BlockEntity | Block entity for this record | 
-| BlockEnd | End block entity for this Block record. | 
+| Returns | Name | Summary | 
+| :-: | :- | :- | 
+| `IEnumerable`1` | [AttributeDefinitions](ACadSharp.Tables.BlockRecord.AttributeDefinitions) | Attribute definitions in this block | 
+| `BlockEnd` | [BlockEnd](ACadSharp.Tables.BlockRecord.BlockEnd) | End block entity for this Block record. | 
+| `Block` | [BlockEntity](ACadSharp.Tables.BlockRecord.BlockEntity) | Block entity for this record | 
+| `Boolean` | [CanScale](ACadSharp.Tables.BlockRecord.CanScale) | Specifies the scaling allowed for the block | 
+| `CadObjectCollection`1` | [Entities](ACadSharp.Tables.BlockRecord.Entities) | Entities owned by this block | 
+| `BlockTypeFlags` | [Flags](ACadSharp.Tables.BlockRecord.Flags) |  | 
+| `Boolean` | [HasAttributes](ACadSharp.Tables.BlockRecord.HasAttributes) | Flag indicating if the Block has Attributes attached | 
+| `Boolean` | [IsExplodable](ACadSharp.Tables.BlockRecord.IsExplodable) | Specifies whether the block can be exploded | 
+| `Layout` | [Layout](ACadSharp.Tables.BlockRecord.Layout) | Associated Layout | 
+| `String` | [ObjectName](ACadSharp.Tables.BlockRecord.ObjectName) |  | 
+| `ObjectType` | [ObjectType](ACadSharp.Tables.BlockRecord.ObjectType) |  | 
+| `Byte[]` | [Preview](ACadSharp.Tables.BlockRecord.Preview) | DXF: Binary data for bitmap preview | 
+| `SortEntitiesTable` | [SortEntitiesTable](ACadSharp.Tables.BlockRecord.SortEntitiesTable) | Sort entities table for this block record. | 
+| `String` | [SubclassMarker](ACadSharp.Tables.BlockRecord.SubclassMarker) |  | 
+| `UnitsType` | [Units](ACadSharp.Tables.BlockRecord.Units) | Block insertion units | 
+| `IEnumerable`1` | [Viewports](ACadSharp.Tables.BlockRecord.Viewports) | Viewports attached to this block | 
 
 ## Methods
 
-| Name | Summary | 
-| :- | :- | 
-| CreateSortEntitiesTable |  | 
-| Clone |  | 
+| Returns | Name | Summary | 
+| :-: | :- | :- | 
+| `CadObject` | [Clone](ACadSharp.Tables.BlockRecord.Clone) |  | 
+| `SortEntitiesTable` | [CreateSortEntitiesTable](ACadSharp.Tables.BlockRecord.CreateSortEntitiesTable) |  | 
 

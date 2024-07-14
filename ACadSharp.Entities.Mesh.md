@@ -2,17 +2,32 @@
 
 Represents a <see cref="T:ACadSharp.Entities.Mesh" /> entity.
 
+## Remarks
+
+Object name <see cref="F:ACadSharp.DxfFileToken.EntityMesh" /> <br />
+Dxf class name <see cref="F:ACadSharp.DxfSubclassMarker.Mesh" />
+
+## Definition
+
+**Namespace:** [ACadSharp.Entities](ACadSharp.Entities)
+
+**C#**
+
+```C#
+public class Mesh
+```
+
 ## Properties
 
-| Name | Summary | 
-| :- | :- | 
-| ObjectType |  | 
-| ObjectName |  | 
-| SubclassMarker |  | 
-| Version | Version number | 
-| BlendCrease | Blend Crease flag | 
-| SubdivisionLevel | Number of subdivision level | 
-| Vertices | Vertex count of level 0 | 
-| Faces | Face list of level 0 | 
-| Edges | Edges of level 0 | 
+| Returns | Name | Summary | 
+| :-: | :- | :- | 
+| `Boolean` | [BlendCrease](ACadSharp.Entities.Mesh.BlendCrease) | Blend Crease flag | 
+| `List`1` | [Edges](ACadSharp.Entities.Mesh.Edges) | Edges of level 0 | 
+| `List`1` | [Faces](ACadSharp.Entities.Mesh.Faces) | Face list of level 0 | 
+| `String` | [ObjectName](ACadSharp.Entities.Mesh.ObjectName) |  | 
+| `ObjectType` | [ObjectType](ACadSharp.Entities.Mesh.ObjectType) |  | 
+| `String` | [SubclassMarker](ACadSharp.Entities.Mesh.SubclassMarker) |  | 
+| `Int32` | [SubdivisionLevel](ACadSharp.Entities.Mesh.SubdivisionLevel) | Number of subdivision level | 
+| `Int16` | [Version](ACadSharp.Entities.Mesh.Version) | Version number | 
+| `List`1` | [Vertices](ACadSharp.Entities.Mesh.Vertices) | Vertex count of level 0 | 
 

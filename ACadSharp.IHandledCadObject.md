@@ -2,9 +2,19 @@
 
 Defines a CadObject with a unique handle
 
+## Definition
+
+**Namespace:** [ACadSharp](ACadSharp)
+
+**C#**
+
+```C#
+public interface IHandledCadObject
+```
+
 ## Properties
 
-| Name | Summary | 
-| :- | :- | 
-| Handle | Unique handle for this object | 
+| Returns | Name | Summary | 
+| :-: | :- | :- | 
+| `UInt64` | [Handle](ACadSharp.IHandledCadObject.Handle) | Unique handle for this object | 
 

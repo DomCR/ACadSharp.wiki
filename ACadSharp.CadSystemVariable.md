@@ -2,15 +2,25 @@
 
 
 
+## Definition
+
+**Namespace:** [ACadSharp](ACadSharp)
+
+**C#**
+
+```C#
+public class CadSystemVariable
+```
+
 ## Properties
 
-| Name | Summary | 
-| :- | :- | 
-| Name |  | 
+| Returns | Name | Summary | 
+| :-: | :- | :- | 
+| `String` | [Name](ACadSharp.CadSystemVariable.Name) |  | 
 
 ## Methods
 
-| Name | Summary | 
-| :- | :- | 
-| GetValue |  | 
+| Returns | Name | Summary | 
+| :-: | :- | :- | 
+| `Object` | [GetValue\<THeader\>(THeader)](ACadSharp.CadSystemVariable.GetValue_THeader_(THeader)) |  | 
 

@@ -2,12 +2,27 @@
 
 Represents a <see cref="T:ACadSharp.Entities.DimensionLinear" /> entity.
 
+## Remarks
+
+Object name <see cref="F:ACadSharp.DxfFileToken.EntityDimension" /> <br />
+Dxf class name <see cref="F:ACadSharp.DxfSubclassMarker.LinearDimension" />
+
+## Definition
+
+**Namespace:** [ACadSharp.Entities](ACadSharp.Entities)
+
+**C#**
+
+```C#
+public class DimensionLinear
+```
+
 ## Properties
 
-| Name | Summary | 
-| :- | :- | 
-| ObjectType |  | 
-| ObjectName |  | 
-| SubclassMarker |  | 
-| Rotation | Angle of rotated, horizontal, or vertical dimensions | 
+| Returns | Name | Summary | 
+| :-: | :- | :- | 
+| `String` | [ObjectName](ACadSharp.Entities.DimensionLinear.ObjectName) |  | 
+| `ObjectType` | [ObjectType](ACadSharp.Entities.DimensionLinear.ObjectType) |  | 
+| `Double` | [Rotation](ACadSharp.Entities.DimensionLinear.Rotation) | Angle of rotated, horizontal, or vertical dimensions | 
+| `String` | [SubclassMarker](ACadSharp.Entities.DimensionLinear.SubclassMarker) |  | 
 

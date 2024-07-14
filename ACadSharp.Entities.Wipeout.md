@@ -2,11 +2,26 @@
 
 Represents a <see cref="T:ACadSharp.Entities.Wipeout" /> entity.
 
+## Remarks
+
+Object name <see cref="F:ACadSharp.DxfFileToken.EntityWipeout" /> <br />
+Dxf class name <see cref="F:ACadSharp.DxfSubclassMarker.Wipeout" />
+
+## Definition
+
+**Namespace:** [ACadSharp.Entities](ACadSharp.Entities)
+
+**C#**
+
+```C#
+public class Wipeout
+```
+
 ## Properties
 
-| Name | Summary | 
-| :- | :- | 
-| ObjectType |  | 
-| ObjectName |  | 
-| SubclassMarker |  | 
+| Returns | Name | Summary | 
+| :-: | :- | :- | 
+| `String` | [ObjectName](ACadSharp.Entities.Wipeout.ObjectName) |  | 
+| `ObjectType` | [ObjectType](ACadSharp.Entities.Wipeout.ObjectType) |  | 
+| `String` | [SubclassMarker](ACadSharp.Entities.Wipeout.SubclassMarker) |  | 
 

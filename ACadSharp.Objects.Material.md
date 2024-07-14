@@ -2,10 +2,20 @@
 
 
 
+## Definition
+
+**Namespace:** [ACadSharp.Objects](ACadSharp.Objects)
+
+**C#**
+
+```C#
+public class Material
+```
+
 ## Properties
 
-| Name | Summary | 
-| :- | :- | 
-| ObjectType |  | 
-| SubclassMarker |  | 
+| Returns | Name | Summary | 
+| :-: | :- | :- | 
+| `ObjectType` | [ObjectType](ACadSharp.Objects.Material.ObjectType) |  | 
+| `String` | [SubclassMarker](ACadSharp.Objects.Material.SubclassMarker) |  | 
 

@@ -2,10 +2,20 @@
 
 
 
+## Definition
+
+**Namespace:** [ACadSharp](ACadSharp)
+
+**C#**
+
+```C#
+public class DxfClassMap
+```
+
 ## Methods
 
-| Name | Summary | 
-| :- | :- | 
-| ClearCache | Clears the map cache. | 
-| ToString |  | 
+| Returns | Name | Summary | 
+| :-: | :- | :- | 
+| `Void` | [ClearCache](ACadSharp.DxfClassMap.ClearCache) | Clears the map cache. | 
+| `String` | [ToString](ACadSharp.DxfClassMap.ToString) |  | 
 

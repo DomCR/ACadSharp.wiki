@@ -2,15 +2,30 @@
 
 Represents a <see cref="T:ACadSharp.Entities.DimensionAngular3Pt" /> entity.
 
+## Remarks
+
+Object name <see cref="F:ACadSharp.DxfFileToken.EntityDimension" /> <br />
+Dxf class name <see cref="F:ACadSharp.DxfSubclassMarker.Angular3PointDimension" />
+
+## Definition
+
+**Namespace:** [ACadSharp.Entities](ACadSharp.Entities)
+
+**C#**
+
+```C#
+public class DimensionAngular3Pt
+```
+
 ## Properties
 
-| Name | Summary | 
-| :- | :- | 
-| ObjectType |  | 
-| ObjectName |  | 
-| SubclassMarker |  | 
-| FirstPoint | Definition point for linear and angular dimensions (in WCS) | 
-| SecondPoint | Definition point for linear and angular dimensions (in WCS) | 
-| AngleVertex | Definition point for diameter, radius, and angular dimensions (in WCS) | 
-| Measurement |  | 
+| Returns | Name | Summary | 
+| :-: | :- | :- | 
+| `XYZ` | [AngleVertex](ACadSharp.Entities.DimensionAngular3Pt.AngleVertex) | Definition point for diameter, radius, and angular dimensions (in WCS) | 
+| `XYZ` | [FirstPoint](ACadSharp.Entities.DimensionAngular3Pt.FirstPoint) | Definition point for linear and angular dimensions (in WCS) | 
+| `Double` | [Measurement](ACadSharp.Entities.DimensionAngular3Pt.Measurement) |  | 
+| `String` | [ObjectName](ACadSharp.Entities.DimensionAngular3Pt.ObjectName) |  | 
+| `ObjectType` | [ObjectType](ACadSharp.Entities.DimensionAngular3Pt.ObjectType) |  | 
+| `XYZ` | [SecondPoint](ACadSharp.Entities.DimensionAngular3Pt.SecondPoint) | Definition point for linear and angular dimensions (in WCS) | 
+| `String` | [SubclassMarker](ACadSharp.Entities.DimensionAngular3Pt.SubclassMarker) |  | 
 

@@ -2,17 +2,32 @@
 
 Represents a <see cref="T:ACadSharp.Blocks.BlockEnd" /> entity
 
+## Remarks
+
+Object name <see cref="F:ACadSharp.DxfFileToken.EndBlock" /> <br />
+Dxf class name <see cref="F:ACadSharp.DxfSubclassMarker.BlockEnd" />
+
+## Definition
+
+**Namespace:** [ACadSharp.Blocks](ACadSharp.Blocks)
+
+**C#**
+
+```C#
+public class BlockEnd
+```
+
 ## Properties
 
-| Name | Summary | 
-| :- | :- | 
-| ObjectName |  | 
-| ObjectType |  | 
-| SubclassMarker |  | 
+| Returns | Name | Summary | 
+| :-: | :- | :- | 
+| `String` | [ObjectName](ACadSharp.Blocks.BlockEnd.ObjectName) |  | 
+| `ObjectType` | [ObjectType](ACadSharp.Blocks.BlockEnd.ObjectType) |  | 
+| `String` | [SubclassMarker](ACadSharp.Blocks.BlockEnd.SubclassMarker) |  | 
 
 ## Methods
 
-| Name | Summary | 
-| :- | :- | 
-| Clone |  | 
+| Returns | Name | Summary | 
+| :-: | :- | :- | 
+| `CadObject` | [Clone](ACadSharp.Blocks.BlockEnd.Clone) |  | 
 

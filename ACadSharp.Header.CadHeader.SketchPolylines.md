@@ -1,0 +1,19 @@
+# SketchPolylines Property
+
+Determines the object type created by the SKETCH command
+System variable SKPOLY
+
+## Definition
+
+**Namespace:** [ACadSharp.Header.CadHeader](ACadSharp.Header.CadHeader)
+
+**C#**
+
+```C#
+public Boolean SketchPolylines { get; set; }
+```
+
+### Property Value
+
+Boolean
+

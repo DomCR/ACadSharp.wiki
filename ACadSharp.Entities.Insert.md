@@ -2,31 +2,46 @@
 
 Represents a <see cref="T:ACadSharp.Entities.Insert" /> entity.
 
+## Remarks
+
+Object name <see cref="F:ACadSharp.DxfFileToken.EntityInsert" /> <br />
+Dxf class name <see cref="F:ACadSharp.DxfSubclassMarker.Insert" />
+
+## Definition
+
+**Namespace:** [ACadSharp.Entities](ACadSharp.Entities)
+
+**C#**
+
+```C#
+public class Insert
+```
+
 ## Properties
 
-| Name | Summary | 
-| :- | :- | 
-| ObjectType |  | 
-| ObjectName |  | 
-| SubclassMarker |  | 
-| Block | Gets the insert block definition | 
-| InsertPoint | A 3D WCS coordinate representing the insertion or origin point. | 
-| XScale | X scale factor  | 
-| YScale | Y scale factor  | 
-| ZScale | Z scale factor  | 
-| Rotation | Specifies the rotation angle for the object. | 
-| Normal | Specifies the three-dimensional normal unit vector for the object. | 
-| ColumnCount | Column count | 
-| RowCount | Row count | 
-| ColumnSpacing | Column spacing | 
-| RowSpacing | Row spacing | 
-| HasAttributes | True if the insert has attribute entities in it | 
-| Attributes | Attributes from the block reference | 
+| Returns | Name | Summary | 
+| :-: | :- | :- | 
+| `SeqendCollection`1` | [Attributes](ACadSharp.Entities.Insert.Attributes) | Attributes from the block reference | 
+| `BlockRecord` | [Block](ACadSharp.Entities.Insert.Block) | Gets the insert block definition | 
+| `UInt16` | [ColumnCount](ACadSharp.Entities.Insert.ColumnCount) | Column count | 
+| `Double` | [ColumnSpacing](ACadSharp.Entities.Insert.ColumnSpacing) | Column spacing | 
+| `Boolean` | [HasAttributes](ACadSharp.Entities.Insert.HasAttributes) | True if the insert has attribute entities in it | 
+| `XYZ` | [InsertPoint](ACadSharp.Entities.Insert.InsertPoint) | A 3D WCS coordinate representing the insertion or origin point. | 
+| `XYZ` | [Normal](ACadSharp.Entities.Insert.Normal) | Specifies the three-dimensional normal unit vector for the object. | 
+| `String` | [ObjectName](ACadSharp.Entities.Insert.ObjectName) |  | 
+| `ObjectType` | [ObjectType](ACadSharp.Entities.Insert.ObjectType) |  | 
+| `Double` | [Rotation](ACadSharp.Entities.Insert.Rotation) | Specifies the rotation angle for the object. | 
+| `UInt16` | [RowCount](ACadSharp.Entities.Insert.RowCount) | Row count | 
+| `Double` | [RowSpacing](ACadSharp.Entities.Insert.RowSpacing) | Row spacing | 
+| `String` | [SubclassMarker](ACadSharp.Entities.Insert.SubclassMarker) |  | 
+| `Double` | [XScale](ACadSharp.Entities.Insert.XScale) | X scale factor  | 
+| `Double` | [YScale](ACadSharp.Entities.Insert.YScale) | Y scale factor  | 
+| `Double` | [ZScale](ACadSharp.Entities.Insert.ZScale) | Z scale factor  | 
 
 ## Methods
 
-| Name | Summary | 
-| :- | :- | 
-| UpdateAttributes | Updates all attribute definitions contained in the block reference as Attribute entitites in the insert | 
-| Clone |  | 
+| Returns | Name | Summary | 
+| :-: | :- | :- | 
+| `CadObject` | [Clone](ACadSharp.Entities.Insert.Clone) |  | 
+| `Void` | [UpdateAttributes](ACadSharp.Entities.Insert.UpdateAttributes) | Updates all attribute definitions contained in the block reference as Attribute entitites in the insert | 
 

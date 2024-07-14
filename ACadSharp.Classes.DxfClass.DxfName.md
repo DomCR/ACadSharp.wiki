@@ -1,0 +1,18 @@
+# DxfName Property
+
+Class DXF record name; always unique
+
+## Definition
+
+**Namespace:** [ACadSharp.Classes.DxfClass](ACadSharp.Classes.DxfClass)
+
+**C#**
+
+```C#
+public String DxfName { get; set; }
+```
+
+### Property Value
+
+String
+
