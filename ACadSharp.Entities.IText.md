@@ -1,6 +1,6 @@
 # IText Class
 
-
+Common interface for all text entities in the drawing.
 
 ## Definition
 

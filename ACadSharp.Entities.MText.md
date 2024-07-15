@@ -34,7 +34,7 @@ public class MText
 This value will always be equal to or less than the value of group code 41  | 
 | `XYZ` | [InsertPoint](ACadSharp.Entities.MText.InsertPoint) | A 3D WCS coordinate representing the insertion or origin point. | 
 | `Boolean` | [IsAnnotative](ACadSharp.Entities.MText.IsAnnotative) |  | 
-| `Double` | [LineSpacing](ACadSharp.Entities.MText.LineSpacing) | Mtext line spacing factor  | 
+| `Double` | [LineSpacing](ACadSharp.Entities.MText.LineSpacing) | Mtext line spacing factor. | 
 | `LineSpacingStyleType` | [LineSpacingStyle](ACadSharp.Entities.MText.LineSpacingStyle) | Mtext line spacing style  | 
 | `XYZ` | [Normal](ACadSharp.Entities.MText.Normal) | Specifies the three-dimensional normal unit vector for the object. | 
 | `String` | [ObjectName](ACadSharp.Entities.MText.ObjectName) |  | 
@@ -45,8 +45,7 @@ This value will always be equal to or less than the value of group code 41  |
 | `TextStyle` | [Style](ACadSharp.Entities.MText.Style) | Style of this text entity. | 
 | `String` | [SubclassMarker](ACadSharp.Entities.MText.SubclassMarker) |  | 
 | `String` | [Value](ACadSharp.Entities.MText.Value) | Specifies the text string for the entity. | 
-| `Double` | [VerticalWidth](ACadSharp.Entities.MText.VerticalWidth) | Horizontal width of the characters that make up the mtext entity.
-This value will always be equal to or less than the value of group code 41  | 
+| `Double` | [VerticalHeight](ACadSharp.Entities.MText.VerticalHeight) | Vertical height of the mtext entity | 
 
 ## Methods
 

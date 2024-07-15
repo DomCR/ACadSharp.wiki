@@ -43,7 +43,7 @@
 | [Insert](ACadSharp.Entities.Insert) | Represents a <see cref="T:ACadSharp.Entities.Insert" /> entity. | 
 | [InvisibleEdgeFlags](ACadSharp.Entities.InvisibleEdgeFlags) | Defines which edges are hidden. | 
 | [IPolyline](ACadSharp.Entities.IPolyline) |  | 
-| [IText](ACadSharp.Entities.IText) |  | 
+| [IText](ACadSharp.Entities.IText) | Common interface for all text entities in the drawing. | 
 | [IVertex](ACadSharp.Entities.IVertex) |  | 
 | [KnotParameterization](ACadSharp.Entities.KnotParameterization) | Knot parameterization | 
 | [Leader](ACadSharp.Entities.Leader) | Represents a <see cref="T:ACadSharp.Entities.Leader" /> entity. | 

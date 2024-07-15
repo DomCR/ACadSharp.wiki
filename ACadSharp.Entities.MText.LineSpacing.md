@@ -1,6 +1,6 @@
 # LineSpacing Property
 
-Mtext line spacing factor 
+Mtext line spacing factor.
 
 ## Remarks
 
