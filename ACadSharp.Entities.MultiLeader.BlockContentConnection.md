@@ -1,6 +1,15 @@
 # BlockContentConnection Property
 
-Block Content Connection Type
+Gets or sets a value indicating whether the multileader connects to the content-block extents
+or to the content-block base point
+when the <see cref="F:ACadSharp.Entities.MultiLeaderPropertyOverrideFlags.BlockContentConnection" /> flag is set in the
+<see cref="P:ACadSharp.Entities.MultiLeader.PropertyOverrideFlags" /> property.
+
+## Remarks
+
+This property is also exposed by the <see cref="T:ACadSharp.Objects.MultiLeaderAnnotContext" /> class. Values
+should be equal, the value <see cref="P:ACadSharp.Objects.MultiLeaderAnnotContext.BlockContentConnection" /> is
+assumed to be used.
 
 ## Definition
 

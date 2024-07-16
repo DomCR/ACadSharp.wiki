@@ -12,7 +12,7 @@
 | [AttributeFlags](ACadSharp.Entities.AttributeFlags) | Attribute flags. | 
 | [AttributeType](ACadSharp.Entities.AttributeType) |  | 
 | [BackgroundFillFlags](ACadSharp.Entities.BackgroundFillFlags) | Represents a background fill flags | 
-| [BlockContentConnectionType](ACadSharp.Entities.BlockContentConnectionType) |  | 
+| [BlockContentConnectionType](ACadSharp.Entities.BlockContentConnectionType) | The values of this enum indicate how the multileader connects to the content block. | 
 | [BoundaryPathFlags](ACadSharp.Entities.BoundaryPathFlags) | Defines the boundary path type of the hatch. | 
 | [CadImageBase](ACadSharp.Entities.CadImageBase) |  | 
 | [Circle](ACadSharp.Entities.Circle) | Represents a <see cref="T:ACadSharp.Entities.Circle" /> entity. | 

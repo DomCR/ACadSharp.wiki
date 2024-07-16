@@ -1,6 +1,6 @@
 # HasContentsBlock Property
 
-Has contents block
+Gets or sets a value indicating that the multileader has a content block.
 
 ## Definition
 

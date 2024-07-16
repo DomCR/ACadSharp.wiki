@@ -1,6 +1,7 @@
 # BoundaryWidth Property
 
-Boundary width
+Boundary width (DXF Reference: TextWidth)
+Value seems to be always zero.
 
 ## Definition
 

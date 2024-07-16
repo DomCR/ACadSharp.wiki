@@ -1,6 +1,17 @@
 # TextStyle Property
 
-Text Style
+Gets or sets the <see cref="P:ACadSharp.Entities.MultiLeader.TextStyle" /> to be used to display the text label of this
+<see cref="T:ACadSharp.Entities.MultiLeader" />.
+This property overrides the value from <see cref="T:ACadSharp.Objects.MultiLeaderStyle" />
+when the <see cref="F:ACadSharp.Entities.MultiLeaderPropertyOverrideFlags.TextStyle" /> flag is set in the
+<see cref="P:ACadSharp.Entities.MultiLeader.PropertyOverrideFlags" /> property.
+
+## Remarks
+
+This property is also exposed by the <see cref="T:ACadSharp.Objects.MultiLeaderAnnotContext" /> class
+(<see cref="P:ACadSharp.Objects.MultiLeaderAnnotContext.TextStyle" />).
+Values should be equal, the <see cref="P:ACadSharp.Objects.MultiLeaderAnnotContext.TextStyle" />
+is assumed to be used.
 
 ## Definition
 

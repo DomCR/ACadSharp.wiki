@@ -1,6 +1,7 @@
 # ContentType Property
 
-Content Type
+Gets or sets a value indicating whether the content of this <see cref="T:ACadSharp.Entities.MultiLeader" />
+is a text label, a content block, or a tolerance.
 
 ## Definition
 

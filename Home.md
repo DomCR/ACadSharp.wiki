@@ -54,7 +54,8 @@ C# library to read/write cad files like dxf/dwg.
 | [TextAngleType](ACadSharp.TextAngleType) |  | 
 | [TextAttachmentDirectionType](ACadSharp.TextAttachmentDirectionType) |  | 
 | [TextAttachmentPointType](ACadSharp.TextAttachmentPointType) |  | 
-| [TextAttachmentType](ACadSharp.TextAttachmentType) |  | 
+| [TextAttachmentType](ACadSharp.TextAttachmentType) | Text attachment type, controls how the text label of a <see cref="T:ACadSharp.Entities.MultiLeader" /> is to placed
+relative to the landing point. | 
 | [Transparency](ACadSharp.Transparency) |  | 
 
 
@@ -107,7 +108,7 @@ C# library to read/write cad files like dxf/dwg.
 | [AttributeFlags](ACadSharp.Entities.AttributeFlags) | Attribute flags. | 
 | [AttributeType](ACadSharp.Entities.AttributeType) |  | 
 | [BackgroundFillFlags](ACadSharp.Entities.BackgroundFillFlags) | Represents a background fill flags | 
-| [BlockContentConnectionType](ACadSharp.Entities.BlockContentConnectionType) |  | 
+| [BlockContentConnectionType](ACadSharp.Entities.BlockContentConnectionType) | The values of this enum indicate how the multileader connects to the content block. | 
 | [BoundaryPathFlags](ACadSharp.Entities.BoundaryPathFlags) | Defines the boundary path type of the hatch. | 
 | [CadImageBase](ACadSharp.Entities.CadImageBase) |  | 
 | [Circle](ACadSharp.Entities.Circle) | Represents a <see cref="T:ACadSharp.Entities.Circle" /> entity. | 
@@ -271,7 +272,9 @@ C# library to read/write cad files like dxf/dwg.
 | [LeaderContentType](ACadSharp.Objects.LeaderContentType) |  | 
 | [LeaderDrawOrderType](ACadSharp.Objects.LeaderDrawOrderType) | Specifies the draw order of a <see cref="T:ACadSharp.Objects.MultiLeaderAnnotContext.LeaderRoot" />
 in a <see cref="T:ACadSharp.Entities.MultiLeader" /> entity. | 
-| [LeaderLinePropertOverrideFlags](ACadSharp.Objects.LeaderLinePropertOverrideFlags) |  | 
+| [LeaderLinePropertOverrideFlags](ACadSharp.Objects.LeaderLinePropertOverrideFlags) | These flags specify whether properties of a leader line primarily defined by the
+<see cref="T:ACadSharp.Objects.MultiLeaderStyle" /> object or overidden by properties of the <see cref="T:ACadSharp.Entities.MultiLeader" /> 
+object are overridden for an individual leader line. | 
 | [Material](ACadSharp.Objects.Material) |  | 
 | [MLineStyle](ACadSharp.Objects.MLineStyle) | Represents a <see cref="T:ACadSharp.Objects.MLineStyle" /> object | 
 | [MLineStyleFlags](ACadSharp.Objects.MLineStyleFlags) | Flags (bit-coded). | 

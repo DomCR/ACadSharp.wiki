@@ -21,7 +21,9 @@
 | [LeaderContentType](ACadSharp.Objects.LeaderContentType) |  | 
 | [LeaderDrawOrderType](ACadSharp.Objects.LeaderDrawOrderType) | Specifies the draw order of a <see cref="T:ACadSharp.Objects.MultiLeaderAnnotContext.LeaderRoot" />
 in a <see cref="T:ACadSharp.Entities.MultiLeader" /> entity. | 
-| [LeaderLinePropertOverrideFlags](ACadSharp.Objects.LeaderLinePropertOverrideFlags) |  | 
+| [LeaderLinePropertOverrideFlags](ACadSharp.Objects.LeaderLinePropertOverrideFlags) | These flags specify whether properties of a leader line primarily defined by the
+<see cref="T:ACadSharp.Objects.MultiLeaderStyle" /> object or overidden by properties of the <see cref="T:ACadSharp.Entities.MultiLeader" /> 
+object are overridden for an individual leader line. | 
 | [Material](ACadSharp.Objects.Material) |  | 
 | [MLineStyle](ACadSharp.Objects.MLineStyle) | Represents a <see cref="T:ACadSharp.Objects.MLineStyle" /> object | 
 | [MLineStyleFlags](ACadSharp.Objects.MLineStyleFlags) | Flags (bit-coded). | 

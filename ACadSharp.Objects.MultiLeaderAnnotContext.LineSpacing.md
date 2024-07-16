@@ -1,6 +1,6 @@
 # LineSpacing Property
 
-Line spacing style
+Gets or sets the line spacing style for the display of the text label.
 
 ## Definition
 

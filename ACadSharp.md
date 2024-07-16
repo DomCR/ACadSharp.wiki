@@ -46,6 +46,7 @@
 | [TextAngleType](ACadSharp.TextAngleType) |  | 
 | [TextAttachmentDirectionType](ACadSharp.TextAttachmentDirectionType) |  | 
 | [TextAttachmentPointType](ACadSharp.TextAttachmentPointType) |  | 
-| [TextAttachmentType](ACadSharp.TextAttachmentType) |  | 
+| [TextAttachmentType](ACadSharp.TextAttachmentType) | Text attachment type, controls how the text label of a <see cref="T:ACadSharp.Entities.MultiLeader" /> is to placed
+relative to the landing point. | 
 | [Transparency](ACadSharp.Transparency) |  | 
 

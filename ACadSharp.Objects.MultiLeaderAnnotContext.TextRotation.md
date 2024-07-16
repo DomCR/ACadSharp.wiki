@@ -1,6 +1,6 @@
 # TextRotation Property
 
-Rotation (radians)
+Gets or sets the rotation of the text label of the multileader.
 
 ## Definition
 
@@ -15,4 +15,8 @@ public Double TextRotation { get; set; }
 ### Property Value
 
 Double
+
+## Value
+
+The rotation angle in radians.
 

@@ -1,6 +1,9 @@
 # PropertyOverrideFlags Property
 
-Property Override Flag
+Gets or sets a value containing a list of flags indicating which multileader
+properties specified by the associated <see cref="T:ACadSharp.Objects.MultiLeaderStyle" /> 
+are to be overridden by properties specified by this <see cref="T:ACadSharp.Entities.MultiLeader" />
+or the attached <see cref="T:ACadSharp.Objects.MultiLeaderAnnotContext" />.
 
 ## Definition
 

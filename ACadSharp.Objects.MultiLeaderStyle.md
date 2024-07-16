@@ -4,7 +4,7 @@ Represents a <see cref="T:ACadSharp.Objects.MultiLeaderStyle" /> object.
 
 ## Remarks
 
-Object name <see cref="F:ACadSharp.DxfFileToken.EntityMLeaderStyle" /> <br />
+Object name <see cref="F:ACadSharp.DxfFileToken.ObjectMLeaderStyle" /> <br />
 Dxf class name <see cref="F:ACadSharp.DxfSubclassMarker.MLeaderStyle" />
 
 ## Definition

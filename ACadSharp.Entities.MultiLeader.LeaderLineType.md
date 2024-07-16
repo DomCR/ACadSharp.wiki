@@ -1,6 +1,17 @@
 # LeaderLineType Property
 
-Leader Line Type
+Gets or sets <see cref="T:ACadSharp.Tables.LineType" /> of the leader lines of this <see cref="T:ACadSharp.Entities.MultiLeader" />
+(see <see cref="P:ACadSharp.Objects.MultiLeaderStyle.LeaderLineType" />).
+This property overrides the value from <see cref="T:ACadSharp.Objects.MultiLeaderStyle" />
+when the <see cref="F:ACadSharp.Entities.MultiLeaderPropertyOverrideFlags.LeaderLineType" /> flag is set in the
+<see cref="P:ACadSharp.Entities.MultiLeader.PropertyOverrideFlags" /> property.
+
+## Remarks
+
+The setting for all leader lines can be overridden for each individual leader line by the
+<see cref="P:ACadSharp.Objects.MultiLeaderAnnotContext.LeaderLine.LineType" /> property when the
+<see cref="F:ACadSharp.Objects.LeaderLinePropertOverrideFlags.LineType" /> flag is set in the 
+<see cref="P:ACadSharp.Objects.MultiLeaderAnnotContext.LeaderLine.OverrideFlags" /> property.
 
 ## Definition
 

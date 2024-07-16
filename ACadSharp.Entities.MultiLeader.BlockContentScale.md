@@ -1,6 +1,15 @@
 # BlockContentScale Property
 
-Block Content Scale
+Gets or sets the scale factor for block content.
+This property overrides the value from <see cref="T:ACadSharp.Objects.MultiLeaderStyle" />
+when the <see cref="F:ACadSharp.Entities.MultiLeaderPropertyOverrideFlags.BlockContentScale" /> flag is set (see
+<see cref="P:ACadSharp.Entities.MultiLeader.PropertyOverrideFlags" /> property).
+
+## Remarks
+
+This property is also exposed by the <see cref="T:ACadSharp.Objects.MultiLeaderAnnotContext" /> class. Values
+should be equal, the value <see cref="P:ACadSharp.Objects.MultiLeaderAnnotContext.BlockContentScale" /> is
+assumed to be used.
 
 ## Definition
 

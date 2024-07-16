@@ -1,6 +1,6 @@
 # HasTextContents Property
 
-Has text contents
+Gets or sets a value indicating that the mutileader has a text label. 
 
 ## Definition
 

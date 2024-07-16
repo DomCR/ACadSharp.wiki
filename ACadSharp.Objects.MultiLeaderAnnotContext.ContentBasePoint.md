@@ -1,6 +1,11 @@
 # ContentBasePoint Property
 
-Content base point
+Gets or sets the content base point. This point is identical with the landing end
+point of the first leader.
+
+## Remarks
+
+This point 
 
 ## Definition
 

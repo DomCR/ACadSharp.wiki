@@ -1,6 +1,6 @@
 # TextNormal Property
 
-Normal vector
+Gets or sets the normal vector for the text label of the multileader.
 
 ## Definition
 

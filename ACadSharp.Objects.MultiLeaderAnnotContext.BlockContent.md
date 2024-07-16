@@ -1,7 +1,7 @@
 # BlockContent Property
 
 Gets a <see cref="T:ACadSharp.Tables.BlockRecord" /> containing elements
-to be drawn as content for the MultiLeader.
+to be drawn as content for the multileader.
 
 ## Definition
 

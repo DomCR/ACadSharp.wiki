@@ -1,6 +1,11 @@
 # LeaderRoots Property
 
-Leader Roots
+Gets the list of <see cref="T:ACadSharp.Objects.MultiLeaderAnnotContext.LeaderRoot" /> objects of the multileader.
+
+## Remarks
+
+A <see cref="T:ACadSharp.Entities.MultiLeader" /> can have one or two leader roots having one ore more
+leader lines each.
 
 ## Definition
 

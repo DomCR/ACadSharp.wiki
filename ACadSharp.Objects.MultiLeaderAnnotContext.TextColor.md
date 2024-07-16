@@ -1,6 +1,6 @@
 # TextColor Property
 
-Text color
+Gets or sets the color for the display of the text label
 
 ## Definition
 

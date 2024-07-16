@@ -1,11 +1,15 @@
 # TextLeftAttachment Property
 
-Style left text attachment type
+Gets or sets the text top attachment type (see <see cref="P:ACadSharp.Objects.MultiLeaderStyle.TextLeftAttachment" />).
+This property overrides the value from <see cref="T:ACadSharp.Objects.MultiLeaderStyle" />
+when the <see cref="F:ACadSharp.Entities.MultiLeaderPropertyOverrideFlags.TextLeftAttachment" /> flag is set (see
+<see cref="P:ACadSharp.Entities.MultiLeader.PropertyOverrideFlags" /> property).
 
 ## Remarks
 
-See also MLEADER style left text attachment type for values.
-Relevant if mleader attachment direction is horizontal.
+This property is also exposed by the <see cref="T:ACadSharp.Entities.MultiLeader" /> class
+(<see cref="P:ACadSharp.Entities.MultiLeader.TextLeftAttachment" />).
+Values should be equal, the value of this property is assumed to be used.
 
 ## Definition
 
@@ -20,4 +24,9 @@ public TextAttachmentType TextLeftAttachment { get; set; }
 ### Property Value
 
 TextAttachmentType
+
+## Value
+
+A <see cref="T:ACadSharp.TextAttachmentType" /> having the values 0-8 
+can be used ("horizontal" attachment types).
 

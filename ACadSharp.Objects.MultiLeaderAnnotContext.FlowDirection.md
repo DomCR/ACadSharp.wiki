@@ -1,6 +1,6 @@
 # FlowDirection Property
 
-Flow direction
+Gets or sets a value indicating the flow direction.
 
 ## Definition
 

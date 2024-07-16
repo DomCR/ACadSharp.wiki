@@ -1,6 +1,15 @@
 # TextTopAttachment Property
 
-Top text attachment direction.
+Gets or sets the text top attachment type (see <see cref="P:ACadSharp.Objects.MultiLeaderStyle.TextTopAttachment" />).
+This property override the value from <see cref="T:ACadSharp.Objects.MultiLeaderStyle" />
+when the <see cref="F:ACadSharp.Entities.MultiLeaderPropertyOverrideFlags.TextTopAttachment" /> flag is set (see
+<see cref="P:ACadSharp.Entities.MultiLeader.PropertyOverrideFlags" /> property).
+
+## Remarks
+
+This property is also exposed by the <see cref="T:ACadSharp.Objects.MultiLeaderAnnotContext" /> class. Values
+should be equal, the value <see cref="P:ACadSharp.Objects.MultiLeaderAnnotContext.TextTopAttachment" /> is
+assumed to be used.
 
 ## Definition
 
@@ -19,6 +28,7 @@ TextAttachmentType
 ## Value
 
 A <see cref="T:ACadSharp.TextAttachmentType" /> having the values
-	9 = Center
+	9 = Center,
 	10 = Underline and Center
+can be used ("vertical" attachment types).
 

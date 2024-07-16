@@ -1,6 +1,15 @@
 # TextRightAttachment Property
 
-Text Right Attachement Type
+Gets or sets the text right attachment type (see <see cref="P:ACadSharp.Objects.MultiLeaderStyle.TextRightAttachment" />).
+This property overrides the value from <see cref="T:ACadSharp.Objects.MultiLeaderStyle" />
+when the <see cref="F:ACadSharp.Entities.MultiLeaderPropertyOverrideFlags.TextRightAttachment" /> flag is set (see
+<see cref="P:ACadSharp.Entities.MultiLeader.PropertyOverrideFlags" /> property).
+
+## Remarks
+
+This property is also exposed by the <see cref="T:ACadSharp.Objects.MultiLeaderAnnotContext" /> class. Values
+should be equal, the value <see cref="P:ACadSharp.Objects.MultiLeaderAnnotContext.TextRightAttachment" /> is
+assumed to be used.
 
 ## Definition
 
@@ -15,4 +24,9 @@ public TextAttachmentType TextRightAttachment { get; set; }
 ### Property Value
 
 TextAttachmentType
+
+## Value
+
+A <see cref="T:ACadSharp.TextAttachmentType" /> having the values 0-8 can be used
+("horizontal" attachment types).
 

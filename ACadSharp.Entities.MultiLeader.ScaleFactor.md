@@ -1,6 +1,16 @@
 # ScaleFactor Property
 
-Scale Factor
+Gets or sets a scale factor (see <see cref="P:ACadSharp.Objects.MultiLeaderStyle.ScaleFactor" />).
+This property overrides the value from <see cref="T:ACadSharp.Objects.MultiLeaderStyle" />
+when the <see cref="F:ACadSharp.Entities.MultiLeaderPropertyOverrideFlags.ScaleFactor" /> flag is set (see
+<see cref="P:ACadSharp.Entities.MultiLeader.PropertyOverrideFlags" /> property).
+The scale factor is applied by AutoCAD.
+
+## Remarks
+
+This property is also exposed by the <see cref="T:ACadSharp.Objects.MultiLeaderAnnotContext" /> class. Values
+should be equal, the value <see cref="P:ACadSharp.Objects.MultiLeaderAnnotContext.ScaleFactor" /> is
+assumed to be relevant.
 
 ## Definition
 

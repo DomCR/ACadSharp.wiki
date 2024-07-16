@@ -1,6 +1,6 @@
 # LineSpacingFactor Property
 
-Line spacing factor
+Gets or sets the line-spacing factor for the display of the text label.
 
 ## Definition
 

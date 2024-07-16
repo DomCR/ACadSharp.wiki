@@ -1,6 +1,9 @@
 # TextAngle Property
 
-Text Angle Type
+Gets or sets a value indicating the text angle.
+This property overrides the value from <see cref="T:ACadSharp.Objects.MultiLeaderStyle" />
+when the <see cref="F:ACadSharp.Entities.MultiLeaderPropertyOverrideFlags.TextAngle" /> flag is set (see
+<see cref="P:ACadSharp.Entities.MultiLeader.PropertyOverrideFlags" /> property).
 
 ## Definition
 

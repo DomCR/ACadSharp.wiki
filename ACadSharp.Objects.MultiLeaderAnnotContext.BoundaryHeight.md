@@ -1,6 +1,7 @@
 # BoundaryHeight Property
 
-Boundary height
+Boundary height (DXF Reference: TextHeight)
+Value seems to be always zero.
 
 ## Definition
 
