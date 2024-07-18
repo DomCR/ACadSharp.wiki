@@ -1,10 +1,10 @@
 # ReadHeader Method
 
-Read the Cad header section of the file
+Read the Cad header section of the file.
 
 ## Definition
 
-**Namespace:** [ACadSharp.IO.CadReaderBase](ACadSharp.IO.CadReaderBase)
+**Namespace:** [ACadSharp.IO.CadReaderBase`1](ACadSharp.IO.CadReaderBase`1)
 
 **C#**
 

@@ -1,6 +1,6 @@
 # DwgReaderConfiguration Class
 
-
+Configuration for reading DWG files.
 
 ## Definition
 

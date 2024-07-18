@@ -1,6 +1,6 @@
 # DxfReaderConfiguration Class
 
-
+Configuration for reading DXF files.
 
 ## Definition
 

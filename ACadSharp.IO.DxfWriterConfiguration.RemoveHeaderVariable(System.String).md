@@ -4,11 +4,11 @@ Remove a Header variable name so is not added in the dxf document
 
 ## Remarks
 
-The name cannot be a in the <see cref="F:ACadSharp.IO.DxfWriterOptions.Variables" /> list
+The name cannot be a in the <see cref="F:ACadSharp.IO.DxfWriterConfiguration.Variables" /> list
 
 ## Definition
 
-**Namespace:** [ACadSharp.IO.DxfWriterOptions](ACadSharp.IO.DxfWriterOptions)
+**Namespace:** [ACadSharp.IO.DxfWriterConfiguration](ACadSharp.IO.DxfWriterConfiguration)
 
 **C#**
 

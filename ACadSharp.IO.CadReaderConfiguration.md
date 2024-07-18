@@ -1,6 +1,6 @@
 # CadReaderConfiguration Class
 
-
+Base configuration for all the <see cref="T:ACadSharp.IO.CadReaderBase`1" /> classes.
 
 ## Definition
 

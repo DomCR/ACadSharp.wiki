@@ -1,6 +1,6 @@
 # DwgWriter Class
 
-
+Class for writing a DWG from a <see cref="T:ACadSharp.CadDocument" />.
 
 ## Definition
 

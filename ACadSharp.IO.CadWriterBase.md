@@ -16,7 +16,7 @@ public abstractclass CadWriterBase
 
 | Returns | Name | Summary | 
 | :-: | :- | :- | 
-| `Boolean` | [CloseStream](ACadSharp.IO.CadWriterBase.CloseStream) | Notifies the writer to close the stream once the operation is completed | 
+| `Boolean` | [CloseStream](ACadSharp.IO.CadWriterBase.CloseStream) | Notifies the writer to close the stream once the operation is completed. | 
 
 ## Methods
 

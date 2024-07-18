@@ -232,17 +232,17 @@ relative to the landing point. |
 
 | Name | Summary | 
 | :- | :- | 
-| [CadReaderBase](ACadSharp.IO.CadReaderBase) |  | 
-| [CadReaderConfiguration](ACadSharp.IO.CadReaderConfiguration) |  | 
+| [CadReaderBase`1](ACadSharp.IO.CadReaderBase`1) | Base class for the DWG and DXF readers. | 
+| [CadReaderConfiguration](ACadSharp.IO.CadReaderConfiguration) | Base configuration for all the <see cref="T:ACadSharp.IO.CadReaderBase`1" /> classes. | 
 | [CadWriterBase](ACadSharp.IO.CadWriterBase) |  | 
-| [DwgReader](ACadSharp.IO.DwgReader) |  | 
-| [DwgReaderConfiguration](ACadSharp.IO.DwgReaderConfiguration) |  | 
-| [DwgWriter](ACadSharp.IO.DwgWriter) |  | 
-| [DxfReader](ACadSharp.IO.DxfReader) |  | 
-| [DxfReaderConfiguration](ACadSharp.IO.DxfReaderConfiguration) |  | 
-| [DxfWriter](ACadSharp.IO.DxfWriter) |  | 
-| [DxfWriterOptions](ACadSharp.IO.DxfWriterOptions) |  | 
-| [ICadReader](ACadSharp.IO.ICadReader) |  | 
+| [DwgReader](ACadSharp.IO.DwgReader) | Class for reading a DWG file into a <see cref="T:ACadSharp.CadDocument"></see>. | 
+| [DwgReaderConfiguration](ACadSharp.IO.DwgReaderConfiguration) | Configuration for reading DWG files. | 
+| [DwgWriter](ACadSharp.IO.DwgWriter) | Class for writing a DWG from a <see cref="T:ACadSharp.CadDocument" />. | 
+| [DxfReader](ACadSharp.IO.DxfReader) | Class for reading a DXF file into a <see cref="T:ACadSharp.CadDocument"></see>. | 
+| [DxfReaderConfiguration](ACadSharp.IO.DxfReaderConfiguration) | Configuration for reading DXF files. | 
+| [DxfWriter](ACadSharp.IO.DxfWriter) | Class for writing a DXF from a <see cref="T:ACadSharp.CadDocument" />. | 
+| [DxfWriterConfiguration](ACadSharp.IO.DxfWriterConfiguration) | Configuration for writing DWG files. | 
+| [ICadReader](ACadSharp.IO.ICadReader) | Common interface for the different Cad readers. | 
 | [ICadWriter](ACadSharp.IO.ICadWriter) |  | 
 | [NotificationEventArgs](ACadSharp.IO.NotificationEventArgs) |  | 
 | [NotificationEventHandler](ACadSharp.IO.NotificationEventHandler) |  | 

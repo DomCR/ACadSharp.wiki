@@ -1,6 +1,6 @@
 # Read Method
 
-Read the cad document
+Read the cad document.
 
 ## Definition
 

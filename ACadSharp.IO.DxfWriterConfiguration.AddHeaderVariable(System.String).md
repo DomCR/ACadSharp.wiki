@@ -8,7 +8,7 @@ The name of the variable must exist in <see cref="M:ACadSharp.Header.CadHeader.G
 
 ## Definition
 
-**Namespace:** [ACadSharp.IO.DxfWriterOptions](ACadSharp.IO.DxfWriterOptions)
+**Namespace:** [ACadSharp.IO.DxfWriterConfiguration](ACadSharp.IO.DxfWriterConfiguration)
 
 **C#**
 

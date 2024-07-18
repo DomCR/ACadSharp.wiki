@@ -4,7 +4,7 @@ Header variables to write in the dxf file
 
 ## Definition
 
-**Namespace:** [ACadSharp.IO.DxfWriterOptions](ACadSharp.IO.DxfWriterOptions)
+**Namespace:** [ACadSharp.IO.DxfWriterConfiguration](ACadSharp.IO.DxfWriterConfiguration)
 
 **C#**
 

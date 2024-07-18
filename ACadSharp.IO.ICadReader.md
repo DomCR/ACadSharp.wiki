@@ -1,6 +1,6 @@
 # ICadReader Class
 
-
+Common interface for the different Cad readers.
 
 ## Definition
 
@@ -16,6 +16,6 @@ public interface ICadReader
 
 | Returns | Name | Summary | 
 | :-: | :- | :- | 
-| `CadDocument` | [Read](ACadSharp.IO.ICadReader.Read) | Read the cad document | 
-| `CadHeader` | [ReadHeader](ACadSharp.IO.ICadReader.ReadHeader) | Read the Cad header section of the file | 
+| `CadDocument` | [Read](ACadSharp.IO.ICadReader.Read) | Read the cad document. | 
+| `CadHeader` | [ReadHeader](ACadSharp.IO.ICadReader.ReadHeader) | Read the Cad header section of the file. | 
 

@@ -1,6 +1,6 @@
 # CloseStream Property
 
-Notifies the writer to close the stream once the operation is completed
+Notifies the writer to close the stream once the operation is completed.
 
 ## Definition
 
@@ -18,5 +18,5 @@ Boolean
 
 ## Value
 
-true
+default: true
 
