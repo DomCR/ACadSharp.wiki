@@ -1,10 +1,10 @@
 # Entities Property
 
-Entities owned by this block
+Entities owned by this block.
 
 ## Remarks
 
-Entities with an owner cannot be added to another block
+Entities with an owner cannot be added to another block.
 
 ## Definition
 

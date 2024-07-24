@@ -9,7 +9,7 @@ Remove an entry from the collection.
 **C#**
 
 ```C#
-public Boolean Remove(System.String, T@)
+public virtualBoolean Remove(System.String, T@)
 ```
 
 ### Return Value

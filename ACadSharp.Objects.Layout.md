@@ -47,5 +47,6 @@ public class Layout
 
 | Returns | Name | Summary | 
 | :-: | :- | :- | 
+| `CadObject` | [Clone](ACadSharp.Objects.Layout.Clone) |  | 
 | `String` | [ToString](ACadSharp.Objects.Layout.ToString) |  | 
 

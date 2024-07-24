@@ -9,7 +9,7 @@ Associated Layout
 **C#**
 
 ```C#
-public Layout Layout { get; set; }
+public Layout Layout { get; internal set; }
 ```
 
 ### Property Value

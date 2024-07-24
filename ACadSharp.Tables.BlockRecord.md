@@ -25,7 +25,7 @@ public class BlockRecord
 | `BlockEnd` | [BlockEnd](ACadSharp.Tables.BlockRecord.BlockEnd) | End block entity for this Block record. | 
 | `Block` | [BlockEntity](ACadSharp.Tables.BlockRecord.BlockEntity) | Block entity for this record | 
 | `Boolean` | [CanScale](ACadSharp.Tables.BlockRecord.CanScale) | Specifies the scaling allowed for the block | 
-| `CadObjectCollection`1` | [Entities](ACadSharp.Tables.BlockRecord.Entities) | Entities owned by this block | 
+| `CadObjectCollection`1` | [Entities](ACadSharp.Tables.BlockRecord.Entities) | Entities owned by this block. | 
 | `BlockTypeFlags` | [Flags](ACadSharp.Tables.BlockRecord.Flags) |  | 
 | `Boolean` | [HasAttributes](ACadSharp.Tables.BlockRecord.HasAttributes) | Flag indicating if the Block has Attributes attached | 
 | `Boolean` | [IsExplodable](ACadSharp.Tables.BlockRecord.IsExplodable) | Specifies whether the block can be exploded | 
