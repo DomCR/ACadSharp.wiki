@@ -234,7 +234,8 @@ relative to the landing point. |
 | :- | :- | 
 | [CadReaderBase`1](ACadSharp.IO.CadReaderBase`1) | Base class for the DWG and DXF readers. | 
 | [CadReaderConfiguration](ACadSharp.IO.CadReaderConfiguration) | Base configuration for all the <see cref="T:ACadSharp.IO.CadReaderBase`1" /> classes. | 
-| [CadWriterBase](ACadSharp.IO.CadWriterBase) |  | 
+| [CadWriterBase`1](ACadSharp.IO.CadWriterBase`1) | Base class for the CAD writers. | 
+| [CadWriterConfiguration](ACadSharp.IO.CadWriterConfiguration) | Configuration for the <see cref="T:ACadSharp.IO.CadWriterBase`1" /> class. | 
 | [DwgReader](ACadSharp.IO.DwgReader) | Class for reading a DWG file into a <see cref="T:ACadSharp.CadDocument"></see>. | 
 | [DwgReaderConfiguration](ACadSharp.IO.DwgReaderConfiguration) | Configuration for reading DWG files. | 
 | [DwgWriter](ACadSharp.IO.DwgWriter) | Class for writing a DWG from a <see cref="T:ACadSharp.CadDocument" />. | 

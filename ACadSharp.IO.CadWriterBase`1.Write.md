@@ -4,7 +4,7 @@ Write the <see cref="T:ACadSharp.CadDocument" />
 
 ## Definition
 
-**Namespace:** [ACadSharp.IO.CadWriterBase](ACadSharp.IO.CadWriterBase)
+**Namespace:** [ACadSharp.IO.CadWriterBase`1](ACadSharp.IO.CadWriterBase`1)
 
 **C#**
 
