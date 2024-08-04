@@ -20,7 +20,7 @@ public class CadDocument
 | `BlockRecordsTable` | [BlockRecords](ACadSharp.CadDocument.BlockRecords) | The collection of all block records in the drawing | 
 | `DxfClassCollection` | [Classes](ACadSharp.CadDocument.Classes) | Dxf classes defined in this document | 
 | `DimensionStylesTable` | [DimensionStyles](ACadSharp.CadDocument.DimensionStyles) | The collection of all dimension styles in the drawing | 
-| `CadObjectCollection`1` | [Entities](ACadSharp.CadDocument.Entities) | Collection with all the entities in the drawing | 
+| `CadObjectCollection<Entity>` | [Entities](ACadSharp.CadDocument.Entities) | Collection with all the entities in the drawing | 
 | `GroupCollection` | [Groups](ACadSharp.CadDocument.Groups) | The collection of all groups in the drawing.  | 
 | `UInt64` | [Handle](ACadSharp.CadDocument.Handle) | The document handle is always 0, this field makes sure that no object overrides this value | 
 | `CadHeader` | [Header](ACadSharp.CadDocument.Header) | Contains all the header variables for this document. | 

@@ -10,6 +10,7 @@ Controls the horizontal positioning of dimension text
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public DimensionTextHorizontalAlignment TextHorizontalAlignment { get; set; }
 ```
 

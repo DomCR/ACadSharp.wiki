@@ -9,6 +9,7 @@ Hookline direction flag
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Boolean HookLineDirection { get; set; }
 ```
 

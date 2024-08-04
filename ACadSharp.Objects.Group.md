@@ -14,6 +14,8 @@ Dxf class name <see cref="F:ACadSharp.DxfSubclassMarker.Group" />
 **C#**
 
 ```C#
+DxfNameAttribute
+DxfSubClassAttribute
 public class Group
 ```
 
@@ -22,7 +24,7 @@ public class Group
 | Returns | Name | Summary | 
 | :-: | :- | :- | 
 | `String` | [Description](ACadSharp.Objects.Group.Description) | Group description | 
-| `Dictionary`2` | [Entities](ACadSharp.Objects.Group.Entities) | Entities in this group | 
+| `Dictionary<UInt64, Entity>` | [Entities](ACadSharp.Objects.Group.Entities) | Entities in this group | 
 | `Boolean` | [IsUnnamed](ACadSharp.Objects.Group.IsUnnamed) | If the group has an automatic generated name | 
 | `String` | [ObjectName](ACadSharp.Objects.Group.ObjectName) |  | 
 | `ObjectType` | [ObjectType](ACadSharp.Objects.Group.ObjectType) |  | 

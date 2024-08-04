@@ -9,6 +9,7 @@ Leader creation flag, AssociatedAnnotation type
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public LeaderCreationType CreationType { get; set; }
 ```
 

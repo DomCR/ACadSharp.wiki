@@ -13,6 +13,7 @@ System variable EXTMAX
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public XYZ ModelSpaceExtMax { get; set; }
 ```
 

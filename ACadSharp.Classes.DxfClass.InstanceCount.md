@@ -9,6 +9,7 @@ Instance count for a custom class
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Int32 InstanceCount { get; set; }
 ```
 

@@ -9,6 +9,7 @@ Direction
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public XYZ Direction { get; set; }
 ```
 

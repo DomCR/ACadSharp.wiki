@@ -13,6 +13,7 @@ System variable PUCSORGRIGHT
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public XYZ PaperSpaceOrthographicRightDOrigin { get; set; }
 ```
 

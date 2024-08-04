@@ -13,6 +13,7 @@ System variable DIMTM
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public Double DimensionMinusTolerance { get; set; }
 ```
 

@@ -13,6 +13,7 @@ System variable DIMALTU
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public LinearUnitFormat DimensionAlternateUnitFormat { get; set; }
 ```
 

@@ -13,6 +13,7 @@ System variable TDUSRTIMER
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public TimeSpan UserElapsedTimeSpan { get; set; }
 ```
 

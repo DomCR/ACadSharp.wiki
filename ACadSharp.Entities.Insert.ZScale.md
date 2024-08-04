@@ -9,6 +9,7 @@ Z scale factor
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Double ZScale { get; set; }
 ```
 

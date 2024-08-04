@@ -9,6 +9,7 @@ Application name. Posted in Alert box when a class definition listed in this sec
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public String ApplicationName { get; set; }
 ```
 

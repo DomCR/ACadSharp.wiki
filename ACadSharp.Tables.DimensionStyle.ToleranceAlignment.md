@@ -10,6 +10,7 @@ Gets or sets the vertical justification for tolerance values relative to the nom
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public ToleranceAlignment ToleranceAlignment { get; set; }
 ```
 

@@ -9,6 +9,7 @@ Dimension type
 **C#**
 
 ```C#
+FlagsAttribute
 [Flags]
 public sealedenum DimensionType
 ```

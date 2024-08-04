@@ -13,6 +13,7 @@ System variable DIMJOGANG
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public Double DimensionJoggedRadiusDimensionTransverseSegmentAngle { get; set; }
 ```
 

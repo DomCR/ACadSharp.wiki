@@ -9,6 +9,7 @@ Vert index BS 71 1 - based vertex index(see DXF doc)
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Int16 Index1 { get; set; }
 ```
 

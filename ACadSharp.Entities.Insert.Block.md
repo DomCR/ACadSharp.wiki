@@ -9,6 +9,7 @@ Gets the insert block definition
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public BlockRecord Block { get; internal set; }
 ```
 

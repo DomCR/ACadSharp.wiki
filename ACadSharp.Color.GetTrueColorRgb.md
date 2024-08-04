@@ -13,10 +13,10 @@ If the color is not <see cref="P:ACadSharp.Color.IsTrueColor" /> it will return 
 **C#**
 
 ```C#
-public ReadOnlySpan`1 GetTrueColorRgb
+public ReadOnlySpan<Byte> GetTrueColorRgb
 ```
 
 ### Return Value
 
-ReadOnlySpan`1
+ReadOnlySpan<Byte>
 

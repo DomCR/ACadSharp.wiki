@@ -9,6 +9,7 @@ Hard-pointer ID/handle to Material object
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Material Material { get; set; }
 ```
 

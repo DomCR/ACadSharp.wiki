@@ -9,6 +9,7 @@ Plot origin: Y value of origin offset in millimeters
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Double PlotOriginY { get; set; }
 ```
 

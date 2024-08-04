@@ -13,6 +13,7 @@ System variable DIMTFILL
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public DimensionTextBackgroundFillMode DimensionTextBackgroundFillMode { get; set; }
 ```
 

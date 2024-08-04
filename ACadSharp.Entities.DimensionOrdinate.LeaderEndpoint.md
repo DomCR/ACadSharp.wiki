@@ -9,6 +9,7 @@ Definition point for linear and angular dimensions (in WCS)
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public XYZ LeaderEndpoint { get; set; }
 ```
 

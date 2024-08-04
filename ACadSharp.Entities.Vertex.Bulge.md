@@ -9,6 +9,7 @@ The bulge is the tangent of one fourth the included angle for an arc segment, ma
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Double Bulge { get; set; }
 ```
 

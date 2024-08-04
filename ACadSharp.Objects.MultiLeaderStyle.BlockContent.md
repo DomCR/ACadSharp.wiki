@@ -18,6 +18,7 @@ property when the <see cref="F:ACadSharp.Entities.MultiLeaderPropertyOverrideFla
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public BlockRecord BlockContent { get; set; }
 ```
 

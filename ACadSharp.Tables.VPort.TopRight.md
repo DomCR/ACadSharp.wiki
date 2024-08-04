@@ -9,6 +9,7 @@ Upper-right corner of viewport
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public XY TopRight { get; set; }
 ```
 

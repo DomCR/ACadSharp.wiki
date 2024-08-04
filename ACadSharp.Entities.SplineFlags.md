@@ -9,6 +9,7 @@ Defines the spline flags
 **C#**
 
 ```C#
+FlagsAttribute
 [Flags]
 public sealedenum SplineFlags
 ```

@@ -13,6 +13,7 @@ System variable DIMAPOST
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public String DimensionAlternateDimensioningSuffix { get; set; }
 ```
 

@@ -26,6 +26,7 @@ for each layout viewport to accommodate viewport scaling.
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Double LinearScaleFactor { get; set; }
 ```
 

@@ -10,6 +10,7 @@ Controls suppression of the first dimension line and arrowhead
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Boolean SuppressFirstDimensionLine { get; set; }
 ```
 

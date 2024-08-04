@@ -14,6 +14,8 @@ Dxf class name <see cref="F:ACadSharp.DxfSubclassMarker.Angular3PointDimension" 
 **C#**
 
 ```C#
+DxfNameAttribute
+DxfSubClassAttribute
 public class DimensionAngular3Pt
 ```
 

@@ -9,6 +9,7 @@ Gets or sets the line spacing style for the display of the text label.
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public LineSpacingStyle LineSpacing { get; set; }
 ```
 

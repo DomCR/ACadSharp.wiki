@@ -9,6 +9,7 @@ Face opacity level
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Double FaceOpacityLevel { get; set; }
 ```
 

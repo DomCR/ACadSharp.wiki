@@ -9,6 +9,7 @@ Minimum limits for this layout (defined by LIMMIN while this layout is current)
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public XY MinLimits { get; set; }
 ```
 

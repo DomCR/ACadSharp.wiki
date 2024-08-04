@@ -14,6 +14,7 @@ Setting <i>GenerateTolerances</i> to on (true) turns <see cref="P:ACadSharp.Tabl
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Boolean GenerateTolerances { get; set; }
 ```
 

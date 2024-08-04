@@ -9,10 +9,12 @@ Number of fit points (in WCS)
 **C#**
 
 ```C#
-public List`1 FitPoints { get; }
+DxfCodeValueAttribute
+DxfCollectionCodeValueAttribute
+public List<XYZ> FitPoints { get; }
 ```
 
 ### Property Value
 
-List`1
+List<XYZ>
 

@@ -9,6 +9,7 @@ Back clipping plane(offset from target point)
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Double BackClippingPlane { get; set; }
 ```
 

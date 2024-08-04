@@ -9,6 +9,7 @@ Name of the gradient
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public String Name { get; set; }
 ```
 

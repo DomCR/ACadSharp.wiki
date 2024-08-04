@@ -13,6 +13,7 @@ System variable DIMTIH
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public Boolean DimensionTextInsideHorizontal { get; set; }
 ```
 

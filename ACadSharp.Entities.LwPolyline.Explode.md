@@ -9,10 +9,10 @@
 **C#**
 
 ```C#
-public IEnumerable`1 Explode
+public IEnumerable<Entity> Explode
 ```
 
 ### Return Value
 
-IEnumerable`1
+IEnumerable<Entity>
 

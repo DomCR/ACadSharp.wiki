@@ -9,6 +9,7 @@ Gets or sets a value indicating that the multileader has a content block.
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Boolean HasContentsBlock { get; set; }
 ```
 

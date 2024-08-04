@@ -13,6 +13,7 @@ System variable NORTHDIRECTION
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public Double NorthDirection { get; set; }
 ```
 

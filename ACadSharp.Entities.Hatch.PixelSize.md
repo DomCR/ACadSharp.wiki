@@ -9,6 +9,7 @@ Pixel size used to determine the density to perform various intersection and ray
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Double PixelSize { get; set; }
 ```
 

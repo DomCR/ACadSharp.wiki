@@ -9,6 +9,7 @@ Specifies the text string for the entity.
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public String Value { get; set; }
 ```
 

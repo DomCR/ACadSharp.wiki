@@ -14,6 +14,7 @@ With fixed-length extension lines, this value determines the minimum offset.
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Double ExtensionLineOffset { get; set; }
 ```
 

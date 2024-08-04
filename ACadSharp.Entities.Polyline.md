@@ -9,6 +9,8 @@ Represents a <see cref="T:ACadSharp.Entities.Polyline" /> entity
 **C#**
 
 ```C#
+DxfNameAttribute
+DxfSubClassAttribute
 public abstractclass Polyline
 ```
 
@@ -25,12 +27,12 @@ public abstractclass Polyline
 | `SmoothSurfaceType` | [SmoothSurface](ACadSharp.Entities.Polyline.SmoothSurface) | Curves and smooth surface type | 
 | `Double` | [StartWidth](ACadSharp.Entities.Polyline.StartWidth) | Start width | 
 | `Double` | [Thickness](ACadSharp.Entities.Polyline.Thickness) | Specifies the distance a 2D object is extruded above or below its elevation. | 
-| `SeqendCollection`1` | [Vertices](ACadSharp.Entities.Polyline.Vertices) | Vertices that form this polyline. | 
+| `SeqendCollection<Vertex>` | [Vertices](ACadSharp.Entities.Polyline.Vertices) | Vertices that form this polyline. | 
 
 ## Methods
 
 | Returns | Name | Summary | 
 | :-: | :- | :- | 
 | `CadObject` | [Clone](ACadSharp.Entities.Polyline.Clone) |  | 
-| `IEnumerable`1` | [Explode](ACadSharp.Entities.Polyline.Explode) |  | 
+| `IEnumerable<Entity>` | [Explode](ACadSharp.Entities.Polyline.Explode) |  | 
 

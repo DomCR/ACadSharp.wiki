@@ -9,6 +9,7 @@ V-vector of a single pixel(points along the visual left side of the image, start
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public XYZ VVector { get; set; }
 ```
 

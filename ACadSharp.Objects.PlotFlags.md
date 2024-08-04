@@ -9,6 +9,7 @@ Defines the plot settings flag.
 **C#**
 
 ```C#
+FlagsAttribute
 [Flags]
 public sealedenum PlotFlags
 ```

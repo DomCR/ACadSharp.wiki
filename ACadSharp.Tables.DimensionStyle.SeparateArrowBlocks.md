@@ -10,6 +10,7 @@ Controls the display of dimension line arrowhead blocks
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Boolean SeparateArrowBlocks { get; set; }
 ```
 

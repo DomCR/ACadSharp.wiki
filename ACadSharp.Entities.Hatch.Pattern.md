@@ -9,6 +9,7 @@ Pattern of this hatch.
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public HatchPattern Pattern { get; set; }
 ```
 

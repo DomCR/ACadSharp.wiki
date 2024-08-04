@@ -10,6 +10,7 @@ Controls the display of alternate units in dimensions
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Boolean AlternateUnitDimensioning { get; set; }
 ```
 

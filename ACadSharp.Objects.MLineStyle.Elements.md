@@ -9,10 +9,11 @@ Elements in the style
 **C#**
 
 ```C#
-public List`1 Elements { get; }
+DxfCodeValueAttribute
+public List<Element> Elements { get; }
 ```
 
 ### Property Value
 
-List`1
+List<Element>
 

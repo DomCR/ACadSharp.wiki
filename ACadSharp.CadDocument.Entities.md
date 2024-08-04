@@ -9,10 +9,10 @@ Collection with all the entities in the drawing
 **C#**
 
 ```C#
-public CadObjectCollection`1 Entities { get; }
+public CadObjectCollection<Entity> Entities { get; }
 ```
 
 ### Property Value
 
-CadObjectCollection`1
+CadObjectCollection<Entity>
 

@@ -13,6 +13,7 @@ This must be a positive, non-negative number.
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Double LinetypeScale { get; set; }
 ```
 

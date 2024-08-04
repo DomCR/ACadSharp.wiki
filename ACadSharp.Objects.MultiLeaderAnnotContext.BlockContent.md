@@ -10,6 +10,7 @@ to be drawn as content for the multileader.
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public BlockRecord BlockContent { get; set; }
 ```
 

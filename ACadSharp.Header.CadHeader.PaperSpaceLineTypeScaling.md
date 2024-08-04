@@ -13,6 +13,7 @@ System variable PSLTSCALE.
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public SpaceLineTypeScaling PaperSpaceLineTypeScaling { get; set; }
 ```
 

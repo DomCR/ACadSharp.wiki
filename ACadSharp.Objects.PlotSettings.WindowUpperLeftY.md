@@ -9,6 +9,7 @@ Plot window area: Y value of upper-right window corner
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Double WindowUpperLeftY { get; set; }
 ```
 

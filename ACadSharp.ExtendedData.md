@@ -16,5 +16,5 @@ public class ExtendedData
 
 | Returns | Name | Summary | 
 | :-: | :- | :- | 
-| `List`1` | [Data](ACadSharp.ExtendedData.Data) |  | 
+| `List<ExtendedDataRecord>` | [Data](ACadSharp.ExtendedData.Data) |  | 
 

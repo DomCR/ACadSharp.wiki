@@ -9,6 +9,7 @@ Layout flags
 **C#**
 
 ```C#
+FlagsAttribute
 [Flags]
 public sealedenum LayoutFlags
 ```

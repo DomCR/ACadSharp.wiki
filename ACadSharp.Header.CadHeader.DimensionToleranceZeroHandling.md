@@ -13,6 +13,7 @@ System variable DIMTZIN
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public ZeroHandling DimensionToleranceZeroHandling { get; set; }
 ```
 

@@ -13,6 +13,7 @@ Contrast
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Byte Contrast { get; set; }
 ```
 

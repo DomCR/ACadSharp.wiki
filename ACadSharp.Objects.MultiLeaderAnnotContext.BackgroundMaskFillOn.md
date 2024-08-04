@@ -9,6 +9,7 @@ Is background mask fill on
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Boolean BackgroundMaskFillOn { get; set; }
 ```
 

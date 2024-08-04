@@ -9,6 +9,7 @@ Grid flags
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public GridFlags GridFlags { get; set; }
 ```
 

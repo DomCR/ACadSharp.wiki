@@ -9,6 +9,7 @@ A 3D WCS coordinate representing the insertion or origin point.
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public XYZ InsertPoint { get; set; }
 ```
 

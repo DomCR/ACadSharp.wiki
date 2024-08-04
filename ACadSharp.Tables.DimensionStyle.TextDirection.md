@@ -10,6 +10,7 @@ Specifies the reading direction of the dimension text
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public TextDirection TextDirection { get; set; }
 ```
 

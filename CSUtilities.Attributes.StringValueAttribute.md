@@ -9,6 +9,7 @@ Simple attribute class for storing String Values
 **C#**
 
 ```C#
+AttributeUsageAttribute
 [AttributeUsage(Field))]
 public sealedclass StringValueAttribute
 ```

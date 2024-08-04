@@ -9,6 +9,7 @@ Plot paper units.
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public PlotPaperUnits PaperUnits { get; set; }
 ```
 

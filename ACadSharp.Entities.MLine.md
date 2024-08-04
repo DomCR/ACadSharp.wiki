@@ -14,6 +14,8 @@ Dxf class name <see cref="F:ACadSharp.DxfSubclassMarker.MLine" />
 **C#**
 
 ```C#
+DxfNameAttribute
+DxfSubClassAttribute
 public class MLine
 ```
 
@@ -30,7 +32,7 @@ public class MLine
 | `XYZ` | [StartPoint](ACadSharp.Entities.MLine.StartPoint) | Start point(in WCS) | 
 | `MLineStyle` | [Style](ACadSharp.Entities.MLine.Style) | MLine Style | 
 | `String` | [SubclassMarker](ACadSharp.Entities.MLine.SubclassMarker) |  | 
-| `List`1` | [Vertices](ACadSharp.Entities.MLine.Vertices) | Vertices in the MLine | 
+| `List<Vertex>` | [Vertices](ACadSharp.Entities.MLine.Vertices) | Vertices in the MLine | 
 
 ## Methods
 

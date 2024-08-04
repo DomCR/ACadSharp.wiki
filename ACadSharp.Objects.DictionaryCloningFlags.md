@@ -9,6 +9,7 @@ Duplicate record cloning flag (determines how to merge duplicate entries).
 **C#**
 
 ```C#
+FlagsAttribute
 [Flags]
 public sealedenum DictionaryCloningFlags
 ```

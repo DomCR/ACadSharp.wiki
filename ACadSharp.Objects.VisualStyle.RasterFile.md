@@ -9,6 +9,7 @@ Raster file name
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public String RasterFile { get; set; }
 ```
 

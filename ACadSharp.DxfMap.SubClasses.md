@@ -9,10 +9,10 @@
 **C#**
 
 ```C#
-public Dictionary`2 SubClasses { get; private set; }
+public Dictionary<String, DxfClassMap> SubClasses { get; private set; }
 ```
 
 ### Property Value
 
-Dictionary`2
+Dictionary<String, DxfClassMap>
 

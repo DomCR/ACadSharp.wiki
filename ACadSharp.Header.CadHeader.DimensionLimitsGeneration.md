@@ -13,6 +13,7 @@ System variable DIMLIM
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public Boolean DimensionLimitsGeneration { get; set; }
 ```
 

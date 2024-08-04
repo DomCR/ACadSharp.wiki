@@ -26,6 +26,7 @@ Use MLEADERSCALE to scale multileader objects created with the MLEADER command.
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Double ScaleFactor { get; set; }
 ```
 

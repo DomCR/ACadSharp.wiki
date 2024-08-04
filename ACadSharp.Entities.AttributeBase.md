@@ -9,6 +9,8 @@ Common base class for <see cref="T:ACadSharp.Entities.AttributeEntity" /> and <s
 **C#**
 
 ```C#
+DxfSubClassAttribute
+DxfNameAttribute
 public abstractclass AttributeBase
 ```
 

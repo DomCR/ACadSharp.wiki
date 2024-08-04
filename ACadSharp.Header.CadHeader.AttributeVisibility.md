@@ -13,6 +13,7 @@ System variable ATTMODE
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public AttributeVisibilityMode AttributeVisibility { get; set; }
 ```
 

@@ -13,6 +13,7 @@ System variable CHAMFERC
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public Double ChamferLength { get; set; }
 ```
 

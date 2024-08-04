@@ -9,6 +9,7 @@
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Boolean IsPlottable { get; set; }
 ```
 

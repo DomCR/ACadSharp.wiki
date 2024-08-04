@@ -9,6 +9,7 @@ Starting width
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Double StartWidth { get; set; }
 ```
 

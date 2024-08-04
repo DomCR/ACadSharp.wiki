@@ -9,6 +9,7 @@ Specifies the scaling allowed for the block
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Boolean CanScale { get; set; }
 ```
 

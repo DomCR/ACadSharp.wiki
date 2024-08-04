@@ -13,6 +13,7 @@ System variable DIMATFIT
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public TextArrowFitType DimensionDimensionTextArrowFit { get; set; }
 ```
 

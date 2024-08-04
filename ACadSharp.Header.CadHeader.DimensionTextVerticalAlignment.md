@@ -13,6 +13,7 @@ System variable DIMTAD
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public DimensionTextVerticalAlignment DimensionTextVerticalAlignment { get; set; }
 ```
 

@@ -13,6 +13,7 @@ System variable DIMLTEX1
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public String DimensionTex1 { get; set; }
 ```
 

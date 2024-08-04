@@ -9,6 +9,7 @@ Represents a base type for Vertex entities
 **C#**
 
 ```C#
+DxfSubClassAttribute
 public abstractclass Vertex
 ```
 

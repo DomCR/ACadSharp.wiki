@@ -10,6 +10,7 @@ Controls the position of dimension text outside the extension lines
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Boolean TextOutsideHorizontal { get; set; }
 ```
 

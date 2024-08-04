@@ -16,6 +16,7 @@ the dimension line outside the circle or arc.
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Double CenterMarkSize { get; set; }
 ```
 

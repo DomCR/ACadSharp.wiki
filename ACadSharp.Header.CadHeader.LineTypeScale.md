@@ -13,6 +13,7 @@ System variable LTSCALE
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public Double LineTypeScale { get; set; }
 ```
 

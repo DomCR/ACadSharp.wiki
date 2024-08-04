@@ -13,6 +13,7 @@ System variable DIMDLE
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public Double DimensionLineExtension { get; set; }
 ```
 

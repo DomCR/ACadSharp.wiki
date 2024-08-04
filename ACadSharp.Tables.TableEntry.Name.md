@@ -9,6 +9,7 @@ Specifies the name of the object
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public virtualString Name { get; set; }
 ```
 

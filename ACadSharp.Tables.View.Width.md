@@ -9,6 +9,7 @@ View width (in DCS)
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Double Width { get; set; }
 ```
 

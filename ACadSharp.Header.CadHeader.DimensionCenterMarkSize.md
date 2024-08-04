@@ -13,6 +13,7 @@ System variable DIMCEN
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public Double DimensionCenterMarkSize { get; set; }
 ```
 

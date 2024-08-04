@@ -13,6 +13,7 @@ System variable SORTENTS
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public ObjectSortingFlags EntitySortingFlags { get; set; }
 ```
 

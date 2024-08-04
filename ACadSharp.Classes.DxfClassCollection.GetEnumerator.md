@@ -9,10 +9,10 @@
 **C#**
 
 ```C#
-public IEnumerator`1 GetEnumerator
+public IEnumerator<DxfClass> GetEnumerator
 ```
 
 ### Return Value
 
-IEnumerator`1
+IEnumerator<DxfClass>
 

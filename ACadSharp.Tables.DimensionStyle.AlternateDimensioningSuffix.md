@@ -23,6 +23,7 @@ To turn off an established prefix or suffix (or both), set it to a single period
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public String AlternateDimensioningSuffix { get; set; }
 ```
 

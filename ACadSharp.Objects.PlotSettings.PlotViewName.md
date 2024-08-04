@@ -9,6 +9,7 @@ Plot view name
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public String PlotViewName { get; set; }
 ```
 

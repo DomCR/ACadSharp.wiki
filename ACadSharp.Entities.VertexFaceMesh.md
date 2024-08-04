@@ -14,6 +14,8 @@ Dxf class name <see cref="F:ACadSharp.DxfSubclassMarker.PolyfaceMeshVertex" />
 **C#**
 
 ```C#
+DxfNameAttribute
+DxfSubClassAttribute
 public class VertexFaceMesh
 ```
 

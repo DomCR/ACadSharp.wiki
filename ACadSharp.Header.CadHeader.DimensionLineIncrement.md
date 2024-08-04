@@ -13,6 +13,7 @@ System variable DIMDLI
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public Double DimensionLineIncrement { get; set; }
 ```
 

@@ -9,6 +9,7 @@ viewport status flags
 **C#**
 
 ```C#
+FlagsAttribute
 [Flags]
 public sealedenum ViewportStatusFlags
 ```

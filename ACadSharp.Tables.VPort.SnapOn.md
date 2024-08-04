@@ -9,6 +9,7 @@ Snap on/off
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Boolean SnapOn { get; set; }
 ```
 

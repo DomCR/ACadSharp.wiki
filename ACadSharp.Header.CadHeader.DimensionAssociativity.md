@@ -13,6 +13,7 @@ System variable DIMASSOC
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public DimensionAssociation DimensionAssociativity { get; set; }
 ```
 

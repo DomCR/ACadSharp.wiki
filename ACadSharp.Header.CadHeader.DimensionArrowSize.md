@@ -13,6 +13,7 @@ System variable DIMASZ
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public Double DimensionArrowSize { get; set; }
 ```
 

@@ -10,6 +10,7 @@ System variable USRTIMER
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public Boolean UserTimer { get; set; }
 ```
 

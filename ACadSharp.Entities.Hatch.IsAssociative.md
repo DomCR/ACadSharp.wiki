@@ -9,6 +9,7 @@ Associativity flag
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Boolean IsAssociative { get; set; }
 ```
 

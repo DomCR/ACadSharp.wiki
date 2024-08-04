@@ -9,6 +9,7 @@ Column spacing
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Double ColumnSpacing { get; set; }
 ```
 

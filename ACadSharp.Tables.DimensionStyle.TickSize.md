@@ -11,6 +11,7 @@ and diameter dimensioning
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Double TickSize { get; set; }
 ```
 

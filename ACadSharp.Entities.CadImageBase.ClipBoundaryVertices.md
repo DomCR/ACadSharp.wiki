@@ -13,10 +13,12 @@ For rectangular clip boundary type, two opposite corners must be specified.Defau
 **C#**
 
 ```C#
-public List`1 ClipBoundaryVertices { get; set; }
+DxfCodeValueAttribute
+DxfCollectionCodeValueAttribute
+public List<XY> ClipBoundaryVertices { get; set; }
 ```
 
 ### Property Value
 
-List`1
+List<XY>
 

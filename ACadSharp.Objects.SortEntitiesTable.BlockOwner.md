@@ -9,6 +9,7 @@ Block owner where the table is applied
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public BlockRecord BlockOwner { get; internal set; }
 ```
 

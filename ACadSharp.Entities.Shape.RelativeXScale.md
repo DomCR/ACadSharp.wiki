@@ -9,6 +9,7 @@ Relative X scale factor
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Double RelativeXScale { get; set; }
 ```
 

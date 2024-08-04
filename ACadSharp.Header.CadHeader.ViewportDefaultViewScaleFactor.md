@@ -13,6 +13,7 @@ System variable PSVPSCALE
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public Double ViewportDefaultViewScaleFactor { get; set; }
 ```
 

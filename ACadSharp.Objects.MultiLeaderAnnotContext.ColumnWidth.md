@@ -9,6 +9,7 @@ Column width
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Double ColumnWidth { get; set; }
 ```
 

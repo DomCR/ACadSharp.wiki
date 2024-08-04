@@ -25,6 +25,7 @@ accordingly.
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public TextAlignmentType TextAlignment { get; set; }
 ```
 

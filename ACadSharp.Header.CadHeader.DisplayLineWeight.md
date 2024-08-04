@@ -15,6 +15,7 @@ System variable LWDISPLAY
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public Boolean DisplayLineWeight { get; set; }
 ```
 

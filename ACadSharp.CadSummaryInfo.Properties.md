@@ -9,10 +9,10 @@
 **C#**
 
 ```C#
-public Dictionary`2 Properties { get; set; }
+public Dictionary<String, String> Properties { get; set; }
 ```
 
 ### Property Value
 
-Dictionary`2
+Dictionary<String, String>
 

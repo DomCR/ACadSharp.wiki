@@ -9,6 +9,7 @@ Fit tolerance
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Double FitTolerance { get; set; }
 ```
 

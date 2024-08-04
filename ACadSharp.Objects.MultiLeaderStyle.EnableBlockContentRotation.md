@@ -9,6 +9,7 @@ Gets or sets a value indicating whether rotation of the block content is enabled
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Boolean EnableBlockContentRotation { get; set; }
 ```
 

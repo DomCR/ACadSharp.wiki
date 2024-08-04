@@ -13,6 +13,7 @@ System variable INDEXCTL
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public IndexCreationFlags IndexCreationFlags { get; set; }
 ```
 

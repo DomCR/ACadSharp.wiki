@@ -9,6 +9,7 @@ Color for this gradient
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Color Color { get; set; }
 ```
 

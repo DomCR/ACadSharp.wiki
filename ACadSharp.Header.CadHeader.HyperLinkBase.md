@@ -13,6 +13,7 @@ System variable HYPERLINKBASE
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public String HyperLinkBase { get; set; }
 ```
 

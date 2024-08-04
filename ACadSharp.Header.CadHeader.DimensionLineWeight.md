@@ -13,6 +13,7 @@ System variable DIMLWD
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public LineweightType DimensionLineWeight { get; set; }
 ```
 

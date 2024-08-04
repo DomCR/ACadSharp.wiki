@@ -9,6 +9,7 @@ Leader length for radius and diameter dimensions
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Double LeaderLength { get; set; }
 ```
 

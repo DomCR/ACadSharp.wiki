@@ -13,6 +13,7 @@ System variable ANGBASE
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public Double AngleBase { get; set; }
 ```
 

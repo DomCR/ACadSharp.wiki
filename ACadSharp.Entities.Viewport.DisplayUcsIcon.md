@@ -13,6 +13,7 @@ Controls whether UCS icon represents viewport UCS or current UCS(these will be d
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Boolean DisplayUcsIcon { get; set; }
 ```
 

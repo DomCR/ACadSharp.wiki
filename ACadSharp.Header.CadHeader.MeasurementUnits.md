@@ -13,6 +13,7 @@ System variable MEASUREMENT
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public MeasurementUnits MeasurementUnits { get; set; }
 ```
 

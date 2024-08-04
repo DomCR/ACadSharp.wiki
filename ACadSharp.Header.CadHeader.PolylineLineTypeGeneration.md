@@ -15,6 +15,7 @@ System variable PLINEGEN
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public Boolean PolylineLineTypeGeneration { get; set; }
 ```
 

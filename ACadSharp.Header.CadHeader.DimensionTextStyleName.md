@@ -13,6 +13,7 @@ System variable DIMTXSTY
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public String DimensionTextStyleName { get; set; }
 ```
 

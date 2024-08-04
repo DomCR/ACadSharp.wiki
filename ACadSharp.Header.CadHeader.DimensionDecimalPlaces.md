@@ -13,6 +13,7 @@ System variable DIMDEC
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public Int16 DimensionDecimalPlaces { get; set; }
 ```
 

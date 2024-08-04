@@ -9,6 +9,7 @@ Second corner(in WCS)
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public XYZ SecondCorner { get; set; }
 ```
 

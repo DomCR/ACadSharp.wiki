@@ -14,6 +14,8 @@ Dxf class name <see cref="F:ACadSharp.DxfSubclassMarker.SortentsTable" />
 **C#**
 
 ```C#
+DxfNameAttribute
+DxfSubClassAttribute
 public class SortEntitiesTable
 ```
 
@@ -24,7 +26,7 @@ public class SortEntitiesTable
 | `BlockRecord` | [BlockOwner](ACadSharp.Objects.SortEntitiesTable.BlockOwner) | Block owner where the table is applied | 
 | `String` | [ObjectName](ACadSharp.Objects.SortEntitiesTable.ObjectName) |  | 
 | `ObjectType` | [ObjectType](ACadSharp.Objects.SortEntitiesTable.ObjectType) |  | 
-| `IEnumerable`1` | [Sorters](ACadSharp.Objects.SortEntitiesTable.Sorters) | List of the <see cref="P:ACadSharp.Objects.SortEntitiesTable.BlockOwner" /> entities sorted. | 
+| `IEnumerable<Sorter>` | [Sorters](ACadSharp.Objects.SortEntitiesTable.Sorters) | List of the <see cref="P:ACadSharp.Objects.SortEntitiesTable.BlockOwner" /> entities sorted. | 
 | `String` | [SubclassMarker](ACadSharp.Objects.SortEntitiesTable.SubclassMarker) |  | 
 
 ## Methods

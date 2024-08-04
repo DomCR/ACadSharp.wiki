@@ -13,6 +13,7 @@ System variable DIMFRAC
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public FractionFormat DimensionFractionFormat { get; set; }
 ```
 

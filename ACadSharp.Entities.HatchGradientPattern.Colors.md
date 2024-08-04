@@ -14,10 +14,11 @@ Colors in the gradient
 **C#**
 
 ```C#
-public List`1 Colors { get; set; }
+DxfCodeValueAttribute
+public List<GradientColor> Colors { get; set; }
 ```
 
 ### Property Value
 
-List`1
+List<GradientColor>
 

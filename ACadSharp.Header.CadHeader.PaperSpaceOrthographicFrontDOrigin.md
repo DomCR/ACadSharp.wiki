@@ -13,6 +13,7 @@ System variable PUCSORGFRONT
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public XYZ PaperSpaceOrthographicFrontDOrigin { get; set; }
 ```
 

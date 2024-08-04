@@ -9,6 +9,7 @@ Alignment code
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Char Alignment { get; internal set; }
 ```
 

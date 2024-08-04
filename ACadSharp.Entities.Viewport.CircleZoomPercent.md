@@ -9,6 +9,7 @@ Circle zoom percent
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Int16 CircleZoomPercent { get; set; }
 ```
 

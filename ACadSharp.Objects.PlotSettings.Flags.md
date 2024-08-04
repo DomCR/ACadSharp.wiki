@@ -9,6 +9,7 @@ Plot layout flags
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public PlotFlags Flags { get; set; }
 ```
 

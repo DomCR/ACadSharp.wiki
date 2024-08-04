@@ -14,6 +14,8 @@ Dxf class name <see cref="F:ACadSharp.DxfSubclassMarker.Leader" />
 **C#**
 
 ```C#
+DxfNameAttribute
+DxfSubClassAttribute
 public class Leader
 ```
 
@@ -37,7 +39,7 @@ public class Leader
 | `String` | [SubclassMarker](ACadSharp.Entities.Leader.SubclassMarker) |  | 
 | `Double` | [TextHeight](ACadSharp.Entities.Leader.TextHeight) | Text annotation height | 
 | `Double` | [TextWidth](ACadSharp.Entities.Leader.TextWidth) | Text annotation width | 
-| `List`1` | [Vertices](ACadSharp.Entities.Leader.Vertices) | Vertices in leader | 
+| `List<XYZ>` | [Vertices](ACadSharp.Entities.Leader.Vertices) | Vertices in leader | 
 
 ## Methods
 

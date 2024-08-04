@@ -10,6 +10,7 @@ Gets or sets the fraction format when <see cref="P:ACadSharp.Tables.DimensionSty
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public FractionFormat FractionFormat { get; set; }
 ```
 

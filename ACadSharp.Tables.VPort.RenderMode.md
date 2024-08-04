@@ -9,6 +9,7 @@ Render mode
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public RenderMode RenderMode { get; set; }
 ```
 

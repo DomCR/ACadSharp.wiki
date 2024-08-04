@@ -13,6 +13,7 @@ System variable PSTYLEMODE
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public Int16 PlotStyleMode { get; set; }
 ```
 

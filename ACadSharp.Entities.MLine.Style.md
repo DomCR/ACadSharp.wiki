@@ -15,6 +15,7 @@ Do not modify this field without also updating the associated entry in the MLINE
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public MLineStyle Style { get; set; }
 ```
 

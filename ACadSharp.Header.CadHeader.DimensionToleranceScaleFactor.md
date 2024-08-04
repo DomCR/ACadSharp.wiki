@@ -13,6 +13,7 @@ System variable DIMTFAC
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public Double DimensionToleranceScaleFactor { get; set; }
 ```
 

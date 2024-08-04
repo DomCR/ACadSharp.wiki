@@ -9,6 +9,7 @@ Polyline flags
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public PolylineFlags Flags { get; set; }
 ```
 

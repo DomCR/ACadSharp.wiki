@@ -9,6 +9,7 @@ Proxy capabilities flag. Bit-coded value that indicates the capabilities of this
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public ProxyFlags ProxyFlags { get; set; }
 ```
 

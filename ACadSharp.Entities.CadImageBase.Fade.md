@@ -13,6 +13,7 @@ Fade
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Byte Fade { get; set; }
 ```
 

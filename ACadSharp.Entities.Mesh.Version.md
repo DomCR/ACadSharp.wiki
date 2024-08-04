@@ -9,6 +9,7 @@ Version number
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Int16 Version { get; internal set; }
 ```
 

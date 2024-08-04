@@ -9,6 +9,7 @@ Gradient value
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Double Value { get; set; }
 ```
 

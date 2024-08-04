@@ -9,6 +9,7 @@ Tab order.This number is an ordinal indicating this layout's ordering in the tab
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Int32 TabOrder { get; set; }
 ```
 

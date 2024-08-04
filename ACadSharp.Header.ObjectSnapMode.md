@@ -9,6 +9,7 @@ Object snap mode AcDb::OsnapMask
 **C#**
 
 ```C#
+FlagsAttribute
 [Flags]
 public sealedenum ObjectSnapMode
 ```

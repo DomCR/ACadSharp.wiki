@@ -13,6 +13,7 @@ System variable DIMUNIT
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public Int16 DimensionUnit { get; set; }
 ```
 

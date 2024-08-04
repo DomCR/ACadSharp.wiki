@@ -10,6 +10,7 @@ Value seems to be always zero.
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Double BoundaryWidth { get; set; }
 ```
 

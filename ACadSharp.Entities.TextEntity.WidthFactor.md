@@ -13,6 +13,7 @@ This value is also adjusted when fit-type text is used
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Double WidthFactor { get; set; }
 ```
 

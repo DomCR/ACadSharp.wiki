@@ -9,6 +9,7 @@ C++ class name. Used to bind with software that defines object class behavior; a
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public String CppClassName { get; set; }
 ```
 

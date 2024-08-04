@@ -9,6 +9,7 @@ Specifies the oblique angle of the object.
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Double ObliqueAngle { get; set; }
 ```
 

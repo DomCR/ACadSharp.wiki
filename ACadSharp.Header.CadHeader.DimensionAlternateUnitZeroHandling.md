@@ -13,6 +13,7 @@ System variable DIMALTZ
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public ZeroHandling DimensionAlternateUnitZeroHandling { get; set; }
 ```
 

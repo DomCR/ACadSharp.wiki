@@ -9,6 +9,7 @@ Elevation
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Double Elevation { get; set; }
 ```
 

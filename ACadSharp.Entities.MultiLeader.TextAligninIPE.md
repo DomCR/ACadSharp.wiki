@@ -9,6 +9,7 @@ Text Align in IPE (meaning unknown)
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Int16 TextAligninIPE { get; set; }
 ```
 

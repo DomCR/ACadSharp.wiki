@@ -13,6 +13,7 @@ System variable HIDETEXT
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public Byte HideText { get; set; }
 ```
 

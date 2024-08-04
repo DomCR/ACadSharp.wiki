@@ -13,6 +13,7 @@ Optional
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Double TextRotation { get; set; }
 ```
 

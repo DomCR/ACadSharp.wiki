@@ -13,10 +13,10 @@ If an attribute should be added in this collection a definition will be added in
 **C#**
 
 ```C#
-public SeqendCollection`1 Attributes { get; private set; }
+public SeqendCollection<AttributeEntity> Attributes { get; private set; }
 ```
 
 ### Property Value
 
-SeqendCollection`1
+SeqendCollection<AttributeEntity>
 

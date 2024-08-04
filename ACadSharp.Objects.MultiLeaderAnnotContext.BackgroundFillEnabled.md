@@ -9,6 +9,7 @@ Is background fill enabled
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Boolean BackgroundFillEnabled { get; set; }
 ```
 

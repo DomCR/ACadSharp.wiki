@@ -18,6 +18,7 @@ assumed to be used.
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public BlockContentConnectionType BlockContentConnection { get; set; }
 ```
 

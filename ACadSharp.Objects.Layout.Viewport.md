@@ -9,6 +9,7 @@ Viewport that was last active in this layout when the layout was current
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Viewport Viewport { get; internal set; }
 ```
 

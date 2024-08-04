@@ -9,6 +9,7 @@ Default Lighting type
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public DefaultLightingType DefaultLighting { get; set; }
 ```
 

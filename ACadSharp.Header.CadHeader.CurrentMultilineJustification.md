@@ -13,6 +13,7 @@ System variable CMLJUST
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public VerticalAlignmentType CurrentMultilineJustification { get; set; }
 ```
 

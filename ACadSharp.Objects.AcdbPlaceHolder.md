@@ -14,6 +14,8 @@ Dxf class name <see cref="F:ACadSharp.DxfSubclassMarker.AcDbPlaceHolder" />
 **C#**
 
 ```C#
+DxfNameAttribute
+DxfSubClassAttribute
 public class AcdbPlaceHolder
 ```
 

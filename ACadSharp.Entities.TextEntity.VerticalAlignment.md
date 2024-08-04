@@ -9,6 +9,7 @@ Vertical text justification type.
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public virtualTextVerticalAlignmentType VerticalAlignment { get; set; }
 ```
 

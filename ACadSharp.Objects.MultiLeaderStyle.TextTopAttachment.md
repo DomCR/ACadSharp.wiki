@@ -23,6 +23,7 @@ to the top of the text label exists.
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public TextAttachmentType TextTopAttachment { get; set; }
 ```
 

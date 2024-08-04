@@ -9,6 +9,7 @@ Gets or sets a value indicating the flow direction.
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public FlowDirectionType FlowDirection { get; set; }
 ```
 

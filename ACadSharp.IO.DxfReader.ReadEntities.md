@@ -13,10 +13,10 @@ The entities will be completely independent from each other and linetypes and la
 **C#**
 
 ```C#
-public List`1 ReadEntities
+public List<Entity> ReadEntities
 ```
 
 ### Return Value
 
-List`1
+List<Entity>
 

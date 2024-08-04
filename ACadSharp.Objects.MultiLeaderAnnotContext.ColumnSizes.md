@@ -9,10 +9,11 @@ Get a list of column sizes
 **C#**
 
 ```C#
-public IList`1 ColumnSizes { get; }
+DxfCodeValueAttribute
+public IList<Double> ColumnSizes { get; }
 ```
 
 ### Property Value
 
-IList`1
+IList<Double>
 

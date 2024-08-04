@@ -9,6 +9,7 @@ U-vector of a single pixel(points along the visual bottom of the image, starting
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public XYZ UVector { get; set; }
 ```
 

@@ -13,6 +13,7 @@ omitted if the spline is nonplanar
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public XYZ Normal { get; set; }
 ```
 

@@ -9,6 +9,7 @@ Indicates solid hatch or gradient
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Boolean Enabled { get; set; }
 ```
 

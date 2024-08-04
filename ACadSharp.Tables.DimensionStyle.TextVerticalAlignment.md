@@ -10,6 +10,7 @@ Controls the vertical position of text in relation to the dimension line
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public DimensionTextVerticalAlignment TextVerticalAlignment { get; set; }
 ```
 

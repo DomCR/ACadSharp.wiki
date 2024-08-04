@@ -18,6 +18,7 @@ when the <see cref="F:ACadSharp.Entities.MultiLeaderPropertyOverrideFlags.TextAl
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public TextAlignmentType TextAlignment { get; set; }
 ```
 

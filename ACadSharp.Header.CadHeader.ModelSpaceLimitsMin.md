@@ -13,6 +13,7 @@ System variable LIMMIN
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public XY ModelSpaceLimitsMin { get; set; }
 ```
 

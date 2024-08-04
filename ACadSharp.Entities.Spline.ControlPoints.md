@@ -9,10 +9,12 @@ Number of control points (in WCS)
 **C#**
 
 ```C#
-public List`1 ControlPoints { get; }
+DxfCodeValueAttribute
+DxfCollectionCodeValueAttribute
+public List<XYZ> ControlPoints { get; }
 ```
 
 ### Property Value
 
-List`1
+List<XYZ>
 

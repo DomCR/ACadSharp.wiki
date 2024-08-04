@@ -9,6 +9,7 @@
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public FaceModifierType FaceModifiers { get; set; }
 ```
 

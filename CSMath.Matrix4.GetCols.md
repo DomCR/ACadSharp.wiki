@@ -9,10 +9,10 @@ Gets the matrix columns
 **C#**
 
 ```C#
-public List`1 GetCols
+public List<XYZM> GetCols
 ```
 
 ### Return Value
 
-List`1
+List<XYZM>
 

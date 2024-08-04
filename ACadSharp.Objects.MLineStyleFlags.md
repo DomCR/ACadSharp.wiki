@@ -9,6 +9,7 @@ Flags (bit-coded).
 **C#**
 
 ```C#
+FlagsAttribute
 [Flags]
 public sealedenum MLineStyleFlags
 ```

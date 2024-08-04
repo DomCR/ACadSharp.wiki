@@ -13,6 +13,7 @@ System variable SHADOWPLANELOCATION
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public Double ShadowPlaneLocation { get; set; }
 ```
 

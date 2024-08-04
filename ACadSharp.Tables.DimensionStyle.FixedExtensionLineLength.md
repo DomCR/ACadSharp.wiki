@@ -11,6 +11,7 @@ toward the dimension origin
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Double FixedExtensionLineLength { get; set; }
 ```
 

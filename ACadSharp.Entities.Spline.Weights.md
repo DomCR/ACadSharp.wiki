@@ -9,10 +9,11 @@ Weight(if not 1); with multiple group pairs, they are present if all are not 1
 **C#**
 
 ```C#
-public List`1 Weights { get; }
+DxfCodeValueAttribute
+public List<Double> Weights { get; }
 ```
 
 ### Property Value
 
-List`1
+List<Double>
 

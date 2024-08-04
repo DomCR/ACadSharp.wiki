@@ -13,6 +13,7 @@ System variable ACADMAINTVER.
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public Int16 MaintenanceVersion { get; internal set; }
 ```
 

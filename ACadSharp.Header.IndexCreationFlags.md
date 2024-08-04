@@ -9,6 +9,7 @@ Controls whether layer and spatial indexes are created and saved in drawing file
 **C#**
 
 ```C#
+FlagsAttribute
 [Flags]
 public sealedenum IndexCreationFlags
 ```

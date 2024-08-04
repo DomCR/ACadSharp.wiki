@@ -13,6 +13,7 @@ System variable DIMTDEC
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public Int16 DimensionToleranceDecimalPlaces { get; set; }
 ```
 

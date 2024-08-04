@@ -14,6 +14,8 @@ Dxf class name <see cref="F:ACadSharp.DxfSubclassMarker.Attribute" />
 **C#**
 
 ```C#
+DxfNameAttribute
+DxfSubClassAttribute
 public class AttributeEntity
 ```
 

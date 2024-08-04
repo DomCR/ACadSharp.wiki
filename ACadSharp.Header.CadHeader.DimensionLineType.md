@@ -13,6 +13,7 @@ System variable DIMLTYPE
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public String DimensionLineType { get; set; }
 ```
 

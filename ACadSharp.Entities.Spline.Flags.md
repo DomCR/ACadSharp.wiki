@@ -9,6 +9,7 @@ Spline flags
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public SplineFlags Flags { get; set; }
 ```
 

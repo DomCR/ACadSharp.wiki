@@ -9,6 +9,7 @@ Back clip plane Z value
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Double BackClipPlane { get; set; }
 ```
 

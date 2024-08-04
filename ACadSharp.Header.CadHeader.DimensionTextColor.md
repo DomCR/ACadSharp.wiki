@@ -13,6 +13,7 @@ System variable DIMCLRT
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public Color DimensionTextColor { get; set; }
 ```
 

@@ -27,6 +27,7 @@ mechanism for angular dimensions.
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public String PostFix { get; set; }
 ```
 

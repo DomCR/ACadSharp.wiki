@@ -13,6 +13,7 @@ System variable DIMTSZ
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public Double DimensionTickSize { get; set; }
 ```
 

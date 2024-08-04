@@ -13,6 +13,7 @@ System variable DIMGAP
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public Double DimensionLineGap { get; set; }
 ```
 

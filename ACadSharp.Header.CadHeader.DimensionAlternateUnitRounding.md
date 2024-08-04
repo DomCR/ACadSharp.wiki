@@ -13,6 +13,7 @@ System variable DIMALTRND
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public Double DimensionAlternateUnitRounding { get; set; }
 ```
 

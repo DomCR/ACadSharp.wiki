@@ -13,6 +13,7 @@ System variable AUNITS
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public AngularUnitFormat AngularUnit { get; set; }
 ```
 

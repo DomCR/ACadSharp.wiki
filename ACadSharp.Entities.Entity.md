@@ -9,6 +9,7 @@ The standard class for a basic CAD entity or a graphical object.
 **C#**
 
 ```C#
+DxfSubClassAttribute
 public abstractclass Entity
 ```
 

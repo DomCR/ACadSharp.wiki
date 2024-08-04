@@ -9,6 +9,7 @@ Total pattern length
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Double PatternLen { get; }
 ```
 

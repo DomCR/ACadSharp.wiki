@@ -9,6 +9,7 @@ Gets or sets a text containing the description of this <see cref="T:ACadSharp.Ob
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public String Description { get; set; }
 ```
 

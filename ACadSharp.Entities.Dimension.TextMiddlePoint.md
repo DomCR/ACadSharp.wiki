@@ -9,6 +9,7 @@ Middle point of dimension text(in OCS)
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public XYZ TextMiddlePoint { get; set; }
 ```
 

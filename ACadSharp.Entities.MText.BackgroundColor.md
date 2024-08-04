@@ -13,6 +13,7 @@ Color to use for background fill when group code 90 is 1.
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Color BackgroundColor { get; set; }
 ```
 

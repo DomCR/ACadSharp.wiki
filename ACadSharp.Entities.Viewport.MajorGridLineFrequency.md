@@ -9,6 +9,7 @@ Frequency of major grid lines compared to minor grid lines
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Int16 MajorGridLineFrequency { get; set; }
 ```
 

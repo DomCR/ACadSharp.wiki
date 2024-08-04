@@ -9,6 +9,7 @@ Base direction
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public XYZ BaseDirection { get; set; }
 ```
 

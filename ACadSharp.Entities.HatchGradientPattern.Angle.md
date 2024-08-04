@@ -9,6 +9,7 @@ Rotation angle in radians for gradients (default = 0, 0)
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Double Angle { get; set; }
 ```
 

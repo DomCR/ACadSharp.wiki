@@ -13,6 +13,7 @@ System variable TDUCREATE
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public DateTime UniversalCreateDateTime { get; set; }
 ```
 

@@ -10,6 +10,7 @@ Assigns lineweight to dimension lines
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public LineweightType DimensionLineWeight { get; set; }
 ```
 

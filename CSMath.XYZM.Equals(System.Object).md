@@ -9,6 +9,7 @@
 **C#**
 
 ```C#
+NullableContextAttribute
 public overrideBoolean Equals(System.Object)
 ```
 

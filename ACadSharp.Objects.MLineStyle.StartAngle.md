@@ -9,6 +9,7 @@ Start angle
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Double StartAngle { get; set; }
 ```
 

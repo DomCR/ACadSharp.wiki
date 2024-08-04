@@ -23,6 +23,7 @@ The setting for all leader lines can be overridden for each individual leader li
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public LineType LeaderLineType { get; set; }
 ```
 

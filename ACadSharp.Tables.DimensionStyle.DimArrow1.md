@@ -17,6 +17,7 @@ Note: Annotative blocks cannot be used as custom arrowheads for dimensions or le
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public BlockRecord DimArrow1 { get; set; }
 ```
 

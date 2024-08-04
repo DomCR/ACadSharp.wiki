@@ -9,6 +9,7 @@ Hatch pattern angle (pattern fill only)
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Double PatternAngle { get; set; }
 ```
 

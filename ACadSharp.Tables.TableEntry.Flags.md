@@ -9,6 +9,7 @@ Standard flags
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public StandardFlags Flags { get; set; }
 ```
 

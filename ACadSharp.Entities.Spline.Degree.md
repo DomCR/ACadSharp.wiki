@@ -9,6 +9,7 @@ Degree of the spline curve
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Int32 Degree { get; set; }
 ```
 

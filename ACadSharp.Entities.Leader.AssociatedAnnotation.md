@@ -9,6 +9,7 @@ Hard reference to associated annotation (mtext, tolerance, or insert entity)
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Entity AssociatedAnnotation { get; internal set; }
 ```
 

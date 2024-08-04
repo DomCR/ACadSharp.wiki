@@ -9,6 +9,7 @@ Row count
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public UInt16 RowCount { get; set; }
 ```
 

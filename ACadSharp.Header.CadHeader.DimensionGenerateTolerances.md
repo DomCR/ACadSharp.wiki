@@ -13,6 +13,7 @@ System variable DIMTOL
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public Boolean DimensionGenerateTolerances { get; set; }
 ```
 

@@ -13,6 +13,7 @@ Percentage of default (3-on-5) line spacing to be applied.Valid values range fro
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Double LineSpacing { get; set; }
 ```
 

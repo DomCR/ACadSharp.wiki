@@ -13,6 +13,7 @@ when the <see cref="F:ACadSharp.Entities.MultiLeaderPropertyOverrideFlags.Enable
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Boolean EnableDogleg { get; set; }
 ```
 

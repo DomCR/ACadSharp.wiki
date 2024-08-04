@@ -9,6 +9,7 @@ Vertex identifier
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Int32 Id { get; set; }
 ```
 

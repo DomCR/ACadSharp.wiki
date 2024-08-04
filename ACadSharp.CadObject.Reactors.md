@@ -9,10 +9,10 @@ Objects that are attached to this object
 **C#**
 
 ```C#
-public Dictionary`2 Reactors { get; }
+public Dictionary<UInt64, CadObject> Reactors { get; }
 ```
 
 ### Property Value
 
-Dictionary`2
+Dictionary<UInt64, CadObject>
 

@@ -9,6 +9,7 @@ Ambient color(only output when non-black)
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Color AmbientColor { get; set; }
 ```
 

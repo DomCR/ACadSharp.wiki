@@ -10,6 +10,7 @@ for this <see cref="T:ACadSharp.Entities.MultiLeader" />.
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public MultiLeaderStyle Style { get; set; }
 ```
 

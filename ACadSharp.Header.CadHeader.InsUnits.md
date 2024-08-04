@@ -13,6 +13,7 @@ System variable INSUNITS
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public UnitsType InsUnits { get; set; }
 ```
 

@@ -9,6 +9,7 @@ Snap spacing
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public XY SnapSpacing { get; set; }
 ```
 

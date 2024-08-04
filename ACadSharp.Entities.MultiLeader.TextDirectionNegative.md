@@ -9,6 +9,7 @@ Text Direction Negative
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Boolean TextDirectionNegative { get; set; }
 ```
 

@@ -9,6 +9,7 @@ Snap base point(in DCS)
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public XY SnapBasePoint { get; set; }
 ```
 

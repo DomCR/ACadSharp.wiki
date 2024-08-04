@@ -13,6 +13,7 @@ System variable DIMAUNIT
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public AngularUnitFormat DimensionAngularUnit { get; set; }
 ```
 

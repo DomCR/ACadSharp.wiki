@@ -9,6 +9,7 @@ Arrowhead flag
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Boolean ArrowHeadEnabled { get; set; }
 ```
 

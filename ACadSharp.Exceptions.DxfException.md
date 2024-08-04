@@ -9,6 +9,7 @@
 **C#**
 
 ```C#
+SerializableAttribute
 public class DxfException
 ```
 

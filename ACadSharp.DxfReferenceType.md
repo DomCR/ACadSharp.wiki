@@ -9,6 +9,7 @@ Type of dxf reference
 **C#**
 
 ```C#
+FlagsAttribute
 [Flags]
 public sealedenum DxfReferenceType
 ```

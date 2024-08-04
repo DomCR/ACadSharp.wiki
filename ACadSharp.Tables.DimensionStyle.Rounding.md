@@ -23,6 +23,7 @@ This  does not apply to angular dimensions.
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Double Rounding { get; set; }
 ```
 

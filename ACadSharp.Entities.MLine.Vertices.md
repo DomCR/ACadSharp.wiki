@@ -9,10 +9,11 @@ Vertices in the MLine
 **C#**
 
 ```C#
-public List`1 Vertices { get; set; }
+DxfCodeValueAttribute
+public List<Vertex> Vertices { get; set; }
 ```
 
 ### Property Value
 
-List`1
+List<Vertex>
 

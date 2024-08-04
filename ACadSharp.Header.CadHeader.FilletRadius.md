@@ -13,6 +13,7 @@ System variable FILLETRAD
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public Double FilletRadius { get; set; }
 ```
 

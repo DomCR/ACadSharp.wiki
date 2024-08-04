@@ -9,6 +9,7 @@ Y scale factor
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Double YScale { get; set; }
 ```
 

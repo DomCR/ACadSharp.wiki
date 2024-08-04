@@ -9,6 +9,7 @@ Oblique angle
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Double ObliqueAngle { get; set; }
 ```
 

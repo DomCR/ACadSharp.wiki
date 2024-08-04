@@ -9,6 +9,7 @@ Descriptive text for linetype
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public String Description { get; set; }
 ```
 

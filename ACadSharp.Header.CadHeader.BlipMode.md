@@ -9,6 +9,7 @@ System variable BLIPMODE	??
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public Boolean BlipMode { get; set; }
 ```
 

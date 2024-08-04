@@ -9,6 +9,7 @@ Standard layer flags (bit-coded values).
 **C#**
 
 ```C#
+FlagsAttribute
 [Flags]
 public sealedenum LayerFlags
 ```

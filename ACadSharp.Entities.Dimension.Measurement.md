@@ -9,6 +9,7 @@ Actual measurement
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public abstractDouble Measurement { get; }
 ```
 

@@ -18,6 +18,7 @@ when the <see cref="F:ACadSharp.Entities.MultiLeaderPropertyOverrideFlags.BlockC
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public BlockContentConnectionType BlockContentConnection { get; set; }
 ```
 

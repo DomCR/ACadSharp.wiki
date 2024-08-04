@@ -13,6 +13,7 @@ System variable PINSBASE
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public XYZ PaperSpaceInsertionBase { get; set; }
 ```
 

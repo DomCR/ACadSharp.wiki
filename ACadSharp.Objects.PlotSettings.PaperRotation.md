@@ -9,6 +9,7 @@ Plot paper units.
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public PlotRotation PaperRotation { get; set; }
 ```
 

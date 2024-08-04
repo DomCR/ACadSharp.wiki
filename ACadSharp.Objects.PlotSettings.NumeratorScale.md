@@ -9,6 +9,7 @@ Numerator of custom print scale: real world(paper) units
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Double NumeratorScale { get; set; }
 ```
 

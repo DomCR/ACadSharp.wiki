@@ -14,6 +14,7 @@ Value 0-3 affect feet-and-inch dimensions only.
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public ZeroHandling ToleranceZeroHandling { get; set; }
 ```
 

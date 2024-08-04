@@ -13,6 +13,7 @@ System variable SURFV
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public Int16 SurfaceDensityV { get; set; }
 ```
 

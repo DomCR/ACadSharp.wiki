@@ -13,6 +13,7 @@ System variable TEXTSIZE
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public Double TextHeightDefault { get; set; }
 ```
 

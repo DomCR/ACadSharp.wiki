@@ -9,6 +9,7 @@ Multi line style flags
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public MLineStyleFlags Flags { get; set; }
 ```
 

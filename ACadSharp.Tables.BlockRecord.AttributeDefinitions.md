@@ -9,10 +9,10 @@ Attribute definitions in this block
 **C#**
 
 ```C#
-public IEnumerable`1 AttributeDefinitions { get; }
+public IEnumerable<AttributeDefinition> AttributeDefinitions { get; }
 ```
 
 ### Property Value
 
-IEnumerable`1
+IEnumerable<AttributeDefinition>
 

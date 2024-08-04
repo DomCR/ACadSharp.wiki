@@ -9,6 +9,7 @@ Fixed text height; 0 if not fixed
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Double Height { get; set; }
 ```
 

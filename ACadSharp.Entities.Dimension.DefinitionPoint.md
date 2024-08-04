@@ -9,6 +9,7 @@ Definition point(in WCS)
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public XYZ DefinitionPoint { get; set; }
 ```
 

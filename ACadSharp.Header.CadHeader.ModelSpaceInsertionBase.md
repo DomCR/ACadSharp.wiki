@@ -13,6 +13,7 @@ System variable INSBASE
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public XYZ ModelSpaceInsertionBase { get; set; }
 ```
 

@@ -13,6 +13,7 @@ System variable SHADEDGE
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public ShadeEdgeType ShadeEdge { get; set; }
 ```
 

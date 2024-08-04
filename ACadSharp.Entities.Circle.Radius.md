@@ -9,6 +9,7 @@ Specifies the radius of an arc, circle, or position marker.
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Double Radius { get; set; }
 ```
 

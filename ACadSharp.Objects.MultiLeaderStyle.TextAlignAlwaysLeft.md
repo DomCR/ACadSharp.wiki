@@ -9,6 +9,7 @@ Text Align Always Left
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Boolean TextAlignAlwaysLeft { get; set; }
 ```
 

@@ -13,6 +13,7 @@ Only applied when the ShadePlot resolution level is set to 5 (Custom)
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Int16 ShadePlotDPI { get; set; }
 ```
 

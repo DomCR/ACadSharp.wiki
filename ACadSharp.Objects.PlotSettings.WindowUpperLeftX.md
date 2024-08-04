@@ -9,6 +9,7 @@ Plot window area: X value of lower-left window corner
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Double WindowUpperLeftX { get; set; }
 ```
 

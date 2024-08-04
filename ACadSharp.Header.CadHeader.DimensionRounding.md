@@ -13,6 +13,7 @@ System variable DIMRND
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public Double DimensionRounding { get; set; }
 ```
 

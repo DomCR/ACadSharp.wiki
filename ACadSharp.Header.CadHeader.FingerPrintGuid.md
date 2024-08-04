@@ -13,6 +13,7 @@ System variable FINGERPRINTGUID
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public String FingerPrintGuid { get; internal set; }
 ```
 

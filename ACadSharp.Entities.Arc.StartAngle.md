@@ -9,6 +9,7 @@ The start angle in radians.
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Double StartAngle { get; set; }
 ```
 

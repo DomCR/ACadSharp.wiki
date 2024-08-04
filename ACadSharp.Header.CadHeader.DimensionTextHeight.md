@@ -13,6 +13,7 @@ System variable DIMTXT
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public Double DimensionTextHeight { get; set; }
 ```
 

@@ -9,10 +9,10 @@ Entities in this group
 **C#**
 
 ```C#
-public Dictionary`2 Entities { get; set; }
+public Dictionary<UInt64, Entity> Entities { get; set; }
 ```
 
 ### Property Value
 
-Dictionary`2
+Dictionary<UInt64, Entity>
 

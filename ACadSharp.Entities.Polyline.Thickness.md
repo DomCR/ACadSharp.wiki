@@ -9,6 +9,7 @@ Specifies the distance a 2D object is extruded above or below its elevation.
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Double Thickness { get; set; }
 ```
 

@@ -9,6 +9,7 @@ Standard flags for tables
 **C#**
 
 ```C#
+FlagsAttribute
 [Flags]
 public sealedenum StandardFlags
 ```

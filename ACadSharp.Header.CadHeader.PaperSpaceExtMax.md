@@ -13,6 +13,7 @@ System variable PEXTMAX
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public XYZ PaperSpaceExtMax { get; set; }
 ```
 

@@ -13,6 +13,7 @@ System variable DWGCODEPAGE
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public String CodePage { get; set; }
 ```
 

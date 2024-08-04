@@ -22,6 +22,7 @@ Order of transformation is:
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Matrix4 TransformationMatrix { get; set; }
 ```
 

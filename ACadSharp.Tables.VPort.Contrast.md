@@ -9,6 +9,7 @@ Contrast
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Double Contrast { get; set; }
 ```
 

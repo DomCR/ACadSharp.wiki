@@ -9,6 +9,7 @@ PlotStyleName object
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public UInt64 PlotStyleName { get; internal set; }
 ```
 

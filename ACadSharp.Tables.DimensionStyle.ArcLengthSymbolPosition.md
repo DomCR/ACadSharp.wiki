@@ -10,6 +10,7 @@ Controls display of the arc symbol in an arc length dimension
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public ArcLengthSymbolPosition ArcLengthSymbolPosition { get; set; }
 ```
 

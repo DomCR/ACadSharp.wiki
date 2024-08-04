@@ -11,6 +11,7 @@ A Shift value describes the blend of the two definitions that should be used. A 
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Double Shift { get; set; }
 ```
 

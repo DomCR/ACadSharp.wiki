@@ -13,6 +13,7 @@ Bit flag.
 **C#**
 
 ```C#
+FlagsAttribute
 [Flags]
 public sealedenum BoundaryPathFlags
 ```

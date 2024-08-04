@@ -9,6 +9,7 @@ The linetype of an object. The default linetype is the linetype of the layer (By
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public LineType LineType { get; set; }
 ```
 

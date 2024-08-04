@@ -13,6 +13,7 @@ Use 6.28 radians to specify a closed circle or ellipse.
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Double EndAngle { get; set; }
 ```
 

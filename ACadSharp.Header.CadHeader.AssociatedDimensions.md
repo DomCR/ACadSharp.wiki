@@ -14,6 +14,7 @@ Obsolete; see DIMASSOC
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public Boolean AssociatedDimensions { get; set; }
 ```
 

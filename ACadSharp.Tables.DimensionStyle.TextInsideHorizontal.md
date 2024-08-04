@@ -11,6 +11,7 @@ dimension types except Ordinate.
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Boolean TextInsideHorizontal { get; set; }
 ```
 

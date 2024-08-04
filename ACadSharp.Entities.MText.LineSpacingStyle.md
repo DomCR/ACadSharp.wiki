@@ -9,6 +9,7 @@ Mtext line spacing style
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public LineSpacingStyleType LineSpacingStyle { get; set; }
 ```
 

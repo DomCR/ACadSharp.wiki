@@ -12,6 +12,7 @@ when the <see cref="F:ACadSharp.Entities.MultiLeaderPropertyOverrideFlags.TextAn
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public TextAngleType TextAngle { get; set; }
 ```
 

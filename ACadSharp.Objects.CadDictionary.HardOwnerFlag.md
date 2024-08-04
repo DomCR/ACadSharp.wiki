@@ -9,6 +9,7 @@ indicates that elements of the dictionary are to be treated as hard-owned.
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Boolean HardOwnerFlag { get; set; }
 ```
 

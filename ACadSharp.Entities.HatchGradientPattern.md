@@ -17,7 +17,7 @@ public class HatchGradientPattern
 | Returns | Name | Summary | 
 | :-: | :- | :- | 
 | `Double` | [Angle](ACadSharp.Entities.HatchGradientPattern.Angle) | Rotation angle in radians for gradients (default = 0, 0) | 
-| `List`1` | [Colors](ACadSharp.Entities.HatchGradientPattern.Colors) | Colors in the gradient | 
+| `List<GradientColor>` | [Colors](ACadSharp.Entities.HatchGradientPattern.Colors) | Colors in the gradient | 
 | `Double` | [ColorTint](ACadSharp.Entities.HatchGradientPattern.ColorTint) | Color tint value used by dialog code (default = 0, 0; range is 0.0 to 1.0). The color tint value is a gradient color and controls the degree of tint in the dialog when the Hatch group code 452 is set to 1. | 
 | `Boolean` | [Enabled](ACadSharp.Entities.HatchGradientPattern.Enabled) | Indicates solid hatch or gradient | 
 | `Boolean` | [IsSingleColorGradient](ACadSharp.Entities.HatchGradientPattern.IsSingleColorGradient) | Records how colors were defined and is used only by dialog code | 

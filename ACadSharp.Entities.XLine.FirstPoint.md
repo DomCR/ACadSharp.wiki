@@ -9,6 +9,7 @@ First point(in WCS)
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public XYZ FirstPoint { get; set; }
 ```
 

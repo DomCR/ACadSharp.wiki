@@ -13,6 +13,7 @@ System variable ACADVER.
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public String VersionString { get; set; }
 ```
 

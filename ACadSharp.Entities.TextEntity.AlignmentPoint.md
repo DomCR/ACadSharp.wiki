@@ -13,6 +13,7 @@ This value is meaningful only if the value of a 72 or 73 group is nonzero (if th
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public XYZ AlignmentPoint { get; set; }
 ```
 

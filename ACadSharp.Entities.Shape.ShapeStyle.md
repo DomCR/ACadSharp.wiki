@@ -9,6 +9,7 @@ Shape name
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public TextStyle ShapeStyle { get; set; }
 ```
 

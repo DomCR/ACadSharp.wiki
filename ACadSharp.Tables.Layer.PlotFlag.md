@@ -9,6 +9,7 @@ Specifies if the layer is plottable.
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Boolean PlotFlag { get; set; }
 ```
 

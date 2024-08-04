@@ -13,6 +13,7 @@ System variable MENU
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public String MenuFileName { get; set; }
 ```
 

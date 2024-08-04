@@ -13,6 +13,7 @@ System variable DIMEXE
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public Double DimensionExtensionLineExtension { get; set; }
 ```
 

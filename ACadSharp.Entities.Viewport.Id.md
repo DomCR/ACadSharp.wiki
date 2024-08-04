@@ -9,6 +9,7 @@ Viewport ID
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Int16 Id { get; set; }
 ```
 

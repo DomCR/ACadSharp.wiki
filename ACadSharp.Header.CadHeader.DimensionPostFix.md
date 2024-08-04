@@ -13,6 +13,7 @@ System variable DIMPOST
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public String DimensionPostFix { get; set; }
 ```
 

@@ -13,6 +13,7 @@ System variable CMLSCALE
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public Double CurrentMultilineScale { get; set; }
 ```
 

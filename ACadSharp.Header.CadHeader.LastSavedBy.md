@@ -13,6 +13,7 @@ System variable LASTSAVEDBY
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public String LastSavedBy { get; set; }
 ```
 

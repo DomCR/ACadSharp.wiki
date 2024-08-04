@@ -9,6 +9,7 @@ The standard class for a basic CAD non-graphical object.
 **C#**
 
 ```C#
+DxfSubClassAttribute
 public abstractclass NonGraphicalObject
 ```
 
@@ -16,7 +17,7 @@ public abstractclass NonGraphicalObject
 
 | Returns | Name | Summary | 
 | :-: | :- | :- | 
-| `String` | [Name](ACadSharp.Objects.NonGraphicalObject.Name) | Name identifier for this object | 
+| `String` | [Name](ACadSharp.Objects.NonGraphicalObject.Name) | Name identifier for this object. | 
 
 ## Methods
 

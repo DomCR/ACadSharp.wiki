@@ -14,6 +14,7 @@ This point
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public XYZ ContentBasePoint { get; set; }
 ```
 

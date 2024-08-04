@@ -12,6 +12,7 @@ System variable VISRETAIN
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public Boolean RetainXRefDependentVisibilitySettings { get; set; }
 ```
 

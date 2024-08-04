@@ -17,6 +17,7 @@ when the <see cref="F:ACadSharp.Entities.MultiLeaderPropertyOverrideFlags.BlockC
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Double BlockContentRotation { get; set; }
 ```
 

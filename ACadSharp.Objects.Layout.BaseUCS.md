@@ -13,6 +13,7 @@ If not present and <see cref="P:ACadSharp.Objects.Layout.UcsOrthographicType" />
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public UCS BaseUCS { get; set; }
 ```
 

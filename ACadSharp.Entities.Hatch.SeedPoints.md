@@ -9,10 +9,12 @@ Seed points codes (in OCS)
 **C#**
 
 ```C#
-public List`1 SeedPoints { get; set; }
+DxfCodeValueAttribute
+DxfCollectionCodeValueAttribute
+public List<XY> SeedPoints { get; set; }
 ```
 
 ### Property Value
 
-List`1
+List<XY>
 

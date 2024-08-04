@@ -13,6 +13,7 @@ Brightness
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Byte Brightness { get; set; }
 ```
 

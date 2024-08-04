@@ -9,6 +9,7 @@ Specifies the layer for an object.
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Layer Layer { get; set; }
 ```
 

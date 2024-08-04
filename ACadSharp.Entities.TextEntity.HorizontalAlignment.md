@@ -9,6 +9,7 @@ Horizontal text justification type.
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public TextHorizontalAlignment HorizontalAlignment { get; set; }
 ```
 

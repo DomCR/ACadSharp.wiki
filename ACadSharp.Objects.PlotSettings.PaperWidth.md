@@ -9,6 +9,7 @@ Physical paper width in millimeters
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Double PaperWidth { get; set; }
 ```
 

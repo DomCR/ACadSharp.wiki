@@ -9,6 +9,7 @@ Resolution units.
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public ResolutionUnit Units { get; set; }
 ```
 

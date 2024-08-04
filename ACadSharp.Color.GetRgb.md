@@ -9,10 +9,10 @@ Returns the RGB color code
 **C#**
 
 ```C#
-public ReadOnlySpan`1 GetRgb
+public ReadOnlySpan<Byte> GetRgb
 ```
 
 ### Return Value
 
-ReadOnlySpan`1
+ReadOnlySpan<Byte>
 

@@ -9,6 +9,7 @@ Width factor
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Double Width { get; set; }
 ```
 

@@ -9,6 +9,7 @@ End width
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Double EndWidth { get; set; }
 ```
 

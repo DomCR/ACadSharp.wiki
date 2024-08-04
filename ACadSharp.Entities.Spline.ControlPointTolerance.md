@@ -9,6 +9,7 @@ Control-point tolerance
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Double ControlPointTolerance { get; set; }
 ```
 

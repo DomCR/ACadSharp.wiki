@@ -9,6 +9,7 @@ Represents a line type complex element type.
 **C#**
 
 ```C#
+FlagsAttribute
 [Flags]
 public sealedenum LinetypeShapeFlags
 ```

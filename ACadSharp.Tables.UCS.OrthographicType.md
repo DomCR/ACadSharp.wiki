@@ -9,6 +9,7 @@ Orthographic type
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public OrthographicType OrthographicType { get; set; }
 ```
 

@@ -13,6 +13,7 @@ System variable DIMZIN
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public ZeroHandling DimensionZeroHandling { get; set; }
 ```
 

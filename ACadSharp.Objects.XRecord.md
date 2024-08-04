@@ -14,6 +14,8 @@ Dxf class name <see cref="F:ACadSharp.DxfSubclassMarker.XRecord" />
 **C#**
 
 ```C#
+DxfNameAttribute
+DxfSubClassAttribute
 public class XRecord
 ```
 
@@ -22,7 +24,7 @@ public class XRecord
 | Returns | Name | Summary | 
 | :-: | :- | :- | 
 | `DictionaryCloningFlags` | [ClonningFlags](ACadSharp.Objects.XRecord.ClonningFlags) | Duplicate record cloning flag (determines how to merge duplicate entries) | 
-| `List`1` | [Entries](ACadSharp.Objects.XRecord.Entries) |  | 
+| `List<Entry>` | [Entries](ACadSharp.Objects.XRecord.Entries) |  | 
 | `String` | [ObjectName](ACadSharp.Objects.XRecord.ObjectName) |  | 
 | `ObjectType` | [ObjectType](ACadSharp.Objects.XRecord.ObjectType) |  | 
 | `String` | [SubclassMarker](ACadSharp.Objects.XRecord.SubclassMarker) |  | 

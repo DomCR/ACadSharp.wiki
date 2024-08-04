@@ -9,10 +9,12 @@ Face list of level 0
 **C#**
 
 ```C#
-public List`1 Faces { get; set; }
+DxfCodeValueAttribute
+DxfCollectionCodeValueAttribute
+public List<Int32[]> Faces { get; set; }
 ```
 
 ### Property Value
 
-List`1
+List<Int32[]>
 

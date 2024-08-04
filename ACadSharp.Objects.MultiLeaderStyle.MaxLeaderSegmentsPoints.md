@@ -14,6 +14,7 @@ the display of multileaders.
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Int32 MaxLeaderSegmentsPoints { get; set; }
 ```
 

@@ -13,6 +13,7 @@ System variable AUPREC
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public Int16 AngularUnitPrecision { get; set; }
 ```
 

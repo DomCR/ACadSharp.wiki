@@ -10,6 +10,7 @@ Controls options for user-positioned text
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Boolean CursorUpdate { get; set; }
 ```
 

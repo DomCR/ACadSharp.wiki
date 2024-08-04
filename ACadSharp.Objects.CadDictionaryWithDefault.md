@@ -14,6 +14,9 @@ Dxf class name <see cref="F:ACadSharp.DxfSubclassMarker.DictionaryWithDefault" /
 **C#**
 
 ```C#
+DxfNameAttribute
+DxfSubClassAttribute
+DefaultMemberAttribute
 public class CadDictionaryWithDefault
 ```
 

@@ -9,6 +9,7 @@ Visual representation of the tolerance
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public String Text { get; set; }
 ```
 

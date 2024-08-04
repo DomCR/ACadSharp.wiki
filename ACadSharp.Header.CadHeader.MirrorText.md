@@ -10,6 +10,7 @@ System variable MIRRTEXT
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public Boolean MirrorText { get; set; }
 ```
 

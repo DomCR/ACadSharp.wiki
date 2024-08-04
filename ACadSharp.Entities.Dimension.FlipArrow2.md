@@ -15,6 +15,7 @@ space; otherwise, outside. This flag overrules the standard behaviour.
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Boolean FlipArrow2 { get; set; }
 ```
 

@@ -9,10 +9,10 @@
 **C#**
 
 ```C#
-public overrideIEnumerable`1 Explode
+public overrideIEnumerable<Entity> Explode
 ```
 
 ### Return Value
 
-IEnumerable`1
+IEnumerable<Entity>
 

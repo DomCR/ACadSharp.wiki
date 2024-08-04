@@ -13,6 +13,7 @@ Object name <see cref="F:ACadSharp.DxfFileToken.EntitySeqend" /> <br />
 **C#**
 
 ```C#
+DxfNameAttribute
 public class Seqend
 ```
 

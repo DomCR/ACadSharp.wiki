@@ -9,10 +9,10 @@ Get the primitive values in each dxf code
 **C#**
 
 ```C#
-public Dictionary`2 GetValues(System.String)
+public Dictionary<DxfCode, Object> GetValues(System.String)
 ```
 
 ### Return Value
 
-Dictionary`2
+Dictionary<DxfCode, Object>
 

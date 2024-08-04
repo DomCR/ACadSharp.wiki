@@ -13,6 +13,7 @@ System variable UCSNAME
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public String UcsName { get; set; }
 ```
 

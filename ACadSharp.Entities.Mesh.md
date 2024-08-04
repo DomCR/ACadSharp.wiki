@@ -14,6 +14,8 @@ Dxf class name <see cref="F:ACadSharp.DxfSubclassMarker.Mesh" />
 **C#**
 
 ```C#
+DxfNameAttribute
+DxfSubClassAttribute
 public class Mesh
 ```
 
@@ -22,12 +24,12 @@ public class Mesh
 | Returns | Name | Summary | 
 | :-: | :- | :- | 
 | `Boolean` | [BlendCrease](ACadSharp.Entities.Mesh.BlendCrease) | Blend Crease flag | 
-| `List`1` | [Edges](ACadSharp.Entities.Mesh.Edges) | Edges of level 0 | 
-| `List`1` | [Faces](ACadSharp.Entities.Mesh.Faces) | Face list of level 0 | 
+| `List<Edge>` | [Edges](ACadSharp.Entities.Mesh.Edges) | Edges of level 0 | 
+| `List<Int32[]>` | [Faces](ACadSharp.Entities.Mesh.Faces) | Face list of level 0 | 
 | `String` | [ObjectName](ACadSharp.Entities.Mesh.ObjectName) |  | 
 | `ObjectType` | [ObjectType](ACadSharp.Entities.Mesh.ObjectType) |  | 
 | `String` | [SubclassMarker](ACadSharp.Entities.Mesh.SubclassMarker) |  | 
 | `Int32` | [SubdivisionLevel](ACadSharp.Entities.Mesh.SubdivisionLevel) | Number of subdivision level | 
 | `Int16` | [Version](ACadSharp.Entities.Mesh.Version) | Version number | 
-| `List`1` | [Vertices](ACadSharp.Entities.Mesh.Vertices) | Vertex count of level 0 | 
+| `List<XYZ>` | [Vertices](ACadSharp.Entities.Mesh.Vertices) | Vertex count of level 0 | 
 

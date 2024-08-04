@@ -13,6 +13,7 @@ System variable LATITUDE
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public Double Latitude { get; set; }
 ```
 

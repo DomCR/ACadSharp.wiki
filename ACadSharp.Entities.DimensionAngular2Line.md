@@ -14,6 +14,8 @@ Dxf class name <see cref="F:ACadSharp.DxfSubclassMarker.Angular2LineDimension" /
 **C#**
 
 ```C#
+DxfNameAttribute
+DxfSubClassAttribute
 public class DimensionAngular2Line
 ```
 

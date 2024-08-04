@@ -16,6 +16,7 @@ not applied to existing dimensions.
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Double DimensionLineIncrement { get; set; }
 ```
 

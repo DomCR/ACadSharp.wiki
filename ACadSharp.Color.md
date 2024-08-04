@@ -9,6 +9,7 @@
 **C#**
 
 ```C#
+IsReadOnlyAttribute
 public sealedstruct Color
 ```
 
@@ -33,7 +34,7 @@ public sealedstruct Color
 | `Boolean` | [Equals(System.Object)](ACadSharp.Color.Equals(System.Object)) |  | 
 | `Byte` | [GetApproxIndex](ACadSharp.Color.GetApproxIndex) | Approximates color from a true color RGB. | 
 | `Int32` | [GetHashCode](ACadSharp.Color.GetHashCode) |  | 
-| `ReadOnlySpan`1` | [GetRgb](ACadSharp.Color.GetRgb) | Returns the RGB color code | 
-| `ReadOnlySpan`1` | [GetTrueColorRgb](ACadSharp.Color.GetTrueColorRgb) | Returns the RGB color code using the true color value. | 
+| `ReadOnlySpan<Byte>` | [GetRgb](ACadSharp.Color.GetRgb) | Returns the RGB color code | 
+| `ReadOnlySpan<Byte>` | [GetTrueColorRgb](ACadSharp.Color.GetTrueColorRgb) | Returns the RGB color code using the true color value. | 
 | `String` | [ToString](ACadSharp.Color.ToString) |  | 
 

@@ -13,6 +13,7 @@ System variable DIMTVP
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public Double DimensionTextVerticalPosition { get; set; }
 ```
 

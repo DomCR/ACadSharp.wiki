@@ -14,6 +14,8 @@ Dxf class name <see cref="F:ACadSharp.DxfSubclassMarker.RasterImageDef" />
 **C#**
 
 ```C#
+DxfNameAttribute
+DxfSubClassAttribute
 public class ImageDefinition
 ```
 

@@ -9,6 +9,7 @@ Perspective lens length
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Double LensLength { get; set; }
 ```
 

@@ -9,6 +9,7 @@
 **C#**
 
 ```C#
+DxfSubClassAttribute
 public abstractclass TableEntry
 ```
 

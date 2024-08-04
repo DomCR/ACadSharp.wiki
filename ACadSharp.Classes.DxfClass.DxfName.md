@@ -9,6 +9,7 @@ Class DXF record name; always unique
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public String DxfName { get; set; }
 ```
 

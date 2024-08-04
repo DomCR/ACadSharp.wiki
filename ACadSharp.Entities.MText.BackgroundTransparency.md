@@ -9,6 +9,7 @@ Transparency of background fill color
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Transparency BackgroundTransparency { get; set; }
 ```
 

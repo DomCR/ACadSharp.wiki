@@ -13,6 +13,7 @@ Not used if variable width (codes 40 and/or 41) is set
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Double ConstantWidth { get; set; }
 ```
 

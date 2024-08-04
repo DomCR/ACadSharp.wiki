@@ -13,6 +13,7 @@ System variable DIMLFAC
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public Double DimensionLinearScaleFactor { get; set; }
 ```
 

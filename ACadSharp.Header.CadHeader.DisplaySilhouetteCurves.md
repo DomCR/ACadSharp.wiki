@@ -13,6 +13,7 @@ System variable DISPSILH
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public Boolean DisplaySilhouetteCurves { get; set; }
 ```
 

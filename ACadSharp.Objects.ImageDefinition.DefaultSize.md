@@ -9,6 +9,7 @@ Default size of one pixel in AutoCAD units
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public XY DefaultSize { get; set; }
 ```
 

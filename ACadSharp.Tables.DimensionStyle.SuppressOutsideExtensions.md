@@ -10,6 +10,7 @@ Suppresses arrowheads if not enough space is available inside the extension line
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Boolean SuppressOutsideExtensions { get; set; }
 ```
 

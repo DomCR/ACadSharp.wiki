@@ -9,6 +9,7 @@
 **C#**
 
 ```C#
+DefaultMemberAttribute
 public class LineTypesTable
 ```
 

@@ -13,6 +13,7 @@ System variable CHAMFERD
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public Double ChamferAngle { get; set; }
 ```
 

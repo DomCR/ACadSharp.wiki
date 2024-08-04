@@ -9,6 +9,7 @@ Gets or sets the line-spacing factor for the display of the text label.
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Double LineSpacingFactor { get; set; }
 ```
 

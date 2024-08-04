@@ -9,6 +9,7 @@ Image definition.
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public ImageDefinition Definition { get; set; }
 ```
 

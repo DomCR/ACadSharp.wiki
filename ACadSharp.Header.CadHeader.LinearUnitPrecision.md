@@ -13,6 +13,7 @@ System variable LUPREC
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public Int16 LinearUnitPrecision { get; set; }
 ```
 

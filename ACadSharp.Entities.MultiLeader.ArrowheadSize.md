@@ -25,6 +25,7 @@ assumed to be used.
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Double ArrowheadSize { get; set; }
 ```
 

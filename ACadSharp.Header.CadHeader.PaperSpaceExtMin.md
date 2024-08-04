@@ -13,6 +13,7 @@ System variable PEXTMIN
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public XYZ PaperSpaceExtMin { get; set; }
 ```
 

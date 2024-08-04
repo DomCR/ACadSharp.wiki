@@ -9,6 +9,7 @@ Specifies the comments for the block or drawing.
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public String Comments { get; set; }
 ```
 

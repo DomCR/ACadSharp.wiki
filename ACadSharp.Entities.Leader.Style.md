@@ -9,6 +9,7 @@ Dimension Style
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public DimensionStyle Style { get; set; }
 ```
 

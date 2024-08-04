@@ -9,10 +9,10 @@ Viewports attached to this block
 **C#**
 
 ```C#
-public IEnumerable`1 Viewports { get; }
+public IEnumerable<Viewport> Viewports { get; }
 ```
 
 ### Property Value
 
-IEnumerable`1
+IEnumerable<Viewport>
 

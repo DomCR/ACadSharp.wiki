@@ -9,6 +9,7 @@ Block-type flags (bit-coded values, may be combined).
 **C#**
 
 ```C#
+FlagsAttribute
 [Flags]
 public sealedenum BlockTypeFlags
 ```

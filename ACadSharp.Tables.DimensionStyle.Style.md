@@ -10,6 +10,7 @@ Specifies the text style of the dimension
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public TextStyle Style { get; set; }
 ```
 

@@ -9,6 +9,7 @@ Face style mono color
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Color FaceStyleMonoColor { get; set; }
 ```
 

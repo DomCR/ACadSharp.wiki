@@ -14,10 +14,10 @@ leader lines each.
 **C#**
 
 ```C#
-public IList`1 LeaderRoots { get; }
+public IList<LeaderRoot> LeaderRoots { get; }
 ```
 
 ### Property Value
 
-IList`1
+IList<LeaderRoot>
 

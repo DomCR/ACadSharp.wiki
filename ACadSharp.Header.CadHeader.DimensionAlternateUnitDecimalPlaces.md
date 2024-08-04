@@ -13,6 +13,7 @@ System variable DIMALTD
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public Int16 DimensionAlternateUnitDecimalPlaces { get; set; }
 ```
 

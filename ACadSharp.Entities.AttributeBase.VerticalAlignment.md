@@ -9,6 +9,7 @@
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public overrideTextVerticalAlignmentType VerticalAlignment { get; set; }
 ```
 

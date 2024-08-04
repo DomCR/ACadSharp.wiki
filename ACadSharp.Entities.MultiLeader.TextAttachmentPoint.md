@@ -23,6 +23,7 @@ The <see cref="P:ACadSharp.Objects.MultiLeaderAnnotContext.TextAttachmentPoint" 
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public TextAttachmentPointType TextAttachmentPoint { get; set; }
 ```
 

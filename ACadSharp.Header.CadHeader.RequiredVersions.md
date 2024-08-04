@@ -15,6 +15,7 @@ Only in <see cref="F:ACadSharp.ACadVersion.AC1024" /> or above
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public Int64 RequiredVersions { get; set; }
 ```
 

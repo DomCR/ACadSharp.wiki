@@ -9,6 +9,7 @@ Background fill color
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Color BackgroundFillColor { get; set; }
 ```
 

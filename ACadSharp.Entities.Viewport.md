@@ -14,6 +14,8 @@ Dxf class name <see cref="F:ACadSharp.DxfSubclassMarker.Viewport" />
 **C#**
 
 ```C#
+DxfNameAttribute
+DxfSubClassAttribute
 public class Viewport
 ```
 
@@ -32,7 +34,7 @@ public class Viewport
 | `Boolean` | [DisplayUcsIcon](ACadSharp.Entities.Viewport.DisplayUcsIcon) | Display UCS icon at UCS origin flag | 
 | `Double` | [Elevation](ACadSharp.Entities.Viewport.Elevation) | Viewport elevation | 
 | `Double` | [FrontClipPlane](ACadSharp.Entities.Viewport.FrontClipPlane) | Front clip plane Z value | 
-| `List`1` | [FrozenLayers](ACadSharp.Entities.Viewport.FrozenLayers) | Frozen layer object ID/handle(multiple entries may exist) | 
+| `List<Layer>` | [FrozenLayers](ACadSharp.Entities.Viewport.FrozenLayers) | Frozen layer object ID/handle(multiple entries may exist) | 
 | `XY` | [GridSpacing](ACadSharp.Entities.Viewport.GridSpacing) | Grid spacing | 
 | `Double` | [Height](ACadSharp.Entities.Viewport.Height) | Height in paper space units | 
 | `Int16` | [Id](ACadSharp.Entities.Viewport.Id) | Viewport ID | 

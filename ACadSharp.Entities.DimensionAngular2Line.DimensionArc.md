@@ -9,6 +9,7 @@ Point defining dimension arc for angular dimensions (in OCS)
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public XYZ DimensionArc { get; set; }
 ```
 

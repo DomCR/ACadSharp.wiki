@@ -9,6 +9,7 @@ Is text height automatic?
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Boolean TextHeightAutomatic { get; set; }
 ```
 

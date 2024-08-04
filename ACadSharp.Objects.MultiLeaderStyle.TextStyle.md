@@ -18,6 +18,7 @@ when the <see cref="F:ACadSharp.Entities.MultiLeaderPropertyOverrideFlags.TextSt
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public TextStyle TextStyle { get; set; }
 ```
 

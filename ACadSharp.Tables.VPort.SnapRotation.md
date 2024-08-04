@@ -9,6 +9,7 @@ Snap rotation angle
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Double SnapRotation { get; set; }
 ```
 

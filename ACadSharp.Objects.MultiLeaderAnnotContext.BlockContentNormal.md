@@ -9,6 +9,7 @@ Gets or sets the normal vector for the block content of the multileader.
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public XYZ BlockContentNormal { get; set; }
 ```
 

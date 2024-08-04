@@ -9,6 +9,7 @@ Is normal reversed?
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Boolean NormalReversed { get; set; }
 ```
 

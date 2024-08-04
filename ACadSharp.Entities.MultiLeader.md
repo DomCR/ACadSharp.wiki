@@ -14,6 +14,8 @@ Dxf class name <see cref="F:ACadSharp.DxfSubclassMarker.MultiLeader" />
 **C#**
 
 ```C#
+DxfNameAttribute
+DxfSubClassAttribute
 public class MultiLeader
 ```
 
@@ -30,7 +32,7 @@ when the <see cref="F:ACadSharp.Entities.MultiLeaderPropertyOverrideFlags.Arrowh
 for every leader line
 when the <see cref="F:ACadSharp.Entities.MultiLeaderPropertyOverrideFlags.ArrowheadSize" /> flag is set in the
 <see cref="P:ACadSharp.Entities.MultiLeader.PropertyOverrideFlags" /> property. | 
-| `IList`1` | [BlockAttributes](ACadSharp.Entities.MultiLeader.BlockAttributes) |  | 
+| `IList<BlockAttribute>` | [BlockAttributes](ACadSharp.Entities.MultiLeader.BlockAttributes) |  | 
 | `BlockRecord` | [BlockContent](ACadSharp.Entities.MultiLeader.BlockContent) | Gets a <see cref="T:ACadSharp.Tables.BlockRecord" /> containing elements
 to be drawn as content for the multileader.
 This property overrides the value from <see cref="T:ACadSharp.Objects.MultiLeaderStyle" />

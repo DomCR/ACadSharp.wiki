@@ -9,6 +9,7 @@ Text annotation height
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Double TextHeight { get; set; }
 ```
 

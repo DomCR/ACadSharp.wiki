@@ -9,6 +9,7 @@ View direction from target point(in WCS)
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public XYZ Direction { get; set; }
 ```
 

@@ -9,6 +9,7 @@ If the group is selectable
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Boolean Selectable { get; set; }
 ```
 

@@ -9,6 +9,7 @@ Material object (present if not BYLAYER)
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Material Material { get; set; }
 ```
 

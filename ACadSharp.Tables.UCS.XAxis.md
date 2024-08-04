@@ -9,6 +9,7 @@ X-axis direction (in WCS)
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public XYZ XAxis { get; set; }
 ```
 

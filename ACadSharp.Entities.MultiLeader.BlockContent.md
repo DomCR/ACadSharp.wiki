@@ -19,6 +19,7 @@ assumed to be used.
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public BlockRecord BlockContent { get; set; }
 ```
 

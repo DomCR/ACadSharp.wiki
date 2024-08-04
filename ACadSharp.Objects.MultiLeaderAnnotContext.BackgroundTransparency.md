@@ -9,6 +9,7 @@ Background transparency
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Int32 BackgroundTransparency { get; set; }
 ```
 

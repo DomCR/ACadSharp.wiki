@@ -9,6 +9,7 @@ Grid spacing
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public XY GridSpacing { get; set; }
 ```
 

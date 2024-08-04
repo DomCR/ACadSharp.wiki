@@ -13,6 +13,7 @@ System variable DIMSCALE
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public Double DimensionScaleFactor { get; set; }
 ```
 

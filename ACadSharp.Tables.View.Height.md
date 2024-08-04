@@ -9,6 +9,7 @@ View height (in DCS)
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Double Height { get; set; }
 ```
 

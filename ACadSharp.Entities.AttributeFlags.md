@@ -9,6 +9,7 @@ Attribute flags.
 **C#**
 
 ```C#
+FlagsAttribute
 [Flags]
 public sealedenum AttributeFlags
 ```

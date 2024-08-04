@@ -9,6 +9,7 @@ Origin (in WCS)
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public XYZ Origin { get; set; }
 ```
 

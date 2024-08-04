@@ -30,7 +30,7 @@ public class DxfClassCollection
 | `Boolean` | [Contains(System.String)](ACadSharp.Classes.DxfClassCollection.Contains(System.String)) | Determines whether the Collection contains a specific <see cref="P:ACadSharp.Classes.DxfClass.DxfName" /> | 
 | `Void` | [CopyTo(ACadSharp.Classes.DxfClass[], System.Int32)](ACadSharp.Classes.DxfClassCollection.CopyTo(ACadSharp.Classes.DxfClass[],_System.Int32)) |  | 
 | `DxfClass` | [GetByName(System.String)](ACadSharp.Classes.DxfClassCollection.GetByName(System.String)) | Gets the dxf class associated with <see cref="P:ACadSharp.Classes.DxfClass.DxfName" /> | 
-| `IEnumerator`1` | [GetEnumerator](ACadSharp.Classes.DxfClassCollection.GetEnumerator) |  | 
+| `IEnumerator<DxfClass>` | [GetEnumerator](ACadSharp.Classes.DxfClassCollection.GetEnumerator) |  | 
 | `Boolean` | [Remove(ACadSharp.Classes.DxfClass)](ACadSharp.Classes.DxfClassCollection.Remove(ACadSharp.Classes.DxfClass)) |  | 
 | `Boolean` | [TryGetByName(System.String, ACadSharp.Classes.DxfClass@)](ACadSharp.Classes.DxfClassCollection.TryGetByName(System.String,_ACadSharp.Classes.DxfClass@)) | Gets the dxf class associated with <see cref="P:ACadSharp.Classes.DxfClass.DxfName" /> | 
 

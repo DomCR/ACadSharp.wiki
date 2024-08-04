@@ -9,6 +9,7 @@ DrawMLeaderOrder Type
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public MultiLeaderDrawOrderType MultiLeaderDrawOrder { get; set; }
 ```
 

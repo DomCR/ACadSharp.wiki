@@ -9,6 +9,7 @@ Gets or sets a value indicating whether scaling of the block content is enabled.
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Boolean EnableBlockContentScale { get; set; }
 ```
 

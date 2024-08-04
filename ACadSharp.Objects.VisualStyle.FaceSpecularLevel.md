@@ -9,6 +9,7 @@ Face specular level
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Double FaceSpecularLevel { get; set; }
 ```
 

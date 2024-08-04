@@ -13,6 +13,7 @@ System variable DIMALTMZF
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public Double DimensionAltMzf { get; set; }
 ```
 

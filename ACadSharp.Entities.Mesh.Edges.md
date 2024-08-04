@@ -9,10 +9,12 @@ Edges of level 0
 **C#**
 
 ```C#
-public List`1 Edges { get; set; }
+DxfCodeValueAttribute
+DxfCollectionCodeValueAttribute
+public List<Edge> Edges { get; set; }
 ```
 
 ### Property Value
 
-List`1
+List<Edge>
 

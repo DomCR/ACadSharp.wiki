@@ -13,6 +13,7 @@ System variable PUCSORGBOTTOM
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public XYZ PaperSpaceOrthographicBottomDOrigin { get; set; }
 ```
 

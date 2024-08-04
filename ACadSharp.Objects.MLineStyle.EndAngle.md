@@ -9,6 +9,7 @@ End angle
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Double EndAngle { get; set; }
 ```
 

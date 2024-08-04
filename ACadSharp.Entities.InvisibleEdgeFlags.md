@@ -9,6 +9,7 @@ Defines which edges are hidden.
 **C#**
 
 ```C#
+FlagsAttribute
 [Flags]
 public sealedenum InvisibleEdgeFlags
 ```

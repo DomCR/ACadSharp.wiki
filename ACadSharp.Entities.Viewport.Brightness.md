@@ -9,6 +9,7 @@ View brightness
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Double Brightness { get; set; }
 ```
 

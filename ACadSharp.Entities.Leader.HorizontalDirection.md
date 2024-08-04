@@ -9,6 +9,7 @@ Horizontal direction for leader
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public XYZ HorizontalDirection { get; set; }
 ```
 

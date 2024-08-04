@@ -11,6 +11,7 @@ units of a dimension
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Int16 DecimalPlaces { get; set; }
 ```
 

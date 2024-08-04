@@ -16,7 +16,7 @@ public class DxfMap
 
 | Returns | Name | Summary | 
 | :-: | :- | :- | 
-| `Dictionary`2` | [SubClasses](ACadSharp.DxfMap.SubClasses) |  | 
+| `Dictionary<String, DxfClassMap>` | [SubClasses](ACadSharp.DxfMap.SubClasses) |  | 
 
 ## Methods
 

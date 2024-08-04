@@ -10,6 +10,7 @@ Suppresses zeros for angular dimensions
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public ZeroHandling AngularZeroHandling { get; set; }
 ```
 

@@ -13,6 +13,7 @@ System variable DIMTXTDIRECTION
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public TextDirection DimensionTextDirection { get; set; }
 ```
 

@@ -9,6 +9,7 @@ Background scale factor
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Double BackgroundScaleFactor { get; set; }
 ```
 

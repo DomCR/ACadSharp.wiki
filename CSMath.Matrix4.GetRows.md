@@ -9,10 +9,10 @@ Gets the matrix rows
 **C#**
 
 ```C#
-public List`1 GetRows
+public List<XYZM> GetRows
 ```
 
 ### Return Value
 
-List`1
+List<XYZM>
 

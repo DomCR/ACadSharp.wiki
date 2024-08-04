@@ -13,6 +13,7 @@ System variable HALOGAP
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public Byte HaloGapPercentage { get; set; }
 ```
 

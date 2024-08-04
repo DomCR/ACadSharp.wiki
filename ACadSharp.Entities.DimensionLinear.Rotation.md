@@ -9,6 +9,7 @@ Angle of rotated, horizontal, or vertical dimensions
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Double Rotation { get; set; }
 ```
 

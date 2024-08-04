@@ -10,6 +10,7 @@ Gets or sets colors to extension lines, center marks, and centerlines
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Color ExtensionLineColor { get; set; }
 ```
 

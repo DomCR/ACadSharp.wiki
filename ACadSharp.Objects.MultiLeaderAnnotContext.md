@@ -54,7 +54,7 @@ Value seems to be always zero. |
 Value seems to be always zero. | 
 | `Boolean` | [ColumnFlowReversed](ACadSharp.Objects.MultiLeaderAnnotContext.ColumnFlowReversed) | Column flow reversed | 
 | `Double` | [ColumnGutter](ACadSharp.Objects.MultiLeaderAnnotContext.ColumnGutter) | Column gutter | 
-| `IList`1` | [ColumnSizes](ACadSharp.Objects.MultiLeaderAnnotContext.ColumnSizes) | Get a list of column sizes | 
+| `IList<Double>` | [ColumnSizes](ACadSharp.Objects.MultiLeaderAnnotContext.ColumnSizes) | Get a list of column sizes | 
 | `Int16` | [ColumnType](ACadSharp.Objects.MultiLeaderAnnotContext.ColumnType) | Column type (ODA writes 0) | 
 | `Double` | [ColumnWidth](ACadSharp.Objects.MultiLeaderAnnotContext.ColumnWidth) | Column width | 
 | `XYZ` | [ContentBasePoint](ACadSharp.Objects.MultiLeaderAnnotContext.ContentBasePoint) | Gets or sets the content base point. This point is identical with the landing end
@@ -67,7 +67,7 @@ point of the first leader. |
 This property overrides the value from <see cref="T:ACadSharp.Objects.MultiLeaderStyle" />
 when the <see cref="F:ACadSharp.Entities.MultiLeaderPropertyOverrideFlags.LandingGap" /> flag is set (see
 <see cref="P:ACadSharp.Entities.MultiLeader.PropertyOverrideFlags" /> property). | 
-| `IList`1` | [LeaderRoots](ACadSharp.Objects.MultiLeaderAnnotContext.LeaderRoots) | Gets the list of <see cref="T:ACadSharp.Objects.MultiLeaderAnnotContext.LeaderRoot" /> objects of the multileader. | 
+| `IList<LeaderRoot>` | [LeaderRoots](ACadSharp.Objects.MultiLeaderAnnotContext.LeaderRoots) | Gets the list of <see cref="T:ACadSharp.Objects.MultiLeaderAnnotContext.LeaderRoot" /> objects of the multileader. | 
 | `LineSpacingStyle` | [LineSpacing](ACadSharp.Objects.MultiLeaderAnnotContext.LineSpacing) | Gets or sets the line spacing style for the display of the text label. | 
 | `Double` | [LineSpacingFactor](ACadSharp.Objects.MultiLeaderAnnotContext.LineSpacingFactor) | Gets or sets the line-spacing factor for the display of the text label. | 
 | `Boolean` | [NormalReversed](ACadSharp.Objects.MultiLeaderAnnotContext.NormalReversed) | Is normal reversed? | 

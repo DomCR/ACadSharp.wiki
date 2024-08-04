@@ -9,10 +9,10 @@ Properties linked to a dxf code
 **C#**
 
 ```C#
-public Dictionary`2 DxfProperties { get; }
+public Dictionary<Int32, DxfProperty> DxfProperties { get; }
 ```
 
 ### Property Value
 
-Dictionary`2
+Dictionary<Int32, DxfProperty>
 

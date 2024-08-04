@@ -13,6 +13,7 @@ System variable DIMADEC
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public Int16 DimensionAngularDimensionDecimalPlaces { get; set; }
 ```
 

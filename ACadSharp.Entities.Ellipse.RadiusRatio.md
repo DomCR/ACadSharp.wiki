@@ -9,6 +9,7 @@ Ratio of minor axis to major axis
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Double RadiusRatio { get; set; }
 ```
 

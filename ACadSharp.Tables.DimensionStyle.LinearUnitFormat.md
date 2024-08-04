@@ -10,6 +10,7 @@ Gets or sets units for all dimension types except Angular
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public LinearUnitFormat LinearUnitFormat { get; set; }
 ```
 

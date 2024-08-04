@@ -9,6 +9,7 @@ Major grid lines
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Int16 MinorGridLinesPerMajorGridLine { get; set; }
 ```
 

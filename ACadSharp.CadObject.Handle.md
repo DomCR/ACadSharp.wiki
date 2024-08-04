@@ -13,6 +13,7 @@ If the value is 0 the object is not assigned to a document or a parent
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public UInt64 Handle { get; internal set; }
 ```
 

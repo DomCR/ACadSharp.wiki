@@ -14,6 +14,8 @@ Dxf class name <see cref="F:ACadSharp.DxfSubclassMarker.Layout" />
 **C#**
 
 ```C#
+DxfNameAttribute
+DxfSubClassAttribute
 public class Layout
 ```
 
@@ -39,7 +41,7 @@ public class Layout
 | `UCS` | [UCS](ACadSharp.Objects.Layout.UCS) | UCS Table Record if UCS is a named UCS | 
 | `OrthographicType` | [UcsOrthographicType](ACadSharp.Objects.Layout.UcsOrthographicType) | Orthographic type of UCS | 
 | `Viewport` | [Viewport](ACadSharp.Objects.Layout.Viewport) | Viewport that was last active in this layout when the layout was current | 
-| `IEnumerable`1` | [Viewports](ACadSharp.Objects.Layout.Viewports) |  | 
+| `IEnumerable<Viewport>` | [Viewports](ACadSharp.Objects.Layout.Viewports) |  | 
 | `XYZ` | [XAxis](ACadSharp.Objects.Layout.XAxis) | UCS X-axis | 
 | `XYZ` | [YAxis](ACadSharp.Objects.Layout.YAxis) | UCS Y-axis | 
 

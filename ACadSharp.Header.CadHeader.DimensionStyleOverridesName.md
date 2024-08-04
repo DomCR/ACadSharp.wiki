@@ -13,6 +13,7 @@ System variable DIMSTYLE
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public String DimensionStyleOverridesName { get; set; }
 ```
 

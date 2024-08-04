@@ -10,6 +10,7 @@ Controls suppression of the second dimension line and arrowhead
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Boolean SuppressSecondDimensionLine { get; set; }
 ```
 

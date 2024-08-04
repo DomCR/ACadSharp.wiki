@@ -9,6 +9,7 @@ Align Space
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Double AlignSpace { get; set; }
 ```
 

@@ -9,6 +9,7 @@ Specifies the rotation angle for the object.
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Double Rotation { get; set; }
 ```
 

@@ -9,6 +9,7 @@ Last height used
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Double LastHeight { get; set; }
 ```
 

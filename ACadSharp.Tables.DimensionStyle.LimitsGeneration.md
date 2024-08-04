@@ -14,6 +14,7 @@ Setting <i>LimitsGeneration</i> to on (true) turns <see cref="P:ACadSharp.Tables
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Boolean LimitsGeneration { get; set; }
 ```
 

@@ -9,6 +9,7 @@ Target point (in WCS)
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public XYZ Target { get; set; }
 ```
 

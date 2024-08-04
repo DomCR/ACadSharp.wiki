@@ -13,6 +13,7 @@ Currently only used for plot style dictionary's default entry, named â€œNormalâ€
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public CadObject DefaultEntry { get; set; }
 ```
 

@@ -9,6 +9,7 @@ Value of variable
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public String Value { get; set; }
 ```
 

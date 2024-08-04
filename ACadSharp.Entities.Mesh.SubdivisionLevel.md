@@ -9,6 +9,7 @@ Number of subdivision level
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Int32 SubdivisionLevel { get; set; }
 ```
 

@@ -9,6 +9,7 @@ Soft-owner ID/handle to entry object
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public UInt64[] EntryHandles { get; }
 ```
 

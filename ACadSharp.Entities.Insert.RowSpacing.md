@@ -9,6 +9,7 @@ Row spacing
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Double RowSpacing { get; set; }
 ```
 

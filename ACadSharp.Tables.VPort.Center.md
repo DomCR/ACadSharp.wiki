@@ -9,6 +9,7 @@ View center point(in DCS)
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public XY Center { get; set; }
 ```
 

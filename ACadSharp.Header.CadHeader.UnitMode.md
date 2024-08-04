@@ -13,6 +13,7 @@ System variable UNITMODE
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public Int16 UnitMode { get; set; }
 ```
 

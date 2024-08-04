@@ -13,6 +13,7 @@ System variable TEXTSTYLE
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public String TextStyleName { get; set; }
 ```
 

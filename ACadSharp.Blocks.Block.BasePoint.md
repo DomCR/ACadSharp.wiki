@@ -9,6 +9,7 @@ Specifies the insert point of the block.
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public XYZ BasePoint { get; set; }
 ```
 

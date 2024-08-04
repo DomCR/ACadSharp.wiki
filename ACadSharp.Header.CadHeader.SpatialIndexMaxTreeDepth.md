@@ -13,6 +13,7 @@ System variable TREEDEPTH
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public Int16 SpatialIndexMaxTreeDepth { get; set; }
 ```
 

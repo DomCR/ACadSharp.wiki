@@ -9,10 +9,12 @@ Vertices in leader
 **C#**
 
 ```C#
-public List`1 Vertices { get; set; }
+DxfCodeValueAttribute
+DxfCollectionCodeValueAttribute
+public List<XYZ> Vertices { get; set; }
 ```
 
 ### Property Value
 
-List`1
+List<XYZ>
 

@@ -9,6 +9,7 @@ DIMUNIT (obsolete, now use DIMLUNIT AND DIMFRAC)
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Int16 DimensionUnit { get; set; }
 ```
 

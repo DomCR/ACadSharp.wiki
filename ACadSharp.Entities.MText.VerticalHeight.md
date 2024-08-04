@@ -13,6 +13,7 @@ read-only, ignored if supplied
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Double VerticalHeight { get; set; }
 ```
 

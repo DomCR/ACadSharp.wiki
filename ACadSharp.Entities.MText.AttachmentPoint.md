@@ -9,6 +9,7 @@ Attachment point
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public AttachmentPointType AttachmentPoint { get; set; }
 ```
 

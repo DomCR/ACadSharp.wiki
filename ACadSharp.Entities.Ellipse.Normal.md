@@ -9,6 +9,7 @@ Extrusion direction
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public XYZ Normal { get; set; }
 ```
 

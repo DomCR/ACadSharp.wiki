@@ -13,6 +13,7 @@ System variable DIMALT
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public Boolean DimensionAlternateUnitDimensioning { get; set; }
 ```
 

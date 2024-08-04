@@ -16,6 +16,6 @@ public abstractclass DxfMapBase
 
 | Returns | Name | Summary | 
 | :-: | :- | :- | 
-| `Dictionary`2` | [DxfProperties](ACadSharp.DxfMapBase.DxfProperties) | Properties linked to a dxf code | 
+| `Dictionary<Int32, DxfProperty>` | [DxfProperties](ACadSharp.DxfMapBase.DxfProperties) | Properties linked to a dxf code | 
 | `String` | [Name](ACadSharp.DxfMapBase.Name) | Name of the subclass map | 
 

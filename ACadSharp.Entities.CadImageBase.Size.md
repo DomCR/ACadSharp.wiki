@@ -13,6 +13,7 @@ Image size in pixels
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public XY Size { get; set; }
 ```
 

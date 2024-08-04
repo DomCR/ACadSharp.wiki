@@ -9,6 +9,7 @@ Viewport status.
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public ViewportStatusFlags Status { get; set; }
 ```
 

@@ -9,6 +9,7 @@ Solid fill flag
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Boolean IsSolid { get; set; }
 ```
 

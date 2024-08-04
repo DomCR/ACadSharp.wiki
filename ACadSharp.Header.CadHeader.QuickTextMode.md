@@ -13,6 +13,7 @@ System variable QTEXTMODE.
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public Boolean QuickTextMode { get; set; }
 ```
 

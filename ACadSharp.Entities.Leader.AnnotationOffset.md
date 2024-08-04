@@ -9,6 +9,7 @@ Offset of last leader vertex from annotation placement point
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public XYZ AnnotationOffset { get; set; }
 ```
 

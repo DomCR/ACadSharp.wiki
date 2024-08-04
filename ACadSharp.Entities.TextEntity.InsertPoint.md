@@ -9,6 +9,7 @@ First alignment point(in OCS)
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public XYZ InsertPoint { get; set; }
 ```
 

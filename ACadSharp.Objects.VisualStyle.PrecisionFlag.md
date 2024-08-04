@@ -9,6 +9,7 @@ Edge hide precision flag
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Boolean PrecisionFlag { get; set; }
 ```
 

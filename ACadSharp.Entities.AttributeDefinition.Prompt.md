@@ -9,6 +9,7 @@ Prompt text for this attribute.
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public String Prompt { get; set; }
 ```
 

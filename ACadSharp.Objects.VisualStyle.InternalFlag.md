@@ -9,6 +9,7 @@ Internal use only flag
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Boolean InternalFlag { get; internal set; }
 ```
 

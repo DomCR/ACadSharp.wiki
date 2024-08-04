@@ -9,6 +9,7 @@ Offset of last leader vertex from block reference insertion point
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public XYZ BlockOffset { get; set; }
 ```
 

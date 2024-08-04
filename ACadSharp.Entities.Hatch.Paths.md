@@ -9,10 +9,11 @@ Boundary paths (loops)
 **C#**
 
 ```C#
-public List`1 Paths { get; set; }
+DxfCodeValueAttribute
+public List<BoundaryPath> Paths { get; set; }
 ```
 
 ### Property Value
 
-List`1
+List<BoundaryPath>
 

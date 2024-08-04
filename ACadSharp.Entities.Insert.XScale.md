@@ -9,6 +9,7 @@ X scale factor
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Double XScale { get; set; }
 ```
 

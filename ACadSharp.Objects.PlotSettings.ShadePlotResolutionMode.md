@@ -9,6 +9,7 @@ Plot resolution.
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public ShadePlotResolutionMode ShadePlotResolutionMode { get; set; }
 ```
 

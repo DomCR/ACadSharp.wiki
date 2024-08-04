@@ -9,6 +9,7 @@ Paper image origin: X value
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Double PaperImageOriginX { get; set; }
 ```
 

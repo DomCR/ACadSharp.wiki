@@ -13,6 +13,7 @@ System variable LUNITS
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public LinearUnitFormat LinearUnitFormat { get; set; }
 ```
 

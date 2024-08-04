@@ -10,6 +10,7 @@ REGENAUTO mode on if nonzero
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public Boolean RegenerationMode { get; set; }
 ```
 

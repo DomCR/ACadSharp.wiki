@@ -13,6 +13,7 @@ System variable SKETCHINC
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public Double SketchIncrement { get; set; }
 ```
 

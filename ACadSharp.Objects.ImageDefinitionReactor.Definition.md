@@ -9,6 +9,7 @@ Object ID for associated image object.
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public ImageDefinition Definition { get; set; }
 ```
 

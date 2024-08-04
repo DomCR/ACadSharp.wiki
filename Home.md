@@ -15,7 +15,7 @@ C# library to read/write cad files like dxf/dwg.
 | [ACadVersion](ACadSharp.ACadVersion) | Drawing format version. | 
 | [CadDocument](ACadSharp.CadDocument) | A CAD drawing | 
 | [CadObject](ACadSharp.CadObject) | Represents an element in a CadDocument | 
-| [CadObjectCollection`1](ACadSharp.CadObjectCollection`1) |  | 
+| [CadObjectCollection\<T\>](ACadSharp.CadObjectCollection_T_) |  | 
 | [CadSummaryInfo](ACadSharp.CadSummaryInfo) |  | 
 | [CadSystemVariable](ACadSharp.CadSystemVariable) |  | 
 | [CollectionChangedEventArgs](ACadSharp.CollectionChangedEventArgs) |  | 
@@ -28,7 +28,7 @@ C# library to read/write cad files like dxf/dwg.
 | [DxfMap](ACadSharp.DxfMap) |  | 
 | [DxfMapBase](ACadSharp.DxfMapBase) |  | 
 | [DxfProperty](ACadSharp.DxfProperty) |  | 
-| [DxfPropertyBase`1](ACadSharp.DxfPropertyBase`1) |  | 
+| [DxfPropertyBase\<T\>](ACadSharp.DxfPropertyBase_T_) |  | 
 | [DxfReferenceType](ACadSharp.DxfReferenceType) | Type of dxf reference | 
 | [DxfSubclassMarker](ACadSharp.DxfSubclassMarker) |  | 
 | [ExtendedData](ACadSharp.ExtendedData) |  | 
@@ -39,7 +39,7 @@ C# library to read/write cad files like dxf/dwg.
 | [GroupCodeValueType](ACadSharp.GroupCodeValueType) | Group codes define the type of the associated value as an integer, a floating-point number, or a string, according to the following table of group code ranges. | 
 | [IHandledCadObject](ACadSharp.IHandledCadObject) | Defines a CadObject with a unique handle | 
 | [INamedCadObject](ACadSharp.INamedCadObject) | Defines a CadObject with a unique name | 
-| [IObservableCollection`1](ACadSharp.IObservableCollection`1) |  | 
+| [IObservableCollection\<T\>](ACadSharp.IObservableCollection_T_) |  | 
 | [ISeqendCollection](ACadSharp.ISeqendCollection) |  | 
 | [LineSpacingStyle](ACadSharp.LineSpacingStyle) |  | 
 | [LineweightType](ACadSharp.LineweightType) |  | 
@@ -49,7 +49,7 @@ C# library to read/write cad files like dxf/dwg.
 | [OnNameChangedArgs](ACadSharp.OnNameChangedArgs) |  | 
 | [OrthographicType](ACadSharp.OrthographicType) | Orthographic type | 
 | [RenderMode](ACadSharp.RenderMode) | Viewport render mode | 
-| [SeqendCollection`1](ACadSharp.SeqendCollection`1) | Represents a collection of <see cref="T:ACadSharp.CadObject" /> ended by a <see cref="T:ACadSharp.Entities.Seqend" /> entity | 
+| [SeqendCollection\<T\>](ACadSharp.SeqendCollection_T_) | Represents a collection of <see cref="T:ACadSharp.CadObject" /> ended by a <see cref="T:ACadSharp.Entities.Seqend" /> entity | 
 | [TextAlignmentType](ACadSharp.TextAlignmentType) |  | 
 | [TextAngleType](ACadSharp.TextAngleType) |  | 
 | [TextAttachmentDirectionType](ACadSharp.TextAttachmentDirectionType) |  | 
@@ -232,9 +232,9 @@ relative to the landing point. |
 
 | Name | Summary | 
 | :- | :- | 
-| [CadReaderBase`1](ACadSharp.IO.CadReaderBase`1) | Base class for the DWG and DXF readers. | 
+| [CadReaderBase\<T\>](ACadSharp.IO.CadReaderBase_T_) | Base class for the DWG and DXF readers. | 
 | [CadReaderConfiguration](ACadSharp.IO.CadReaderConfiguration) | Base configuration for all the <see cref="T:ACadSharp.IO.CadReaderBase`1" /> classes. | 
-| [CadWriterBase`1](ACadSharp.IO.CadWriterBase`1) | Base class for the CAD writers. | 
+| [CadWriterBase\<T\>](ACadSharp.IO.CadWriterBase_T_) | Base class for the CAD writers. | 
 | [CadWriterConfiguration](ACadSharp.IO.CadWriterConfiguration) | Configuration for the <see cref="T:ACadSharp.IO.CadWriterBase`1" /> class. | 
 | [DwgReader](ACadSharp.IO.DwgReader) | Class for reading a DWG file into a <see cref="T:ACadSharp.CadDocument"></see>. | 
 | [DwgReaderConfiguration](ACadSharp.IO.DwgReaderConfiguration) | Configuration for reading DWG files. | 
@@ -311,7 +311,7 @@ object, that are embedded into the MultiLeader entity. |
 | [LayoutCollection](ACadSharp.Objects.Collections.LayoutCollection) |  | 
 | [MLeaderStyleCollection](ACadSharp.Objects.Collections.MLeaderStyleCollection) |  | 
 | [MLineStyleCollection](ACadSharp.Objects.Collections.MLineStyleCollection) |  | 
-| [ObjectDictionaryCollection`1](ACadSharp.Objects.Collections.ObjectDictionaryCollection`1) | Object collection linked to a dictionary | 
+| [ObjectDictionaryCollection\<T\>](ACadSharp.Objects.Collections.ObjectDictionaryCollection_T_) | Object collection linked to a dictionary | 
 | [ScaleCollection](ACadSharp.Objects.Collections.ScaleCollection) |  | 
 
 
@@ -364,7 +364,7 @@ object, that are embedded into the MultiLeader entity. |
 | [DimensionStylesTable](ACadSharp.Tables.Collections.DimensionStylesTable) |  | 
 | [LayersTable](ACadSharp.Tables.Collections.LayersTable) |  | 
 | [LineTypesTable](ACadSharp.Tables.Collections.LineTypesTable) |  | 
-| [Table`1](ACadSharp.Tables.Collections.Table`1) |  | 
+| [Table\<T\>](ACadSharp.Tables.Collections.Table_T_) |  | 
 | [TextStylesTable](ACadSharp.Tables.Collections.TextStylesTable) |  | 
 | [UCSTable](ACadSharp.Tables.Collections.UCSTable) |  | 
 | [ViewsTable](ACadSharp.Tables.Collections.ViewsTable) |  | 
@@ -406,7 +406,7 @@ object, that are embedded into the MultiLeader entity. |
 
 | Name | Summary | 
 | :- | :- | 
-| [ILine`1](CSMath.Geometry.ILine`1) |  | 
+| [ILine\<T\>](CSMath.Geometry.ILine_T_) |  | 
 | [Line2D](CSMath.Geometry.Line2D) |  | 
 | [Line3D](CSMath.Geometry.Line3D) |  | 
 | [LineExtensions](CSMath.Geometry.LineExtensions) |  | 

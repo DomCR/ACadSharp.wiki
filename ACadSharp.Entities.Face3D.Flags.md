@@ -9,6 +9,7 @@ Invisible edge flags
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public InvisibleEdgeFlags Flags { get; set; }
 ```
 

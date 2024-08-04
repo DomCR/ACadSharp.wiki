@@ -9,6 +9,7 @@ Default Lighting On flag
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Boolean UseDefaultLighting { get; set; }
 ```
 

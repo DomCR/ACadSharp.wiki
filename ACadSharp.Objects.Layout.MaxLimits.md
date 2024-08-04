@@ -9,6 +9,7 @@ Maximum limits for this layout(defined by LIMMAX while this layout is current)
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public XY MaxLimits { get; set; }
 ```
 

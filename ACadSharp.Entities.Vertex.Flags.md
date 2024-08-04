@@ -9,6 +9,7 @@ Vertex flags
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public VertexFlags Flags { get; set; }
 ```
 

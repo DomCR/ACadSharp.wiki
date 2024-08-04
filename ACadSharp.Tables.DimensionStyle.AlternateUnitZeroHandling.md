@@ -10,6 +10,7 @@ Controls the suppression of zeros for alternate unit dimension values
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public ZeroHandling AlternateUnitZeroHandling { get; set; }
 ```
 

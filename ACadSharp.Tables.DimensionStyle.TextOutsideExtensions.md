@@ -16,6 +16,7 @@ arrowheads, and leader are placed outside.
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Boolean TextOutsideExtensions { get; set; }
 ```
 

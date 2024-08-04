@@ -9,6 +9,7 @@ Justification
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public MLineJustification Justification { get; set; }
 ```
 

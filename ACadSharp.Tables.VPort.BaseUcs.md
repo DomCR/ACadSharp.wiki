@@ -14,6 +14,7 @@ If not present and 79 code is non-zero, then base UCS is taken to be WORLD
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public UCS BaseUcs { get; set; }
 ```
 

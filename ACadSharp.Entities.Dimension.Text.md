@@ -16,6 +16,7 @@ If " " (one blank space), the text is to be suppressed. Anything else is drawn a
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public String Text { get; set; }
 ```
 

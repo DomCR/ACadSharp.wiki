@@ -13,6 +13,7 @@ System variable CEPSNTYPE
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public EntityPlotStyleType CurrentEntityPlotStyle { get; set; }
 ```
 

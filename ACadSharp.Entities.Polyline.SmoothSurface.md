@@ -9,6 +9,7 @@ Curves and smooth surface type
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public SmoothSurfaceType SmoothSurface { get; set; }
 ```
 

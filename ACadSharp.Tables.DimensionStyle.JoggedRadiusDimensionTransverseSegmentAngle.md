@@ -10,6 +10,7 @@ Determines the angle of the transverse segment of the dimension line in a jogged
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Double JoggedRadiusDimensionTransverseSegmentAngle { get; set; }
 ```
 

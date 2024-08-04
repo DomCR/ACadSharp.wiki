@@ -16,6 +16,7 @@ measurement.
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Int16 AlternateUnitDecimalPlaces { get; set; }
 ```
 

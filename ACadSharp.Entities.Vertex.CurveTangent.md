@@ -9,6 +9,7 @@ Curve fit tangent direction
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Double CurveTangent { get; set; }
 ```
 

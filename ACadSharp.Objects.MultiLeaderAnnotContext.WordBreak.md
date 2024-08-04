@@ -9,6 +9,7 @@ Word break
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Boolean WordBreak { get; set; }
 ```
 

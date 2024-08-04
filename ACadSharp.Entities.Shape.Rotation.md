@@ -9,6 +9,7 @@ Rotation angle
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Double Rotation { get; set; }
 ```
 

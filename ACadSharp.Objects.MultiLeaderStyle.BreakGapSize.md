@@ -9,6 +9,7 @@ Break Gap Size
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Double BreakGapSize { get; set; }
 ```
 

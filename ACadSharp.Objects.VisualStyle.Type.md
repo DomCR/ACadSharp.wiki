@@ -9,6 +9,7 @@ Type
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Int32 Type { get; set; }
 ```
 

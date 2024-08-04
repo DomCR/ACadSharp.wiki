@@ -11,6 +11,7 @@ size of hook lines
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Double ArrowSize { get; set; }
 ```
 

@@ -9,6 +9,7 @@ Gets or sets the color for the display of the text label
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Color TextColor { get; set; }
 ```
 

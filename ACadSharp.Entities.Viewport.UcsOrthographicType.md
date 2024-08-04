@@ -9,6 +9,7 @@ Orthographic type of UCS
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public OrthographicType UcsOrthographicType { get; set; }
 ```
 

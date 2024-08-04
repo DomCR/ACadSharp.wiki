@@ -13,6 +13,7 @@ System variable DIMEXO
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public Double DimensionExtensionLineOffset { get; set; }
 ```
 

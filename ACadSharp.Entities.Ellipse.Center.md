@@ -9,6 +9,7 @@ Center point (in WCS)
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public XYZ Center { get; set; }
 ```
 

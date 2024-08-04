@@ -19,6 +19,7 @@ Values should be equal, the value of this property is assumed to be used.
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public BlockContentConnectionType BlockContentConnection { get; set; }
 ```
 

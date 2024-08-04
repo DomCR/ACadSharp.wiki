@@ -10,6 +10,7 @@ The special name BYBLOCK indicates a floating linetype (optional)
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public LineType LineType { get; set; }
 ```
 

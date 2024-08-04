@@ -16,7 +16,7 @@ public class DxfWriterConfiguration
 
 | Returns | Name | Summary | 
 | :-: | :- | :- | 
-| `IEnumerable`1` | [HeaderVariables](ACadSharp.IO.DxfWriterConfiguration.HeaderVariables) | Header variables to write in the dxf file | 
+| `IEnumerable<String>` | [HeaderVariables](ACadSharp.IO.DxfWriterConfiguration.HeaderVariables) | Header variables to write in the dxf file | 
 | `Boolean` | [WriteAllHeaderVariables](ACadSharp.IO.DxfWriterConfiguration.WriteAllHeaderVariables) | Flag to write all the header variables in the dxf file | 
 
 ## Methods

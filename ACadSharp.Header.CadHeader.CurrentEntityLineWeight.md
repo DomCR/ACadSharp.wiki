@@ -13,6 +13,7 @@ System variable CELWEIGHT
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public LineweightType CurrentEntityLineWeight { get; set; }
 ```
 

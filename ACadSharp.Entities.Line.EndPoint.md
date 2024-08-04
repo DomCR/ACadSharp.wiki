@@ -9,6 +9,7 @@ A 3D coordinate representing the end point of the object.
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public XYZ EndPoint { get; set; }
 ```
 

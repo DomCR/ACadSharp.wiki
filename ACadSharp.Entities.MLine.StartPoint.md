@@ -9,6 +9,7 @@ Start point(in WCS)
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public XYZ StartPoint { get; set; }
 ```
 

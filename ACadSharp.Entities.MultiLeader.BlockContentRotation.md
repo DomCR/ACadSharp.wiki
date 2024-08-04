@@ -15,6 +15,7 @@ assumed to be used.
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Double BlockContentRotation { get; set; }
 ```
 

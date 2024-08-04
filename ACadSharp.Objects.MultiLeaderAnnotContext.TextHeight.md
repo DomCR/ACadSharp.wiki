@@ -13,6 +13,7 @@ when the <see cref="F:ACadSharp.Entities.MultiLeaderPropertyOverrideFlags.TextHe
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Double TextHeight { get; set; }
 ```
 

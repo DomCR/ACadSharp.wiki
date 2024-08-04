@@ -13,6 +13,7 @@ System variable XEDIT
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public Boolean XEdit { get; set; }
 ```
 

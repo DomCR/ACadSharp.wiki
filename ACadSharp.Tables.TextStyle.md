@@ -14,6 +14,8 @@ Dxf class name <see cref="F:ACadSharp.DxfSubclassMarker.TextStyle" />
 **C#**
 
 ```C#
+DxfNameAttribute
+DxfSubClassAttribute
 public class TextStyle
 ```
 
@@ -28,7 +30,7 @@ public class TextStyle
 | `Boolean` | [IsShapeFile](ACadSharp.Tables.TextStyle.IsShapeFile) | Flag that indicates wheater this <see cref="T:ACadSharp.Tables.TextStyle" /> is linked to a Shape file | 
 | `Double` | [LastHeight](ACadSharp.Tables.TextStyle.LastHeight) | Last height used | 
 | `TextMirrorFlag` | [MirrorFlag](ACadSharp.Tables.TextStyle.MirrorFlag) | Mirror flags. | 
-| `String` | [Name](ACadSharp.Tables.TextStyle.Name) | Name identifier for this object | 
+| `String` | [Name](ACadSharp.Tables.TextStyle.Name) | Name identifier for this object. | 
 | `String` | [ObjectName](ACadSharp.Tables.TextStyle.ObjectName) |  | 
 | `ObjectType` | [ObjectType](ACadSharp.Tables.TextStyle.ObjectType) |  | 
 | `Double` | [ObliqueAngle](ACadSharp.Tables.TextStyle.ObliqueAngle) | Specifies the oblique angle of the object. | 

@@ -9,6 +9,7 @@ Orthographic type of UCS
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public ShadePlotMode ShadePlotMode { get; set; }
 ```
 

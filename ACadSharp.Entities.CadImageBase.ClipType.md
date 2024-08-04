@@ -9,6 +9,7 @@ Clipping boundary type
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public ClipType ClipType { get; set; }
 ```
 

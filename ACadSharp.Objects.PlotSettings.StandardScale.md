@@ -9,6 +9,7 @@ A floating point scale factor that represents the standard scale value specified
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Double StandardScale { get; set; }
 ```
 

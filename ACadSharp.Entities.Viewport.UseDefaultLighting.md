@@ -9,6 +9,7 @@ Default lighting flag.On when no user lights are specified.
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Boolean UseDefaultLighting { get; set; }
 ```
 

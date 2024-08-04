@@ -13,6 +13,7 @@ If only three corners are entered, this is the same as the third corner
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public XYZ FourthCorner { get; set; }
 ```
 

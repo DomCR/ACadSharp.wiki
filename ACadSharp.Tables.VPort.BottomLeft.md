@@ -9,6 +9,7 @@ Lower-left corner of viewport
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public XY BottomLeft { get; set; }
 ```
 

@@ -13,6 +13,7 @@ System variable PLINEWID
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public Double PolylineWidthDefault { get; set; }
 ```
 

@@ -13,6 +13,7 @@ System variable DWFFRAME
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public Char DwgUnderlayFramesVisibility { get; set; }
 ```
 

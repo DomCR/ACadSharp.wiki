@@ -13,6 +13,7 @@ System variable DIMFXLON
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public Boolean DimensionIsExtensionLineLengthFixed { get; set; }
 ```
 

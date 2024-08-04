@@ -13,6 +13,7 @@ System variable CECOLOR
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public Color CurrentEntityColor { get; set; }
 ```
 

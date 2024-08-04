@@ -9,6 +9,7 @@ Represents a background fill flags
 **C#**
 
 ```C#
+FlagsAttribute
 [Flags]
 public sealedenum BackgroundFillFlags
 ```

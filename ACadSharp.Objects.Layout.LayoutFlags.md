@@ -9,6 +9,7 @@ Layout flags
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public LayoutFlags LayoutFlags { get; set; }
 ```
 

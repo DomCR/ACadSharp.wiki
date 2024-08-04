@@ -9,6 +9,7 @@ Physical paper height in millimeters
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Double PaperHeight { get; set; }
 ```
 

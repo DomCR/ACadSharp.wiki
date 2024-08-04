@@ -9,6 +9,7 @@ Gradient color pattern, if exists
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public HatchGradientPattern GradientColor { get; set; }
 ```
 

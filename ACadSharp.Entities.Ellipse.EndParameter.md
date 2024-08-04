@@ -9,6 +9,7 @@ End parameter
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Double EndParameter { get; set; }
 ```
 

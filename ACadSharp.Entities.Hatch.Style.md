@@ -9,6 +9,7 @@ Hatch style
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public HatchStyleType Style { get; set; }
 ```
 

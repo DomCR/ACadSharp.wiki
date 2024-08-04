@@ -9,6 +9,7 @@ Aspect ratio
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Double AspectRatio { get; set; }
 ```
 

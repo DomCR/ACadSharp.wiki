@@ -9,6 +9,7 @@ Size
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Double Size { get; set; }
 ```
 

@@ -9,10 +9,10 @@ List of the <see cref="P:ACadSharp.Objects.SortEntitiesTable.BlockOwner" /> enti
 **C#**
 
 ```C#
-public IEnumerable`1 Sorters { get; }
+public IEnumerable<Sorter> Sorters { get; }
 ```
 
 ### Property Value
 
-IEnumerable`1
+IEnumerable<Sorter>
 

@@ -13,6 +13,7 @@ System variable PLIMMIN
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public XY PaperSpaceLimitsMin { get; set; }
 ```
 

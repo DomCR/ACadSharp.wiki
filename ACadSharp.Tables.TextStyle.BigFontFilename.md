@@ -9,6 +9,7 @@ Bigfont file name, blank if none.
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public String BigFontFilename { get; set; }
 ```
 

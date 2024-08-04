@@ -13,6 +13,7 @@ System variable DIMFXL
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public Double DimensionFixedExtensionLineLength { get; set; }
 ```
 

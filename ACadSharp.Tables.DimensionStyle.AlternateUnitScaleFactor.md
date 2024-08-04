@@ -17,6 +17,7 @@ of millimeters in an inch.
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Double AlternateUnitScaleFactor { get; set; }
 ```
 

@@ -9,6 +9,7 @@ Lens length
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Double LensLength { get; set; }
 ```
 

@@ -11,6 +11,7 @@ except Angular
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public LinearUnitFormat AlternateUnitFormat { get; set; }
 ```
 

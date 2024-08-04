@@ -9,6 +9,7 @@ Gets or sets the rotation of the text label of the multileader.
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Double TextRotation { get; set; }
 ```
 

@@ -9,10 +9,11 @@ Frozen layer object ID/handle(multiple entries may exist)
 **C#**
 
 ```C#
-public List`1 FrozenLayers { get; private set; }
+DxfCodeValueAttribute
+public List<Layer> FrozenLayers { get; private set; }
 ```
 
 ### Property Value
 
-List`1
+List<Layer>
 

@@ -13,6 +13,7 @@ System variable DIMMZS
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public String DimensionMzs { get; set; }
 ```
 

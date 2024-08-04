@@ -9,6 +9,7 @@ Plot shade mode.
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public ShadePlotMode ShadePlotMode { get; set; }
 ```
 

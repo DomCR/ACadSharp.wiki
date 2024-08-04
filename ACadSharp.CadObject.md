@@ -22,7 +22,7 @@ public abstractclass CadObject
 | `String` | [ObjectName](ACadSharp.CadObject.ObjectName) | The CAD class name of an object | 
 | `ObjectType` | [ObjectType](ACadSharp.CadObject.ObjectType) | Get the object type | 
 | `IHandledCadObject` | [Owner](ACadSharp.CadObject.Owner) | Soft-pointer ID/handle to owner object | 
-| `Dictionary`2` | [Reactors](ACadSharp.CadObject.Reactors) | Objects that are attached to this object | 
+| `Dictionary<UInt64, CadObject>` | [Reactors](ACadSharp.CadObject.Reactors) | Objects that are attached to this object | 
 | `String` | [SubclassMarker](ACadSharp.CadObject.SubclassMarker) | Object Subclass marker | 
 | `CadDictionary` | [XDictionary](ACadSharp.CadObject.XDictionary) | Extended Dictionary object. | 
 

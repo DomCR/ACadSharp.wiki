@@ -14,6 +14,7 @@ Default lighting type.
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public LightingType DefaultLightingType { get; set; }
 ```
 

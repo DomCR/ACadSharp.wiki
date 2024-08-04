@@ -12,6 +12,7 @@ or the attached <see cref="T:ACadSharp.Objects.MultiLeaderAnnotContext" />.
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public MultiLeaderPropertyOverrideFlags PropertyOverrideFlags { get; set; }
 ```
 

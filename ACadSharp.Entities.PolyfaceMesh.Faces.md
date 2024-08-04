@@ -9,10 +9,10 @@
 **C#**
 
 ```C#
-public CadObjectCollection`1 Faces { get; private set; }
+public CadObjectCollection<VertexFaceRecord> Faces { get; private set; }
 ```
 
 ### Property Value
 
-CadObjectCollection`1
+CadObjectCollection<VertexFaceRecord>
 

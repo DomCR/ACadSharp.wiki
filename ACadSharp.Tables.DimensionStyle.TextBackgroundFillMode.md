@@ -10,6 +10,7 @@ Controls the background of dimension text
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public DimensionTextBackgroundFillMode TextBackgroundFillMode { get; set; }
 ```
 

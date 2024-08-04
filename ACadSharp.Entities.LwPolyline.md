@@ -14,6 +14,8 @@ Dxf class name <see cref="F:ACadSharp.DxfSubclassMarker.LwPolyline" />
 **C#**
 
 ```C#
+DxfNameAttribute
+DxfSubClassAttribute
 public class LwPolyline
 ```
 
@@ -30,11 +32,11 @@ public class LwPolyline
 | `ObjectType` | [ObjectType](ACadSharp.Entities.LwPolyline.ObjectType) |  | 
 | `String` | [SubclassMarker](ACadSharp.Entities.LwPolyline.SubclassMarker) |  | 
 | `Double` | [Thickness](ACadSharp.Entities.LwPolyline.Thickness) | Specifies the distance a 2D object is extruded above or below its elevation. | 
-| `List`1` | [Vertices](ACadSharp.Entities.LwPolyline.Vertices) | Vertices that form this LwPolyline | 
+| `List<Vertex>` | [Vertices](ACadSharp.Entities.LwPolyline.Vertices) | Vertices that form this LwPolyline | 
 
 ## Methods
 
 | Returns | Name | Summary | 
 | :-: | :- | :- | 
-| `IEnumerable`1` | [Explode](ACadSharp.Entities.LwPolyline.Explode) |  | 
+| `IEnumerable<Entity>` | [Explode](ACadSharp.Entities.LwPolyline.Explode) |  | 
 

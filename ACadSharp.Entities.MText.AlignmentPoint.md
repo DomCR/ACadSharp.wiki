@@ -13,6 +13,7 @@ A group code 50 (rotation angle in radians) passed as DXF input is converted to 
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public XYZ AlignmentPoint { get; set; }
 ```
 

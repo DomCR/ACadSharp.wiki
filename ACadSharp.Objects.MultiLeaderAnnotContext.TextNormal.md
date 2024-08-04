@@ -9,6 +9,7 @@ Gets or sets the normal vector for the text label of the multileader.
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public XYZ TextNormal { get; set; }
 ```
 

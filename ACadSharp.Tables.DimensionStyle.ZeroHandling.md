@@ -10,6 +10,7 @@ Controls the suppression of zeros in the primary unit value
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public ZeroHandling ZeroHandling { get; set; }
 ```
 

@@ -9,6 +9,7 @@ Determines how much border there is around the text.
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Double BackgroundScale { get; set; }
 ```
 

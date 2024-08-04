@@ -9,10 +9,10 @@
 **C#**
 
 ```C#
-public IList`1 BlockAttributes { get; }
+public IList<BlockAttribute> BlockAttributes { get; }
 ```
 
 ### Property Value
 
-IList`1
+IList<BlockAttribute>
 

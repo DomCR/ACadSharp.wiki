@@ -13,6 +13,7 @@ System variable UCSORGFRONT
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public XYZ ModelSpaceOrthographicFrontDOrigin { get; set; }
 ```
 

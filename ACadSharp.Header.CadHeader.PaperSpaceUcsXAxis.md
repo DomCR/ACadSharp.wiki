@@ -13,6 +13,7 @@ System variable PUCSXDIR
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public XYZ PaperSpaceUcsXAxis { get; set; }
 ```
 

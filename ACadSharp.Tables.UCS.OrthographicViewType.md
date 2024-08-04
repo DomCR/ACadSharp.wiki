@@ -9,6 +9,7 @@ Always 0
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public OrthographicType OrthographicViewType { get; set; }
 ```
 

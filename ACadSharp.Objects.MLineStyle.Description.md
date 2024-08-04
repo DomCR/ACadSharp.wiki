@@ -9,6 +9,7 @@ Style description
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public String Description { get; set; }
 ```
 

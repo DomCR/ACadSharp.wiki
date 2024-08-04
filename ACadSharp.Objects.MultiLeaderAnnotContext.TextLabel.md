@@ -14,6 +14,7 @@ The string may contain MTEXT markups to specify new-lines, font, size, style, et
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public String TextLabel { get; set; }
 ```
 

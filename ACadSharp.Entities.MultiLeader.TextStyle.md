@@ -20,6 +20,7 @@ is assumed to be used.
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public TextStyle TextStyle { get; set; }
 ```
 

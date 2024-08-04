@@ -13,6 +13,7 @@ System variable TDINDWG
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public TimeSpan TotalEditingTime { get; set; }
 ```
 

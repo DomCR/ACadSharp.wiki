@@ -9,6 +9,7 @@ Class version 2.
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Int32 ClassVersion { get; set; }
 ```
 

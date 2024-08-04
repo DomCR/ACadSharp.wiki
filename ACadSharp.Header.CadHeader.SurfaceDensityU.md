@@ -13,6 +13,7 @@ System variable SURFU
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public Int16 SurfaceDensityU { get; set; }
 ```
 

@@ -23,7 +23,7 @@ public class CadSummaryInfo
 | `String` | [Keywords](ACadSharp.CadSummaryInfo.Keywords) |  | 
 | `String` | [LastSavedBy](ACadSharp.CadSummaryInfo.LastSavedBy) |  | 
 | `DateTime` | [ModifiedDate](ACadSharp.CadSummaryInfo.ModifiedDate) |  | 
-| `Dictionary`2` | [Properties](ACadSharp.CadSummaryInfo.Properties) |  | 
+| `Dictionary<String, String>` | [Properties](ACadSharp.CadSummaryInfo.Properties) |  | 
 | `String` | [RevisionNumber](ACadSharp.CadSummaryInfo.RevisionNumber) |  | 
 | `String` | [Subject](ACadSharp.CadSummaryInfo.Subject) |  | 
 | `String` | [Title](ACadSharp.CadSummaryInfo.Title) |  | 

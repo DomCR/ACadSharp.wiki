@@ -14,6 +14,8 @@ Dxf class name <see cref="F:ACadSharp.DxfSubclassMarker.MLineStyle" />
 **C#**
 
 ```C#
+DxfNameAttribute
+DxfSubClassAttribute
 public class MLineStyle
 ```
 
@@ -22,7 +24,7 @@ public class MLineStyle
 | Returns | Name | Summary | 
 | :-: | :- | :- | 
 | `String` | [Description](ACadSharp.Objects.MLineStyle.Description) | Style description | 
-| `List`1` | [Elements](ACadSharp.Objects.MLineStyle.Elements) | Elements in the style | 
+| `List<Element>` | [Elements](ACadSharp.Objects.MLineStyle.Elements) | Elements in the style | 
 | `Double` | [EndAngle](ACadSharp.Objects.MLineStyle.EndAngle) | End angle | 
 | `Color` | [FillColor](ACadSharp.Objects.MLineStyle.FillColor) | Fill color | 
 | `MLineStyleFlags` | [Flags](ACadSharp.Objects.MLineStyle.Flags) | Multi line style flags | 

@@ -10,6 +10,7 @@ is a text label, a content block, or a tolerance.
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public LeaderContentType ContentType { get; set; }
 ```
 

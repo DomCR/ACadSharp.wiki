@@ -13,6 +13,7 @@ System variable SURFTYPE
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public Int16 SurfaceType { get; set; }
 ```
 

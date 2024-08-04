@@ -13,6 +13,7 @@ System variable CELTYPE
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public String CurrentLineTypeName { get; set; }
 ```
 

@@ -11,6 +11,7 @@ it gives the angle of the extension lines
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Double ExtLineRotation { get; set; }
 ```
 

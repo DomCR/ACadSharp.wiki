@@ -13,6 +13,7 @@ if the index is negative, layer is off
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Color Color { get; set; }
 ```
 

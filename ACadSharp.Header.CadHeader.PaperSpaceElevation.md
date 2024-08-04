@@ -13,6 +13,7 @@ System variable PELEVATION
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public Double PaperSpaceElevation { get; set; }
 ```
 

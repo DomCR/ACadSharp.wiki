@@ -14,6 +14,7 @@ read-only, ignored if supplied
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Double HorizontalWidth { get; set; }
 ```
 

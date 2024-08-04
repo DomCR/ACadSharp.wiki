@@ -9,10 +9,10 @@
 **C#**
 
 ```C#
-public List`1 Data { get; set; }
+public List<ExtendedDataRecord> Data { get; set; }
 ```
 
 ### Property Value
 
-List`1
+List<ExtendedDataRecord>
 

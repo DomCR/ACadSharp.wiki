@@ -9,6 +9,7 @@ View direction vector(in WCS)
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public XYZ ViewDirection { get; set; }
 ```
 

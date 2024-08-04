@@ -10,6 +10,7 @@ Sets dimension text movement rules
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public TextMovement TextMovement { get; set; }
 ```
 

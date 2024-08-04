@@ -13,6 +13,7 @@ System variable DIMTMOVE
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public TextMovement DimensionTextMovement { get; set; }
 ```
 

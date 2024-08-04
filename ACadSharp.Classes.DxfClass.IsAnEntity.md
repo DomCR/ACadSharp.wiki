@@ -11,6 +11,7 @@ If 0, instances may appear only in the OBJECTS section
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Boolean IsAnEntity { get; set; }
 ```
 

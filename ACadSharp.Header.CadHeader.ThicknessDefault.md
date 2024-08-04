@@ -13,6 +13,7 @@ System variable THICKNESS
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public Double ThicknessDefault { get; set; }
 ```
 

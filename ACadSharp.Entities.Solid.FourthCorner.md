@@ -9,6 +9,7 @@
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public XYZ FourthCorner { get; set; }
 ```
 

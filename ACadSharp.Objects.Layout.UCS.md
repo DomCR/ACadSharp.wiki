@@ -13,6 +13,7 @@ If not present, then UCS is unnamed
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public UCS UCS { get; set; }
 ```
 

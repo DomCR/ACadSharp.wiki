@@ -14,6 +14,8 @@ Dxf class name <see cref="F:ACadSharp.DxfSubclassMarker.PolyfaceMesh" />
 **C#**
 
 ```C#
+DxfNameAttribute
+DxfSubClassAttribute
 public class PolyfaceMesh
 ```
 
@@ -21,7 +23,7 @@ public class PolyfaceMesh
 
 | Returns | Name | Summary | 
 | :-: | :- | :- | 
-| `CadObjectCollection`1` | [Faces](ACadSharp.Entities.PolyfaceMesh.Faces) |  | 
+| `CadObjectCollection<VertexFaceRecord>` | [Faces](ACadSharp.Entities.PolyfaceMesh.Faces) |  | 
 | `String` | [ObjectName](ACadSharp.Entities.PolyfaceMesh.ObjectName) |  | 
 | `ObjectType` | [ObjectType](ACadSharp.Entities.PolyfaceMesh.ObjectType) |  | 
 | `String` | [SubclassMarker](ACadSharp.Entities.PolyfaceMesh.SubclassMarker) |  | 
@@ -31,5 +33,5 @@ public class PolyfaceMesh
 | Returns | Name | Summary | 
 | :-: | :- | :- | 
 | `CadObject` | [Clone](ACadSharp.Entities.PolyfaceMesh.Clone) |  | 
-| `IEnumerable`1` | [Explode](ACadSharp.Entities.PolyfaceMesh.Explode) |  | 
+| `IEnumerable<Entity>` | [Explode](ACadSharp.Entities.PolyfaceMesh.Explode) |  | 
 

@@ -13,6 +13,7 @@ This location is evaluated by AutoCAD from the <see cref="!:Conn" />
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public XYZ BlockContentLocation { get; set; }
 ```
 

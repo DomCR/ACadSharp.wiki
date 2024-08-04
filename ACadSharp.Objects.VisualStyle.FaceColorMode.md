@@ -9,6 +9,7 @@
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public FaceColorMode FaceColorMode { get; set; }
 ```
 

@@ -9,6 +9,7 @@ Insertion point (in WCS)
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public XYZ InsertionPoint { get; set; }
 ```
 

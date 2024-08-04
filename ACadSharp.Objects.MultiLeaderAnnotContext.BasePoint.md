@@ -9,6 +9,7 @@ Base point
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public XYZ BasePoint { get; set; }
 ```
 

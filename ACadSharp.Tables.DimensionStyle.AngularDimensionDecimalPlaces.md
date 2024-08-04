@@ -10,6 +10,7 @@ Controls the number of precision places displayed in angular dimensions
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Int16 AngularDimensionDecimalPlaces { get; set; }
 ```
 

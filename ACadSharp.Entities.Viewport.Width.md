@@ -9,6 +9,7 @@ Width in paper space units
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Double Width { get; set; }
 ```
 

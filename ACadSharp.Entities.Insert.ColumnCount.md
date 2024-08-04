@@ -9,6 +9,7 @@ Column count
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public UInt16 ColumnCount { get; set; }
 ```
 

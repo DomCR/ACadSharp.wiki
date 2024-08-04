@@ -16,5 +16,5 @@ public interface INamedCadObject
 
 | Returns | Name | Summary | 
 | :-: | :- | :- | 
-| `String` | [Name](ACadSharp.INamedCadObject.Name) | Name identifier for this object | 
+| `String` | [Name](ACadSharp.INamedCadObject.Name) | Name identifier for this object. | 
 

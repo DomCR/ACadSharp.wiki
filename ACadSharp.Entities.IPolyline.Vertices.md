@@ -9,10 +9,10 @@
 **C#**
 
 ```C#
-public IEnumerable`1 Vertices { get; }
+public IEnumerable<IVertex> Vertices { get; }
 ```
 
 ### Property Value
 
-IEnumerable`1
+IEnumerable<IVertex>
 

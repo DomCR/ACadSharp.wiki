@@ -9,6 +9,7 @@ UCS X-axis
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public XYZ UcsXAxis { get; set; }
 ```
 

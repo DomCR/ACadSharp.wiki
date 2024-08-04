@@ -11,6 +11,7 @@ object are overridden for an individual leader line.
 **C#**
 
 ```C#
+FlagsAttribute
 [Flags]
 public sealedenum LeaderLinePropertOverrideFlags
 ```

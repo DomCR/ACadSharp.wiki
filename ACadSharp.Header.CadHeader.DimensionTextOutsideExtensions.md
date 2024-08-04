@@ -13,6 +13,7 @@ System variable DIMTOFL
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public Boolean DimensionTextOutsideExtensions { get; set; }
 ```
 

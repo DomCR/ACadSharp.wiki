@@ -13,6 +13,7 @@ System variable ENDCAPS
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public Int16 EndCaps { get; set; }
 ```
 

@@ -9,10 +9,11 @@ Linetype Segments
 **C#**
 
 ```C#
-public IEnumerable`1 Segments { get; }
+DxfCodeValueAttribute
+public IEnumerable<Segment> Segments { get; }
 ```
 
 ### Property Value
 
-IEnumerable`1
+IEnumerable<Segment>
 

@@ -9,6 +9,7 @@ Start parameter
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Double StartParameter { get; set; }
 ```
 

@@ -9,6 +9,7 @@ Mirror flags.
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public TextMirrorFlag Mirror { get; set; }
 ```
 

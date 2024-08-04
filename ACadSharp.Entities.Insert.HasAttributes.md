@@ -9,6 +9,7 @@ True if the insert has attribute entities in it
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Boolean HasAttributes { get; }
 ```
 

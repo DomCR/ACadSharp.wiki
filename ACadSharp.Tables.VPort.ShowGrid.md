@@ -9,6 +9,7 @@ Grid on/off
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Boolean ShowGrid { get; set; }
 ```
 

@@ -9,6 +9,7 @@ UCSICON setting
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public UscIconType UcsIconDisplay { get; set; }
 ```
 

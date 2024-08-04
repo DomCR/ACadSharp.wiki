@@ -13,10 +13,10 @@ Entities with an owner cannot be added to another block.
 **C#**
 
 ```C#
-public CadObjectCollection`1 Entities { get; private set; }
+public CadObjectCollection<Entity> Entities { get; private set; }
 ```
 
 ### Property Value
 
-CadObjectCollection`1
+CadObjectCollection<Entity>
 

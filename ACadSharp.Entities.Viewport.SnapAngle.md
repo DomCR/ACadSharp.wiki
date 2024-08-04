@@ -9,6 +9,7 @@ Snap angle
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Double SnapAngle { get; set; }
 ```
 

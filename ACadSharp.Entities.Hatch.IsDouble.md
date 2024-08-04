@@ -9,6 +9,7 @@ Hatch pattern double flag (pattern fill only)
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Boolean IsDouble { get; set; }
 ```
 

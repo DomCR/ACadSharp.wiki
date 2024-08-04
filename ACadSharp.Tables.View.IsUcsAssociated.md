@@ -9,6 +9,7 @@
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Boolean IsUcsAssociated { get; set; }
 ```
 

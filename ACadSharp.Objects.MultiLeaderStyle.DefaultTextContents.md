@@ -10,6 +10,7 @@ with this <see cref="T:ACadSharp.Objects.MultiLeaderStyle" />.
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public String DefaultTextContents { get; set; }
 ```
 

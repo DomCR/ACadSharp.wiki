@@ -9,6 +9,7 @@ Drawing direction
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public DrawingDirectionType DrawingDirection { get; set; }
 ```
 

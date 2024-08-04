@@ -13,6 +13,7 @@ System variable TRACEWID
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public Double TraceWidthDefault { get; set; }
 ```
 

@@ -18,6 +18,7 @@ the dimension separator.
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Char DecimalSeparator { get; set; }
 ```
 

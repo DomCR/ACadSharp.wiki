@@ -20,6 +20,7 @@ is <see cref="F:ACadSharp.TextAttachmentDirectionType.Vertical" />.
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Boolean EnableDogleg { get; set; }
 ```
 

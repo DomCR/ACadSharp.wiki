@@ -13,6 +13,7 @@ System variable UCSXDIR
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public XYZ ModelSpaceXAxis { get; set; }
 ```
 

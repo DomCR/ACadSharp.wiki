@@ -9,6 +9,7 @@ Thickness
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Double Thickness { get; set; }
 ```
 

@@ -13,6 +13,7 @@ System variable XCLIPFRAME
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public Byte ExternalReferenceClippingBoundaryType { get; set; }
 ```
 

@@ -24,6 +24,7 @@ The <see cref="P:ACadSharp.Objects.MultiLeaderAnnotContext.ContentBasePoint" /> 
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Double ScaleFactor { get; set; }
 ```
 

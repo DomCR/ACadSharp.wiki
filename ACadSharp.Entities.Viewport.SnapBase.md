@@ -9,6 +9,7 @@ Snap base point
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public XY SnapBase { get; set; }
 ```
 

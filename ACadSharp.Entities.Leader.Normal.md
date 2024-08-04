@@ -9,6 +9,7 @@ Normal vector
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public XYZ Normal { get; set; }
 ```
 

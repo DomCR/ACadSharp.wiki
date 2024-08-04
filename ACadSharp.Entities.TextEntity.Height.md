@@ -9,6 +9,7 @@ Changes the height of the object.
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Double Height { get; set; }
 ```
 

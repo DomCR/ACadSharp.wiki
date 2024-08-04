@@ -10,6 +10,7 @@ Draws text between extension lines
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Boolean TextInsideExtensions { get; set; }
 ```
 

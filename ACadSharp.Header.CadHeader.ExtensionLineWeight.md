@@ -13,6 +13,7 @@ System variable DIMLWE
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public LineweightType ExtensionLineWeight { get; set; }
 ```
 

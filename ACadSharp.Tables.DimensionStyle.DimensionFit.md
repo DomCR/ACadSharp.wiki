@@ -11,6 +11,7 @@ place both within the extension lines.
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Int16 DimensionFit { get; set; }
 ```
 

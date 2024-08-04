@@ -9,6 +9,7 @@ Hookline flag
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Boolean HasHookline { get; set; }
 ```
 

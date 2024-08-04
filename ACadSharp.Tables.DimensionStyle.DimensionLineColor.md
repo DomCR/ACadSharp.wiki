@@ -14,6 +14,7 @@ Also controls the color of leader lines created with the LEADER command.
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Color DimensionLineColor { get; set; }
 ```
 

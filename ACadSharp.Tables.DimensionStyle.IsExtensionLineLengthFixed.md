@@ -10,6 +10,7 @@ Controls whether extension lines are set to a fixed length
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Boolean IsExtensionLineLengthFixed { get; set; }
 ```
 

@@ -13,6 +13,7 @@ System variable LIMMAX
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public XY ModelSpaceLimitsMax { get; set; }
 ```
 

@@ -10,6 +10,7 @@ Suppresses display of the second extension line
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Boolean SuppressSecondExtensionLine { get; set; }
 ```
 

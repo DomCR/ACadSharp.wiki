@@ -9,6 +9,7 @@ Specifies the tag string of the object
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public String Tag { get; set; }
 ```
 

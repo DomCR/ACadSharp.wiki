@@ -13,6 +13,7 @@ System variable DIMTOH
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public Boolean DimensionTextOutsideHorizontal { get; set; }
 ```
 

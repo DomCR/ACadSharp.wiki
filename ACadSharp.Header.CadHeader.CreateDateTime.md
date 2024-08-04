@@ -13,6 +13,7 @@ System variable TDCREATE
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public DateTime CreateDateTime { get; set; }
 ```
 

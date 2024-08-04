@@ -13,6 +13,7 @@ System variable PDMODE
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public Int16 PointDisplayMode { get; set; }
 ```
 

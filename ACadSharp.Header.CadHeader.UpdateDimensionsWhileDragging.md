@@ -9,6 +9,7 @@ System variable DIMSHO
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public Boolean UpdateDimensionsWhileDragging { get; set; }
 ```
 

@@ -9,6 +9,7 @@ Insertion point for clones of a dimension-Baseline and Continue(in OCS)
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public XYZ InsertionPoint { get; set; }
 ```
 

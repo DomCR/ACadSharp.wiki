@@ -13,6 +13,7 @@ System variable SPLINETYPE
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public SplineType SplineType { get; set; }
 ```
 

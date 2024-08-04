@@ -13,6 +13,7 @@ System variable DIMTOLJ
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public ToleranceAlignment DimensionToleranceAlignment { get; set; }
 ```
 

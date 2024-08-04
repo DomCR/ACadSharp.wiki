@@ -9,6 +9,7 @@ Duplicate record cloning flag (determines how to merge duplicate entries)
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public DictionaryCloningFlags ClonningFlags { get; set; }
 ```
 

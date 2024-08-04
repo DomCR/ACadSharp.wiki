@@ -13,6 +13,7 @@ System variable PDSIZE
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public Double PointDisplaySize { get; set; }
 ```
 

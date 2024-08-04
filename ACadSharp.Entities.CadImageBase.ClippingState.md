@@ -9,6 +9,7 @@ Clipping state
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Boolean ClippingState { get; set; }
 ```
 

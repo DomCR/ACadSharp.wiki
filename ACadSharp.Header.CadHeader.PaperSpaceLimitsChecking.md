@@ -10,6 +10,7 @@ System variable PLIMCHECK
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public Boolean PaperSpaceLimitsChecking { get; set; }
 ```
 

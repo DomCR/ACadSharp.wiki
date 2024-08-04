@@ -9,6 +9,7 @@ First corner(in WCS)
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public XYZ FirstCorner { get; set; }
 ```
 

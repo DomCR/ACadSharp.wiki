@@ -9,6 +9,7 @@ View height
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Double ViewHeight { get; set; }
 ```
 

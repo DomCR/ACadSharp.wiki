@@ -15,6 +15,7 @@ the display of multileaders.
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Double FirstSegmentAngleConstraint { get; set; }
 ```
 

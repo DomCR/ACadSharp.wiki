@@ -13,6 +13,7 @@ System variable UCSORGRIGHT
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public XYZ ModelSpaceOrthographicRightDOrigin { get; set; }
 ```
 

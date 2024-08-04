@@ -13,10 +13,10 @@ Each <see cref="T:ACadSharp.Entities.Vertex" /> has it's own unique handle.
 **C#**
 
 ```C#
-public SeqendCollection`1 Vertices { get; private set; }
+public SeqendCollection<Vertex> Vertices { get; private set; }
 ```
 
 ### Property Value
 
-SeqendCollection`1
+SeqendCollection<Vertex>
 

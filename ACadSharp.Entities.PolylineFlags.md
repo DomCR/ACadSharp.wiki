@@ -9,6 +9,7 @@ Defines the polyline flags.
 **C#**
 
 ```C#
+FlagsAttribute
 [Flags]
 public sealedenum PolylineFlags
 ```

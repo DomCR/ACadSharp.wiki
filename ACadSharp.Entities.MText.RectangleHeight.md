@@ -9,6 +9,7 @@ Reference rectangle height
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Double RectangleHeight { get; set; }
 ```
 

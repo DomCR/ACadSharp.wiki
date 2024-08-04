@@ -13,6 +13,7 @@ System variable PROXYGRAPHICS
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public Boolean ProxyGraphics { get; set; }
 ```
 

@@ -13,6 +13,7 @@ System variable DIMSOXD
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public Boolean DimensionSuppressOutsideExtensions { get; set; }
 ```
 

@@ -9,6 +9,7 @@ Gets or sets a value indicating that the mutileader has a text label.
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Boolean HasTextContents { get; set; }
 ```
 

@@ -9,6 +9,7 @@ Leader Path Type
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public LeaderPathType PathType { get; set; }
 ```
 

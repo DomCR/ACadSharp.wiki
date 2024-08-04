@@ -15,6 +15,7 @@ for example, an object will not be displayed if its layer is off or frozen.
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Boolean IsInvisible { get; set; }
 ```
 

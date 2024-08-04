@@ -13,6 +13,7 @@ System variable SPLINESEGS
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public Int16 NumberOfSplineSegments { get; set; }
 ```
 

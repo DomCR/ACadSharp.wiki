@@ -25,6 +25,7 @@ which depends on its size and number of decimal places displayed.
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Double DimensionLineGap { get; set; }
 ```
 

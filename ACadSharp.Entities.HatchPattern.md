@@ -17,7 +17,7 @@ public class HatchPattern
 | Returns | Name | Summary | 
 | :-: | :- | :- | 
 | `Double` | [Angle](ACadSharp.Entities.HatchPattern.Angle) |  | 
-| `List`1` | [Lines](ACadSharp.Entities.HatchPattern.Lines) |  | 
+| `List<Line>` | [Lines](ACadSharp.Entities.HatchPattern.Lines) |  | 
 | `String` | [Name](ACadSharp.Entities.HatchPattern.Name) |  | 
 | `Double` | [Scale](ACadSharp.Entities.HatchPattern.Scale) |  | 
 

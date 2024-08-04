@@ -9,6 +9,7 @@ The associated paper space block table record
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public BlockRecord AssociatedBlock { get; internal set; }
 ```
 

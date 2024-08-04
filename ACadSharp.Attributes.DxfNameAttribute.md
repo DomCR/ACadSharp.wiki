@@ -9,6 +9,7 @@ Mark the class as a dxf class equivalent
 **C#**
 
 ```C#
+AttributeUsageAttribute
 [AttributeUsage(Class))]
 public sealedclass DxfNameAttribute
 ```

@@ -9,6 +9,7 @@ Is Annotative
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Boolean IsAnnotative { get; set; }
 ```
 

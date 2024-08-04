@@ -13,6 +13,7 @@ System variable DIMJUST
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public DimensionTextHorizontalAlignment DimensionTextHorizontalAlignment { get; set; }
 ```
 

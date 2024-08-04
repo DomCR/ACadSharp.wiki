@@ -20,11 +20,11 @@ public interface IPolyline
 | `Boolean` | [IsClosed](ACadSharp.Entities.IPolyline.IsClosed) | Indicates that the polyline is closed | 
 | `XYZ` | [Normal](ACadSharp.Entities.IPolyline.Normal) | Specifies the three-dimensional normal unit vector for the object. | 
 | `Double` | [Thickness](ACadSharp.Entities.IPolyline.Thickness) | Specifies the distance a 2D object is extruded above or below its elevation. | 
-| `IEnumerable`1` | [Vertices](ACadSharp.Entities.IPolyline.Vertices) |  | 
+| `IEnumerable<IVertex>` | [Vertices](ACadSharp.Entities.IPolyline.Vertices) |  | 
 
 ## Methods
 
 | Returns | Name | Summary | 
 | :-: | :- | :- | 
-| `IEnumerable`1` | [Explode](ACadSharp.Entities.IPolyline.Explode) |  | 
+| `IEnumerable<Entity>` | [Explode](ACadSharp.Entities.IPolyline.Explode) |  | 
 

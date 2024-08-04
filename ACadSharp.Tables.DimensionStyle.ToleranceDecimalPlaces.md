@@ -11,6 +11,7 @@ for the primary units in a dimension
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Int16 ToleranceDecimalPlaces { get; set; }
 ```
 

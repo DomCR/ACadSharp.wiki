@@ -13,6 +13,7 @@ System variable DIMSAH
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public Boolean DimensionSeparateArrowBlocks { get; set; }
 ```
 

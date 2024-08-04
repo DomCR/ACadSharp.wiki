@@ -9,6 +9,7 @@ Soft-pointer ID/handle to owner object
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public IHandledCadObject Owner { get; internal set; }
 ```
 

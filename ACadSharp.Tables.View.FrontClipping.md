@@ -9,6 +9,7 @@ Front clipping plane (offset from target point)
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Double FrontClipping { get; set; }
 ```
 

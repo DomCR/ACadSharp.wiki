@@ -14,6 +14,7 @@ The color can be any valid color number.
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Color TextColor { get; set; }
 ```
 

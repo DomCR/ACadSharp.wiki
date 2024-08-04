@@ -9,6 +9,7 @@ Column flow reversed
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Boolean ColumnFlowReversed { get; set; }
 ```
 

@@ -13,6 +13,7 @@ System variable DIMALTF
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public Double DimensionAlternateUnitScaleFactor { get; set; }
 ```
 

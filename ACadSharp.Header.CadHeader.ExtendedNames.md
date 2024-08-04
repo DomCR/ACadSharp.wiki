@@ -13,6 +13,7 @@ System variable EXTNAMES
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public Boolean ExtendedNames { get; set; }
 ```
 

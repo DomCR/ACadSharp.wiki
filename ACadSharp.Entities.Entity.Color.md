@@ -15,6 +15,7 @@ Using an RGB value, you can choose from millions of colors.
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Color Color { get; set; }
 ```
 

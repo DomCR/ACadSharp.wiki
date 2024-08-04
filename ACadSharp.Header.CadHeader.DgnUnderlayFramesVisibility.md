@@ -13,6 +13,7 @@ System variable DGNFRAME
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public Char DgnUnderlayFramesVisibility { get; set; }
 ```
 

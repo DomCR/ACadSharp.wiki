@@ -9,6 +9,7 @@ Group description.
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Double DrawingUnits { get; set; }
 ```
 

@@ -13,6 +13,7 @@ System variable EXTMIN
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public XYZ ModelSpaceExtMin { get; set; }
 ```
 

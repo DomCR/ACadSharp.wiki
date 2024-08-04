@@ -13,6 +13,7 @@ System variable PROJECTNAME
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public String ProjectName { get; set; }
 ```
 

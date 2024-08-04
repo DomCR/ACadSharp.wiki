@@ -10,6 +10,7 @@ Assigns lineweight to extension lines
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public LineweightType ExtensionLineWeight { get; set; }
 ```
 

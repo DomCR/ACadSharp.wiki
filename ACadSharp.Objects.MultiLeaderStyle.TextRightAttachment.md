@@ -23,6 +23,7 @@ to the right side of the text label exists.
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public TextAttachmentType TextRightAttachment { get; set; }
 ```
 

@@ -9,6 +9,7 @@ Attribute flags
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public AttributeFlags Flags { get; set; }
 ```
 

@@ -20,6 +20,7 @@ The value for all leader lines can be overridden for each individual leader line
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Color LineColor { get; set; }
 ```
 

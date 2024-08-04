@@ -9,6 +9,7 @@ Transparency value.
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Transparency Transparency { get; set; }
 ```
 

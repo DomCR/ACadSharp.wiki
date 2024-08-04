@@ -13,6 +13,7 @@ System variable DIMLUNIT
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public Char DimensionDecimalSeparator { get; set; }
 ```
 

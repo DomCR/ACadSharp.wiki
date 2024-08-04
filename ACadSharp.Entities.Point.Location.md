@@ -9,6 +9,7 @@ Point location(in WCS)
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public XYZ Location { get; set; }
 ```
 

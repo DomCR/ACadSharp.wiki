@@ -9,6 +9,7 @@ Maximum extents for this layout(defined by EXTMAX while this layout is current)
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public XYZ MaxExtents { get; set; }
 ```
 

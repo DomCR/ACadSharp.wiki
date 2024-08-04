@@ -9,6 +9,7 @@ If the group has an automatic generated name
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Boolean IsUnnamed { get; set; }
 ```
 

@@ -13,6 +13,7 @@ System variable PUCSNAME
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public String PaperSpaceName { get; set; }
 ```
 

@@ -22,6 +22,7 @@ assumed to be used.
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public TextAlignmentType TextAlignment { get; set; }
 ```
 

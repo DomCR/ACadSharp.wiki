@@ -9,6 +9,7 @@
 **C#**
 
 ```C#
+DxfSubClassAttribute
 public abstractclass CadImageBase
 ```
 
@@ -18,7 +19,7 @@ public abstractclass CadImageBase
 | :-: | :- | :- | 
 | `Byte` | [Brightness](ACadSharp.Entities.CadImageBase.Brightness) | Brightness | 
 | `Int32` | [ClassVersion](ACadSharp.Entities.CadImageBase.ClassVersion) | Class version | 
-| `List`1` | [ClipBoundaryVertices](ACadSharp.Entities.CadImageBase.ClipBoundaryVertices) | Clip boundary vertices | 
+| `List<XY>` | [ClipBoundaryVertices](ACadSharp.Entities.CadImageBase.ClipBoundaryVertices) | Clip boundary vertices | 
 | `ClipMode` | [ClipMode](ACadSharp.Entities.CadImageBase.ClipMode) | Clipping state | 
 | `Boolean` | [ClippingState](ACadSharp.Entities.CadImageBase.ClippingState) | Clipping state | 
 | `ClipType` | [ClipType](ACadSharp.Entities.CadImageBase.ClipType) | Clipping boundary type | 

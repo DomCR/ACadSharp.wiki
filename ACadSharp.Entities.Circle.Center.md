@@ -9,6 +9,7 @@ Specifies the center of an arc, circle, ellipse, view, or viewport.
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public XYZ Center { get; set; }
 ```
 

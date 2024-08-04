@@ -9,10 +9,12 @@ Number of knots
 **C#**
 
 ```C#
-public List`1 Knots { get; }
+DxfCodeValueAttribute
+DxfCollectionCodeValueAttribute
+public List<Double> Knots { get; }
 ```
 
 ### Property Value
 
-List`1
+List<Double>
 

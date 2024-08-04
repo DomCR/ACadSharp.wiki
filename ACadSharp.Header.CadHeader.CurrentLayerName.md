@@ -13,6 +13,7 @@ System variable CLAYER
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public String CurrentLayerName { get; set; }
 ```
 

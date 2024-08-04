@@ -9,6 +9,7 @@ Paper size
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public String PaperSize { get; set; }
 ```
 

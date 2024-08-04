@@ -9,6 +9,7 @@ Color tint value used by dialog code (default = 0, 0; range is 0.0 to 1.0). The 
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Double ColorTint { get; set; }
 ```
 

@@ -9,6 +9,7 @@ Enable Annotation Scale
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Boolean EnableAnnotationScale { get; set; }
 ```
 

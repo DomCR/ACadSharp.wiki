@@ -10,6 +10,7 @@ Rounds off the alternate dimension units
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Double AlternateUnitRounding { get; set; }
 ```
 

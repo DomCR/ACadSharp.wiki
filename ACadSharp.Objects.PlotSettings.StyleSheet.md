@@ -9,6 +9,7 @@ Current style sheet
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public String StyleSheet { get; set; }
 ```
 

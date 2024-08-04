@@ -13,6 +13,7 @@ System variable TIMEZONE
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public Int32 TimeZone { get; set; }
 ```
 

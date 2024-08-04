@@ -13,6 +13,7 @@ System variable MAXACTVP
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public Int16 MaxViewportCount { get; set; }
 ```
 

@@ -12,6 +12,7 @@ when the <see cref="F:ACadSharp.Entities.MultiLeaderPropertyOverrideFlags.TextFr
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Boolean TextFrame { get; set; }
 ```
 

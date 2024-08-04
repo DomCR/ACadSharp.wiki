@@ -13,6 +13,7 @@ System variable DIMCLRD
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public Color DimensionLineColor { get; set; }
 ```
 

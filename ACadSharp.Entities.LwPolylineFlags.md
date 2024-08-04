@@ -9,6 +9,7 @@ Polyline flag (bit-coded)
 **C#**
 
 ```C#
+FlagsAttribute
 [Flags]
 public sealedenum LwPolylineFlags
 ```

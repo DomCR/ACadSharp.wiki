@@ -9,6 +9,7 @@ Base vertical
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public XYZ BaseVertical { get; set; }
 ```
 

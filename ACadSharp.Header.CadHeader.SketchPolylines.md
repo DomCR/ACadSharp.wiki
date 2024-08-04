@@ -10,6 +10,7 @@ System variable SKPOLY
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public Boolean SketchPolylines { get; set; }
 ```
 

@@ -9,6 +9,7 @@ Front clip plane Z value
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Double FrontClipPlane { get; set; }
 ```
 

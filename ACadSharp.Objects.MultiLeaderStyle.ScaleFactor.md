@@ -18,6 +18,7 @@ when the <see cref="F:ACadSharp.Entities.MultiLeaderPropertyOverrideFlags.ScaleF
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Double ScaleFactor { get; set; }
 ```
 

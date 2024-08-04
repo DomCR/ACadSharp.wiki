@@ -18,6 +18,7 @@ assumed to be used.
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public TextAttachmentType TextBottomAttachment { get; set; }
 ```
 

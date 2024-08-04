@@ -10,6 +10,7 @@ Gets or sets the units format for angular dimensions
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public AngularUnitFormat AngularUnit { get; set; }
 ```
 

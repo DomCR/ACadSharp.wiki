@@ -9,6 +9,7 @@ Location point (in OCS when 2D, and WCS when 3D)
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public XYZ Location { get; set; }
 ```
 

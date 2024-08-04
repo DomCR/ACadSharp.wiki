@@ -13,6 +13,7 @@ System variable $USERR3
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public Double UserDouble3 { get; set; }
 ```
 

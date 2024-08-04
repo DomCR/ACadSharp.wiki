@@ -9,6 +9,7 @@ Block that contains the entities that make up the dimension picture
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public BlockRecord Block { get; set; }
 ```
 

@@ -10,6 +10,7 @@ Specifies how far to extend the extension line beyond the dimension line
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Double ExtensionLineExtension { get; set; }
 ```
 

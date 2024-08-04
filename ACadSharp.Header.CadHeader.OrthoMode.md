@@ -10,6 +10,7 @@ Ortho mode on if nonzero.
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public Boolean OrthoMode { get; set; }
 ```
 

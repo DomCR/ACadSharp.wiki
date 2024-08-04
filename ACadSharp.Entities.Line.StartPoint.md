@@ -9,6 +9,7 @@ A 3D coordinate representing the start point of the object.
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public XYZ StartPoint { get; set; }
 ```
 

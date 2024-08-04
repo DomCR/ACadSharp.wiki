@@ -13,6 +13,7 @@ System variable DIMSE2
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public Boolean DimensionSuppressSecondExtensionLine { get; set; }
 ```
 

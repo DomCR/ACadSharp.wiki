@@ -14,6 +14,8 @@ Dxf class name <see cref="F:ACadSharp.DxfSubclassMarker.Polyline" />
 **C#**
 
 ```C#
+DxfNameAttribute
+DxfSubClassAttribute
 public class Polyline3D
 ```
 
@@ -28,5 +30,5 @@ public class Polyline3D
 
 | Returns | Name | Summary | 
 | :-: | :- | :- | 
-| `IEnumerable`1` | [Explode](ACadSharp.Entities.Polyline3D.Explode) |  | 
+| `IEnumerable<Entity>` | [Explode](ACadSharp.Entities.Polyline3D.Explode) |  | 
 

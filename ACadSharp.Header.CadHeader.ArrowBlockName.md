@@ -13,6 +13,7 @@ System variable DIMLDRBLK
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public String ArrowBlockName { get; set; }
 ```
 

@@ -9,6 +9,7 @@ Standard entry flags (bit-coded values).
 **C#**
 
 ```C#
+FlagsAttribute
 [Flags]
 public sealedenum EntryFlags
 ```

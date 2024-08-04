@@ -9,6 +9,7 @@ Specifies whether the block can be exploded
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Boolean IsExplodable { get; set; }
 ```
 

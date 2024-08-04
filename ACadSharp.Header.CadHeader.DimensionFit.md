@@ -13,6 +13,7 @@ System variable DIMFIT
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public Int16 DimensionFit { get; set; }
 ```
 

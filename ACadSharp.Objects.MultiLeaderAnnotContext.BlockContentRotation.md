@@ -15,6 +15,7 @@ Values should be equal, the value of this property is assumed to be used.
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Double BlockContentRotation { get; set; }
 ```
 

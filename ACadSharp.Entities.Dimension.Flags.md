@@ -9,6 +9,7 @@ Dimension type
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public DimensionType Flags { get; }
 ```
 

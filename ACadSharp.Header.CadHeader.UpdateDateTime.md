@@ -13,6 +13,7 @@ System variable TDUPDATE
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public DateTime UpdateDateTime { get; set; }
 ```
 

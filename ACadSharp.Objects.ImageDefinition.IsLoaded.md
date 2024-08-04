@@ -9,6 +9,7 @@ Image-is-loaded flag.
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Boolean IsLoaded { get; set; }
 ```
 

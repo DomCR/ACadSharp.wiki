@@ -9,6 +9,7 @@ Was-a-proxy flag. Set to 1 if class was not loaded when this DXF file was create
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Boolean WasZombie { get; set; }
 ```
 

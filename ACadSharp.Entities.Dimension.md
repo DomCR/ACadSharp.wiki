@@ -14,6 +14,8 @@ Dxf class name <see cref="F:ACadSharp.DxfSubclassMarker.Dimension" />
 **C#**
 
 ```C#
+DxfNameAttribute
+DxfSubClassAttribute
 public abstractclass Dimension
 ```
 

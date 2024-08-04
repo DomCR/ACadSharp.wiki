@@ -9,6 +9,7 @@ Plot style sheet name assigned to this viewport
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public String StyleSheetName { get; set; }
 ```
 

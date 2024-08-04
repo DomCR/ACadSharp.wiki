@@ -13,6 +13,7 @@ System variable LONGITUDE
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public Double Longitude { get; set; }
 ```
 

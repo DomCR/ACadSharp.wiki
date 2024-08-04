@@ -13,6 +13,7 @@ System variable PLIMMAX
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public XY PaperSpaceLimitsMax { get; set; }
 ```
 

@@ -9,6 +9,7 @@ Denominator of custom print scale: drawing units
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Double DenominatorScale { get; set; }
 ```
 

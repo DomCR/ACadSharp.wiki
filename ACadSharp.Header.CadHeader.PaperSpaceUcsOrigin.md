@@ -13,6 +13,7 @@ System variable PUCSORG
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public XYZ PaperSpaceUcsOrigin { get; set; }
 ```
 

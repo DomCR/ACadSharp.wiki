@@ -9,6 +9,7 @@
 **C#**
 
 ```C#
+FlagsAttribute
 [Flags]
 public sealedenum ProxyFlags
 ```

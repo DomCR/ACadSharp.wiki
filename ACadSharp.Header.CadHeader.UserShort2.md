@@ -13,6 +13,7 @@ System variable USERI2
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public Int16 UserShort2 { get; set; }
 ```
 

@@ -9,6 +9,7 @@ Gets the path of the block, document, application, or external reference.
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public String XrefPath { get; set; }
 ```
 

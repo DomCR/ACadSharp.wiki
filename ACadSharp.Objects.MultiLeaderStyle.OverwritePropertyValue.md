@@ -16,6 +16,7 @@ sequence seems to be different in DXF
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Boolean OverwritePropertyValue { get; set; }
 ```
 

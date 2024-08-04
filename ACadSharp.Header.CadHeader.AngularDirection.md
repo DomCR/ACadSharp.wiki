@@ -10,6 +10,7 @@ System variable ANGDIR
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public AngularDirection AngularDirection { get; set; }
 ```
 

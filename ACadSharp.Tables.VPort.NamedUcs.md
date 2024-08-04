@@ -13,6 +13,7 @@ AcDbUCSTableRecord if UCS is a named UCS.If not present, then UCS is unnamed
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public UCS NamedUcs { get; set; }
 ```
 

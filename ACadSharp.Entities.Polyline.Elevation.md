@@ -9,6 +9,7 @@ The current elevation of the object.
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Double Elevation { get; set; }
 ```
 

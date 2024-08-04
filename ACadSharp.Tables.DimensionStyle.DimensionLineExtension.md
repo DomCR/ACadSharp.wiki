@@ -11,6 +11,7 @@ oblique strokes are drawn instead of arrowheads.
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Double DimensionLineExtension { get; set; }
 ```
 

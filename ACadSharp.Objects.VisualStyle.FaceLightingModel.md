@@ -9,6 +9,7 @@
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public FaceLightingModelType FaceLightingModel { get; set; }
 ```
 

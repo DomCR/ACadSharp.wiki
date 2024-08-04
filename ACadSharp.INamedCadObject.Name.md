@@ -1,6 +1,6 @@
 # Name Property
 
-Name identifier for this object
+Name identifier for this object.
 
 ## Definition
 

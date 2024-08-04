@@ -18,6 +18,7 @@ accommodate the text only if the absolute value of <i>TextVerticalPosition</i> i
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Double TextVerticalPosition { get; set; }
 ```
 

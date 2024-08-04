@@ -9,6 +9,7 @@ Visual style object (optional)
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public VisualStyle VisualStyle { get; set; }
 ```
 

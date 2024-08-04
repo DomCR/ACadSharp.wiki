@@ -9,6 +9,7 @@ Portion of paper space to output to the media
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public PlotType PlotType { get; set; }
 ```
 

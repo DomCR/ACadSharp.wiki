@@ -13,6 +13,7 @@ System variable CSHADOW
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public ShadowMode ShadowMode { get; set; }
 ```
 

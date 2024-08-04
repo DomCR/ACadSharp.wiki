@@ -9,6 +9,7 @@ Block active flags.
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public BlockTypeFlags Flags { get; set; }
 ```
 

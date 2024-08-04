@@ -10,6 +10,7 @@ System variable SPLFRAME
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public Boolean ShowSplineControlPoints { get; set; }
 ```
 

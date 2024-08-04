@@ -13,6 +13,7 @@ System variable SHADEDIF
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public Int16 ShadeDiffuseToAmbientPercentage { get; set; }
 ```
 

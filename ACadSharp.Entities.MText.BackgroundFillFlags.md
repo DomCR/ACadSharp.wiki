@@ -9,6 +9,7 @@ Background fill setting
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public BackgroundFillFlags BackgroundFillFlags { get; set; }
 ```
 

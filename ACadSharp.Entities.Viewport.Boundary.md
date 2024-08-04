@@ -9,6 +9,7 @@ Hard-pointer ID/handle to entity that serves as the viewport's clipping boundary
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Entity Boundary { get; set; }
 ```
 

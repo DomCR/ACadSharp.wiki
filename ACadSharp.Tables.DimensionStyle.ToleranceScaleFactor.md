@@ -18,6 +18,7 @@ dimension text.
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Double ToleranceScaleFactor { get; set; }
 ```
 

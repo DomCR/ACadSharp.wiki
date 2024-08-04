@@ -9,10 +9,10 @@
 **C#**
 
 ```C#
-public List`1 Lines { get; set; }
+public List<Line> Lines { get; set; }
 ```
 
 ### Property Value
 
-List`1
+List<Line>
 

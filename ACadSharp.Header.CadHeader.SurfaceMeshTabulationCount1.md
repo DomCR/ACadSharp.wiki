@@ -13,6 +13,7 @@ System variable SURFTAB1
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public Int16 SurfaceMeshTabulationCount1 { get; set; }
 ```
 

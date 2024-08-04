@@ -17,6 +17,7 @@ This value can be overridden by the <see cref="P:ACadSharp.Entities.MultiLeader.
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public LeaderContentType ContentType { get; set; }
 ```
 

@@ -14,6 +14,7 @@ Records how colors were defined and is used only by dialog code
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Boolean IsSingleColorGradient { get; set; }
 ```
 

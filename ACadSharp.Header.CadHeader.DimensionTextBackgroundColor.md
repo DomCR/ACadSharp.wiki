@@ -13,6 +13,7 @@ System variable DIMTFILLCLR
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public Color DimensionTextBackgroundColor { get; set; }
 ```
 

@@ -9,6 +9,7 @@ Endpoint of major axis, relative to the center (in WCS)
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public XYZ EndPoint { get; set; }
 ```
 

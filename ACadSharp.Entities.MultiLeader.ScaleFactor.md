@@ -19,6 +19,7 @@ assumed to be relevant.
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Double ScaleFactor { get; set; }
 ```
 

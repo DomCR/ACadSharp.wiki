@@ -9,6 +9,7 @@ Knot tolerance
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Double KnotTolerance { get; set; }
 ```
 

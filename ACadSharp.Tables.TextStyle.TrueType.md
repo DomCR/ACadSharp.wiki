@@ -9,6 +9,7 @@ A long value which contains a truetype font’s pitch and family, character set,
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public FontFlags TrueType { get; set; }
 ```
 

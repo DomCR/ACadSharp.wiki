@@ -9,6 +9,7 @@ Defines the vertex flags.
 **C#**
 
 ```C#
+FlagsAttribute
 [Flags]
 public sealedenum VertexFlags
 ```

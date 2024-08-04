@@ -9,6 +9,7 @@ Image display properties
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public ImageDisplayFlags Flags { get; set; }
 ```
 

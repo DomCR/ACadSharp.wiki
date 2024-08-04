@@ -9,6 +9,7 @@ Reference rectangle width
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Double RectangleWidth { get; set; }
 ```
 

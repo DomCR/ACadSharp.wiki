@@ -13,6 +13,7 @@ System variable JOINSTYLE
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public Int16 JoinStyle { get; set; }
 ```
 

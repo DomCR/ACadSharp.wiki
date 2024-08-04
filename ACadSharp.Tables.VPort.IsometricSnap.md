@@ -9,6 +9,7 @@ Snap style
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Boolean IsometricSnap { get; set; }
 ```
 

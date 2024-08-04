@@ -9,6 +9,7 @@ Twist angle
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Double Angle { get; set; }
 ```
 

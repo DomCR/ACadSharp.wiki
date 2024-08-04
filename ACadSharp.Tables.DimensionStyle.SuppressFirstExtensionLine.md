@@ -10,6 +10,7 @@ Suppresses display of the first extension line
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Boolean SuppressFirstExtensionLine { get; set; }
 ```
 

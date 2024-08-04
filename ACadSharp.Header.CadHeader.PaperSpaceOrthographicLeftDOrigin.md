@@ -13,6 +13,7 @@ System variable PUCSORGLEFT
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public XYZ PaperSpaceOrthographicLeftDOrigin { get; set; }
 ```
 

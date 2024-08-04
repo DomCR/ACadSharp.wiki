@@ -13,6 +13,7 @@ System variable DIMUPT
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public Boolean DimensionCursorUpdate { get; set; }
 ```
 

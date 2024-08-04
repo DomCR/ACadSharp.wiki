@@ -14,6 +14,7 @@ UCS per viewport flag
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Boolean UcsPerViewport { get; set; }
 ```
 

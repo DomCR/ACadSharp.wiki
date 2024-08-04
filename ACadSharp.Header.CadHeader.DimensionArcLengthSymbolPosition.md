@@ -13,6 +13,7 @@ System variable DIMARCSYM
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public ArcLengthSymbolPosition DimensionArcLengthSymbolPosition { get; set; }
 ```
 

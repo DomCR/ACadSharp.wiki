@@ -9,6 +9,7 @@ Hatch pattern scale or spacing(pattern fill only)
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Double PatternScale { get; set; }
 ```
 

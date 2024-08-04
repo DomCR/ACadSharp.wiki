@@ -9,6 +9,7 @@ Standard scale type
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public ScaledType ScaledFit { get; set; }
 ```
 

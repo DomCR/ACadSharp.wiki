@@ -9,6 +9,7 @@ Start tangent—may be omitted in WCS
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public XYZ StartTangent { get; set; }
 ```
 

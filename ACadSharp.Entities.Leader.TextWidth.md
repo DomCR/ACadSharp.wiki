@@ -9,6 +9,7 @@ Text annotation width
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Double TextWidth { get; set; }
 ```
 

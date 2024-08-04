@@ -9,6 +9,7 @@ View mode (see VIEWMODE system variable)
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public RenderMode RenderMode { get; set; }
 ```
 

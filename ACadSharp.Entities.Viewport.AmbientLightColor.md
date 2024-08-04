@@ -9,6 +9,7 @@ Ambient light color.Write only if not black color.
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Color AmbientLightColor { get; set; }
 ```
 

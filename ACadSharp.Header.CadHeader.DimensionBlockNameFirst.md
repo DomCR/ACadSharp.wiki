@@ -13,6 +13,7 @@ System variable DIMBLK1
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public String DimensionBlockNameFirst { get; set; }
 ```
 

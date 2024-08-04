@@ -9,6 +9,7 @@ Entry names
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public String[] EntryNames { get; }
 ```
 

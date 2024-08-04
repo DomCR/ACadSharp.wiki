@@ -16,6 +16,7 @@ A leader is added to moved dimension text when <see cref="P:ACadSharp.Tables.Dim
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public TextArrowFitType DimensionTextArrowFit { get; set; }
 ```
 

@@ -9,6 +9,7 @@ Column gutter
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Double ColumnGutter { get; set; }
 ```
 

@@ -27,6 +27,7 @@ number).
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Double MinusTolerance { get; set; }
 ```
 

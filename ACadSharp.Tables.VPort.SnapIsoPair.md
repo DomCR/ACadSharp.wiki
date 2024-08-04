@@ -9,6 +9,7 @@ Snap style
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Int16 SnapIsoPair { get; set; }
 ```
 

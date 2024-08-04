@@ -13,6 +13,7 @@ System variable INTERFERECOLOR
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public Color InterfereColor { get; set; }
 ```
 

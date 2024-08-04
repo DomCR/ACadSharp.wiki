@@ -10,6 +10,7 @@ Controls suppression of zeros in tolerance values
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public ZeroHandling AlternateUnitToleranceZeroHandling { get; set; }
 ```
 

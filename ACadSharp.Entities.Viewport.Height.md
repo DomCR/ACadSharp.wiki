@@ -9,6 +9,7 @@ Height in paper space units
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Double Height { get; set; }
 ```
 

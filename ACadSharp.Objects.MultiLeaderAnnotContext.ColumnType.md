@@ -9,6 +9,7 @@ Column type (ODA writes 0)
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Int16 ColumnType { get; set; }
 ```
 

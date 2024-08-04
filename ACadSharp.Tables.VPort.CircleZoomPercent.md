@@ -9,6 +9,7 @@ Circle sides
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Int16 CircleZoomPercent { get; set; }
 ```
 

@@ -9,10 +9,10 @@ Header variables to write in the dxf file
 **C#**
 
 ```C#
-public IEnumerable`1 HeaderVariables { get; }
+public IEnumerable<String> HeaderVariables { get; }
 ```
 
 ### Property Value
 
-IEnumerable`1
+IEnumerable<String>
 

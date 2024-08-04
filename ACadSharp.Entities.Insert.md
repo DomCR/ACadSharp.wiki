@@ -14,6 +14,8 @@ Dxf class name <see cref="F:ACadSharp.DxfSubclassMarker.Insert" />
 **C#**
 
 ```C#
+DxfNameAttribute
+DxfSubClassAttribute
 public class Insert
 ```
 
@@ -21,7 +23,7 @@ public class Insert
 
 | Returns | Name | Summary | 
 | :-: | :- | :- | 
-| `SeqendCollection`1` | [Attributes](ACadSharp.Entities.Insert.Attributes) | Attributes from the block reference | 
+| `SeqendCollection<AttributeEntity>` | [Attributes](ACadSharp.Entities.Insert.Attributes) | Attributes from the block reference | 
 | `BlockRecord` | [Block](ACadSharp.Entities.Insert.Block) | Gets the insert block definition | 
 | `UInt16` | [ColumnCount](ACadSharp.Entities.Insert.ColumnCount) | Column count | 
 | `Double` | [ColumnSpacing](ACadSharp.Entities.Insert.ColumnSpacing) | Column spacing | 

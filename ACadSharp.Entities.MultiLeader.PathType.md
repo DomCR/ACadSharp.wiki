@@ -13,6 +13,7 @@ when the <see cref="F:ACadSharp.Entities.MultiLeaderPropertyOverrideFlags.PathTy
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public MultiLeaderPathType PathType { get; set; }
 ```
 

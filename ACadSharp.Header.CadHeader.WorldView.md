@@ -10,6 +10,7 @@ System variable WORLDVIEW
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public Boolean WorldView { get; set; }
 ```
 

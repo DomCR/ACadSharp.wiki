@@ -9,6 +9,7 @@ Flags
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public MLineFlags Flags { get; set; }
 ```
 

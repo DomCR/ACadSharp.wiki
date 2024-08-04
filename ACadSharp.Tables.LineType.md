@@ -14,6 +14,8 @@ Dxf class name <see cref="F:ACadSharp.DxfSubclassMarker.Linetype" />
 **C#**
 
 ```C#
+DxfNameAttribute
+DxfSubClassAttribute
 public class LineType
 ```
 
@@ -26,7 +28,7 @@ public class LineType
 | `String` | [ObjectName](ACadSharp.Tables.LineType.ObjectName) |  | 
 | `ObjectType` | [ObjectType](ACadSharp.Tables.LineType.ObjectType) |  | 
 | `Double` | [PatternLen](ACadSharp.Tables.LineType.PatternLen) | Total pattern length | 
-| `IEnumerable`1` | [Segments](ACadSharp.Tables.LineType.Segments) | Linetype Segments | 
+| `IEnumerable<Segment>` | [Segments](ACadSharp.Tables.LineType.Segments) | Linetype Segments | 
 | `String` | [SubclassMarker](ACadSharp.Tables.LineType.SubclassMarker) |  | 
 
 ## Methods

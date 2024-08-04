@@ -9,6 +9,7 @@ Size, in millimeters, of unprintable margins of paper
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public PaperMargin UnprintableMargin { get; set; }
 ```
 

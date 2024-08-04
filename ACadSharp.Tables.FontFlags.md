@@ -9,6 +9,7 @@ Represent the font character formatting, such as italic, bold, or regular.
 **C#**
 
 ```C#
+FlagsAttribute
 [Flags]
 public sealedenum FontFlags
 ```

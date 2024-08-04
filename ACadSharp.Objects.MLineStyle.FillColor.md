@@ -9,6 +9,7 @@ Fill color
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Color FillColor { get; set; }
 ```
 

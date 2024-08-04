@@ -10,6 +10,7 @@ This group value is the negative of the angle between the OCS X axis and the UCS
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Double HorizontalDirection { get; set; }
 ```
 

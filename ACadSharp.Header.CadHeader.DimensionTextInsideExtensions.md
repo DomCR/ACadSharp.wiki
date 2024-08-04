@@ -13,6 +13,7 @@ System variable DIMTIX
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public Boolean DimensionTextInsideExtensions { get; set; }
 ```
 

@@ -9,6 +9,7 @@ Object schema number (currently set to 0)
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Int32 ObjectSchemaNumber { get; internal set; }
 ```
 

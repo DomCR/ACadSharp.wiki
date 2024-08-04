@@ -11,6 +11,7 @@ Gets or sets the maximum (or upper) tolerance limit for dimension text when
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Double PlusTolerance { get; set; }
 ```
 

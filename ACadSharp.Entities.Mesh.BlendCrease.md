@@ -9,6 +9,7 @@ Blend Crease flag
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public Boolean BlendCrease { get; set; }
 ```
 

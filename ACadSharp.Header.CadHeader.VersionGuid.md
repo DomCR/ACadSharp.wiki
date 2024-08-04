@@ -13,6 +13,7 @@ System variable VERSIONGUID
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public String VersionGuid { get; internal set; }
 ```
 

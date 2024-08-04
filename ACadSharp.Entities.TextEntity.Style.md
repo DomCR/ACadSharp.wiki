@@ -9,6 +9,7 @@ Style of this text entity.
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public TextStyle Style { get; set; }
 ```
 
