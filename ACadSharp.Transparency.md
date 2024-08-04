@@ -1,6 +1,6 @@
 # Transparency Class
 
-
+Represents the transparency for the graphical objects.
 
 ## Definition
 
