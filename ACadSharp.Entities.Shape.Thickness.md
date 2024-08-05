@@ -1,6 +1,6 @@
 # Thickness Property
 
-Thickness
+Thickness.
 
 ## Definition
 

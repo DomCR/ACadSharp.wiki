@@ -45,5 +45,6 @@ public class Insert
 | Returns | Name | Summary | 
 | :-: | :- | :- | 
 | `CadObject` | [Clone](ACadSharp.Entities.Insert.Clone) |  | 
+| `BoundingBox` | [GetBoundingBox](ACadSharp.Entities.Insert.GetBoundingBox) |  | 
 | `Void` | [UpdateAttributes](ACadSharp.Entities.Insert.UpdateAttributes) | Updates all attribute definitions contained in the block reference as Attribute entitites in the insert | 
 

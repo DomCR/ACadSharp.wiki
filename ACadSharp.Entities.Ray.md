@@ -23,9 +23,15 @@ public class Ray
 
 | Returns | Name | Summary | 
 | :-: | :- | :- | 
-| `XYZ` | [Direction](ACadSharp.Entities.Ray.Direction) | Unit direction vector(in WCS) | 
+| `XYZ` | [Direction](ACadSharp.Entities.Ray.Direction) | Unit direction vector(in WCS). | 
 | `String` | [ObjectName](ACadSharp.Entities.Ray.ObjectName) |  | 
 | `ObjectType` | [ObjectType](ACadSharp.Entities.Ray.ObjectType) |  | 
-| `XYZ` | [StartPoint](ACadSharp.Entities.Ray.StartPoint) | Start point(in WCS) | 
+| `XYZ` | [StartPoint](ACadSharp.Entities.Ray.StartPoint) | Start point(in WCS). | 
 | `String` | [SubclassMarker](ACadSharp.Entities.Ray.SubclassMarker) |  | 
+
+## Methods
+
+| Returns | Name | Summary | 
+| :-: | :- | :- | 
+| `BoundingBox` | [GetBoundingBox](ACadSharp.Entities.Ray.GetBoundingBox) |  | 
 

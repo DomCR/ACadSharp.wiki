@@ -1,6 +1,6 @@
 # Style Property
 
-Dimension Style
+Dimension Style.
 
 ## Definition
 

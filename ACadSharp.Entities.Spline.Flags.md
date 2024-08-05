@@ -1,6 +1,6 @@
 # Flags Property
 
-Spline flags
+Spline flags.
 
 ## Definition
 

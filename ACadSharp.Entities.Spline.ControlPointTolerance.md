@@ -1,6 +1,6 @@
 # ControlPointTolerance Property
 
-Control-point tolerance
+Control-point tolerance.
 
 ## Definition
 

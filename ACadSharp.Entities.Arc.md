@@ -29,3 +29,9 @@ public class Arc
 | `Double` | [StartAngle](ACadSharp.Entities.Arc.StartAngle) | The start angle in radians. | 
 | `String` | [SubclassMarker](ACadSharp.Entities.Arc.SubclassMarker) |  | 
 
+## Methods
+
+| Returns | Name | Summary | 
+| :-: | :- | :- | 
+| `Void` | [GetEndVertices(CSMath.XYZ@, CSMath.XYZ@)](ACadSharp.Entities.Arc.GetEndVertices(CSMath.XYZ@,_CSMath.XYZ@)) | Process the 2 points limiting the arc segment | 
+

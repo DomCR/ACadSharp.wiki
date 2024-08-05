@@ -1,6 +1,6 @@
 # InsertionPoint Property
 
-Insertion point (in WCS)
+Insertion point (in WCS).
 
 ## Definition
 

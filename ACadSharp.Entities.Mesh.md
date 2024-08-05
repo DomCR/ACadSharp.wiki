@@ -33,3 +33,9 @@ public class Mesh
 | `Int16` | [Version](ACadSharp.Entities.Mesh.Version) | Version number | 
 | `List<XYZ>` | [Vertices](ACadSharp.Entities.Mesh.Vertices) | Vertex count of level 0 | 
 
+## Methods
+
+| Returns | Name | Summary | 
+| :-: | :- | :- | 
+| `BoundingBox` | [GetBoundingBox](ACadSharp.Entities.Mesh.GetBoundingBox) |  | 
+

@@ -30,3 +30,9 @@ public class DimensionRadius
 | `ObjectType` | [ObjectType](ACadSharp.Entities.DimensionRadius.ObjectType) |  | 
 | `String` | [SubclassMarker](ACadSharp.Entities.DimensionRadius.SubclassMarker) |  | 
 
+## Methods
+
+| Returns | Name | Summary | 
+| :-: | :- | :- | 
+| `BoundingBox` | [GetBoundingBox](ACadSharp.Entities.DimensionRadius.GetBoundingBox) |  | 
+

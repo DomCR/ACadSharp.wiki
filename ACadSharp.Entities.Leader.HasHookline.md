@@ -1,6 +1,6 @@
 # HasHookline Property
 
-Hookline flag
+Hookline flag.
 
 ## Definition
 

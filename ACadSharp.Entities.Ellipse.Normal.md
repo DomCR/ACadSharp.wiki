@@ -1,6 +1,6 @@
 # Normal Property
 
-Extrusion direction
+Extrusion direction.
 
 ## Definition
 

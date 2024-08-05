@@ -1,6 +1,6 @@
 # ShapeStyle Property
 
-Shape name
+Shape name.
 
 ## Definition
 

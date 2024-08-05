@@ -31,3 +31,9 @@ public class DimensionAngular3Pt
 | `XYZ` | [SecondPoint](ACadSharp.Entities.DimensionAngular3Pt.SecondPoint) | Definition point for linear and angular dimensions (in WCS) | 
 | `String` | [SubclassMarker](ACadSharp.Entities.DimensionAngular3Pt.SubclassMarker) |  | 
 
+## Methods
+
+| Returns | Name | Summary | 
+| :-: | :- | :- | 
+| `BoundingBox` | [GetBoundingBox](ACadSharp.Entities.DimensionAngular3Pt.GetBoundingBox) |  | 
+

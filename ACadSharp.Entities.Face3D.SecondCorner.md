@@ -1,6 +1,6 @@
 # SecondCorner Property
 
-Second corner(in WCS)
+Second corner(in WCS).
 
 ## Definition
 

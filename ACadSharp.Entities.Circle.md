@@ -31,3 +31,9 @@ public class Circle
 | `String` | [SubclassMarker](ACadSharp.Entities.Circle.SubclassMarker) |  | 
 | `Double` | [Thickness](ACadSharp.Entities.Circle.Thickness) | Specifies the distance a 2D object is extruded above or below its elevation. | 
 
+## Methods
+
+| Returns | Name | Summary | 
+| :-: | :- | :- | 
+| `BoundingBox` | [GetBoundingBox](ACadSharp.Entities.Circle.GetBoundingBox) |  | 
+

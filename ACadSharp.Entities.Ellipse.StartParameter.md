@@ -1,6 +1,6 @@
 # StartParameter Property
 
-Start parameter
+Start parameter.
 
 ## Definition
 

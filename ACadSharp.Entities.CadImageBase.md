@@ -1,6 +1,6 @@
 # CadImageBase Class
 
-
+Common base class for <see cref="T:ACadSharp.Entities.RasterImage" /> and <see cref="T:ACadSharp.Entities.Wipeout" />.
 
 ## Definition
 
@@ -37,4 +37,5 @@ public abstractclass CadImageBase
 | Returns | Name | Summary | 
 | :-: | :- | :- | 
 | `CadObject` | [Clone](ACadSharp.Entities.CadImageBase.Clone) |  | 
+| `BoundingBox` | [GetBoundingBox](ACadSharp.Entities.CadImageBase.GetBoundingBox) |  | 
 

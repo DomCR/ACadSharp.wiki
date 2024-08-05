@@ -1,6 +1,6 @@
 # ThirdCorner Property
 
-Third corner(in WCS)
+Third corner(in WCS).
 
 ## Definition
 

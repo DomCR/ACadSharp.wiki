@@ -1,6 +1,6 @@
 # ControlPoints Property
 
-Number of control points (in WCS)
+Number of control points (in WCS).
 
 ## Definition
 

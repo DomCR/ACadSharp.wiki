@@ -1,6 +1,6 @@
 # EndParameter Property
 
-End parameter
+End parameter.
 
 ## Definition
 

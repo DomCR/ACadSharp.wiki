@@ -33,3 +33,9 @@ it gives the angle of the extension lines |
 | `XYZ` | [SecondPoint](ACadSharp.Entities.DimensionAligned.SecondPoint) | Definition point for linear and angular dimensions(in WCS) | 
 | `String` | [SubclassMarker](ACadSharp.Entities.DimensionAligned.SubclassMarker) |  | 
 
+## Methods
+
+| Returns | Name | Summary | 
+| :-: | :- | :- | 
+| `BoundingBox` | [GetBoundingBox](ACadSharp.Entities.DimensionAligned.GetBoundingBox) |  | 
+

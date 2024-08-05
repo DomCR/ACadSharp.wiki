@@ -1,6 +1,6 @@
 # Rotation Property
 
-Rotation angle
+Rotation angle.
 
 ## Definition
 

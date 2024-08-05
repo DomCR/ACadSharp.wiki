@@ -1,6 +1,6 @@
 # AssociatedAnnotation Property
 
-Hard reference to associated annotation (mtext, tolerance, or insert entity)
+Hard reference to associated annotation (mtext, tolerance, or insert entity).
 
 ## Definition
 

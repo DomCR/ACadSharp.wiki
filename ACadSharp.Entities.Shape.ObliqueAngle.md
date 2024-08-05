@@ -1,6 +1,6 @@
 # ObliqueAngle Property
 
-Oblique angle
+Oblique angle.
 
 ## Definition
 

@@ -1,6 +1,6 @@
 # Vertices Property
 
-Vertices in leader
+Vertices in leader.
 
 ## Definition
 

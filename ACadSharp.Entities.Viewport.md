@@ -69,4 +69,5 @@ public class Viewport
 | Returns | Name | Summary | 
 | :-: | :- | :- | 
 | `CadObject` | [Clone](ACadSharp.Entities.Viewport.Clone) |  | 
+| `BoundingBox` | [GetBoundingBox](ACadSharp.Entities.Viewport.GetBoundingBox) |  | 
 

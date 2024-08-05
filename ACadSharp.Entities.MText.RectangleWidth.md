@@ -1,6 +1,6 @@
 # RectangleWidth Property
 
-Reference rectangle width
+Reference rectangle width.
 
 ## Definition
 

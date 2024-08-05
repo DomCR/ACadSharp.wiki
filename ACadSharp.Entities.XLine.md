@@ -23,9 +23,15 @@ public class XLine
 
 | Returns | Name | Summary | 
 | :-: | :- | :- | 
-| `XYZ` | [Direction](ACadSharp.Entities.XLine.Direction) | Unit direction vector(in WCS) | 
-| `XYZ` | [FirstPoint](ACadSharp.Entities.XLine.FirstPoint) | First point(in WCS) | 
+| `XYZ` | [Direction](ACadSharp.Entities.XLine.Direction) | Unit direction vector(in WCS). | 
+| `XYZ` | [FirstPoint](ACadSharp.Entities.XLine.FirstPoint) | First point(in WCS). | 
 | `String` | [ObjectName](ACadSharp.Entities.XLine.ObjectName) |  | 
 | `ObjectType` | [ObjectType](ACadSharp.Entities.XLine.ObjectType) |  | 
 | `String` | [SubclassMarker](ACadSharp.Entities.XLine.SubclassMarker) |  | 
+
+## Methods
+
+| Returns | Name | Summary | 
+| :-: | :- | :- | 
+| `BoundingBox` | [GetBoundingBox](ACadSharp.Entities.XLine.GetBoundingBox) |  | 
 

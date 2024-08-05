@@ -1,6 +1,6 @@
 # TextHeight Property
 
-Text annotation height
+Text annotation height.
 
 ## Definition
 

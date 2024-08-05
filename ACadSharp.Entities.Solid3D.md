@@ -27,3 +27,9 @@ public class Solid3D
 | `ObjectType` | [ObjectType](ACadSharp.Entities.Solid3D.ObjectType) |  | 
 | `String` | [SubclassMarker](ACadSharp.Entities.Solid3D.SubclassMarker) |  | 
 
+## Methods
+
+| Returns | Name | Summary | 
+| :-: | :- | :- | 
+| `BoundingBox` | [GetBoundingBox](ACadSharp.Entities.Solid3D.GetBoundingBox) |  | 
+

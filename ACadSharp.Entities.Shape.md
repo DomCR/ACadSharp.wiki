@@ -23,21 +23,22 @@ public class Shape
 
 | Returns | Name | Summary | 
 | :-: | :- | :- | 
-| `XYZ` | [InsertionPoint](ACadSharp.Entities.Shape.InsertionPoint) | Insertion point (in WCS) | 
-| `XYZ` | [Normal](ACadSharp.Entities.Shape.Normal) | Extrusion direction | 
+| `XYZ` | [InsertionPoint](ACadSharp.Entities.Shape.InsertionPoint) | Insertion point (in WCS). | 
+| `XYZ` | [Normal](ACadSharp.Entities.Shape.Normal) | Extrusion direction. | 
 | `String` | [ObjectName](ACadSharp.Entities.Shape.ObjectName) |  | 
 | `ObjectType` | [ObjectType](ACadSharp.Entities.Shape.ObjectType) |  | 
-| `Double` | [ObliqueAngle](ACadSharp.Entities.Shape.ObliqueAngle) | Oblique angle | 
-| `Double` | [RelativeXScale](ACadSharp.Entities.Shape.RelativeXScale) | Relative X scale factor | 
-| `Double` | [Rotation](ACadSharp.Entities.Shape.Rotation) | Rotation angle | 
-| `TextStyle` | [ShapeStyle](ACadSharp.Entities.Shape.ShapeStyle) | Shape name | 
-| `Double` | [Size](ACadSharp.Entities.Shape.Size) | Size | 
+| `Double` | [ObliqueAngle](ACadSharp.Entities.Shape.ObliqueAngle) | Oblique angle. | 
+| `Double` | [RelativeXScale](ACadSharp.Entities.Shape.RelativeXScale) | Relative X scale factor. | 
+| `Double` | [Rotation](ACadSharp.Entities.Shape.Rotation) | Rotation angle. | 
+| `TextStyle` | [ShapeStyle](ACadSharp.Entities.Shape.ShapeStyle) | Shape name. | 
+| `Double` | [Size](ACadSharp.Entities.Shape.Size) | Size. | 
 | `String` | [SubclassMarker](ACadSharp.Entities.Shape.SubclassMarker) |  | 
-| `Double` | [Thickness](ACadSharp.Entities.Shape.Thickness) | Thickness | 
+| `Double` | [Thickness](ACadSharp.Entities.Shape.Thickness) | Thickness. | 
 
 ## Methods
 
 | Returns | Name | Summary | 
 | :-: | :- | :- | 
 | `CadObject` | [Clone](ACadSharp.Entities.Shape.Clone) |  | 
+| `BoundingBox` | [GetBoundingBox](ACadSharp.Entities.Shape.GetBoundingBox) |  | 
 

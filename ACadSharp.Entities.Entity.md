@@ -33,5 +33,6 @@ The special name BYBLOCK indicates a floating linetype (optional) |
 | Returns | Name | Summary | 
 | :-: | :- | :- | 
 | `CadObject` | [Clone](ACadSharp.Entities.Entity.Clone) |  | 
+| `BoundingBox` | [GetBoundingBox](ACadSharp.Entities.Entity.GetBoundingBox) | Gets the bounding box aligned with the axis XYZ that ocupies this entity | 
 | `Void` | [MatchProperties(ACadSharp.Entities.IEntity)](ACadSharp.Entities.Entity.MatchProperties(ACadSharp.Entities.IEntity)) |  | 
 

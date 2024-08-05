@@ -150,4 +150,5 @@ when the <see cref="F:ACadSharp.Entities.MultiLeaderPropertyOverrideFlags.TextTo
 | Returns | Name | Summary | 
 | :-: | :- | :- | 
 | `CadObject` | [Clone](ACadSharp.Entities.MultiLeader.Clone) |  | 
+| `BoundingBox` | [GetBoundingBox](ACadSharp.Entities.MultiLeader.GetBoundingBox) |  | 
 

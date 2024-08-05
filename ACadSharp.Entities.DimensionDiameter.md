@@ -30,3 +30,9 @@ public class DimensionDiameter
 | `ObjectType` | [ObjectType](ACadSharp.Entities.DimensionDiameter.ObjectType) |  | 
 | `String` | [SubclassMarker](ACadSharp.Entities.DimensionDiameter.SubclassMarker) |  | 
 
+## Methods
+
+| Returns | Name | Summary | 
+| :-: | :- | :- | 
+| `BoundingBox` | [GetBoundingBox](ACadSharp.Entities.DimensionDiameter.GetBoundingBox) |  | 
+

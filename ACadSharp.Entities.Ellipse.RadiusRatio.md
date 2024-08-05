@@ -1,6 +1,6 @@
 # RadiusRatio Property
 
-Ratio of minor axis to major axis
+Ratio of minor axis to major axis.
 
 ## Definition
 

@@ -31,3 +31,9 @@ public class DimensionOrdinate
 | `ObjectType` | [ObjectType](ACadSharp.Entities.DimensionOrdinate.ObjectType) |  | 
 | `String` | [SubclassMarker](ACadSharp.Entities.DimensionOrdinate.SubclassMarker) |  | 
 
+## Methods
+
+| Returns | Name | Summary | 
+| :-: | :- | :- | 
+| `BoundingBox` | [GetBoundingBox](ACadSharp.Entities.DimensionOrdinate.GetBoundingBox) |  | 
+

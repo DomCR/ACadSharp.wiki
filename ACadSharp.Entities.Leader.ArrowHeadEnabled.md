@@ -1,6 +1,6 @@
 # ArrowHeadEnabled Property
 
-Arrowhead flag
+Arrowhead flag.
 
 ## Definition
 

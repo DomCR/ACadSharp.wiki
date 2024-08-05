@@ -41,8 +41,8 @@ This value will always be equal to or less than the value of group code 41  |
 | `XYZ` | [Normal](ACadSharp.Entities.MText.Normal) | Specifies the three-dimensional normal unit vector for the object. | 
 | `String` | [ObjectName](ACadSharp.Entities.MText.ObjectName) |  | 
 | `ObjectType` | [ObjectType](ACadSharp.Entities.MText.ObjectType) |  | 
-| `Double` | [RectangleHeight](ACadSharp.Entities.MText.RectangleHeight) | Reference rectangle height | 
-| `Double` | [RectangleWidth](ACadSharp.Entities.MText.RectangleWidth) | Reference rectangle width | 
+| `Double` | [RectangleHeight](ACadSharp.Entities.MText.RectangleHeight) | Reference rectangle height. | 
+| `Double` | [RectangleWidth](ACadSharp.Entities.MText.RectangleWidth) | Reference rectangle width. | 
 | `Double` | [Rotation](ACadSharp.Entities.MText.Rotation) | Specifies the rotation angle for the object. | 
 | `TextStyle` | [Style](ACadSharp.Entities.MText.Style) | Style of this text entity. | 
 | `String` | [SubclassMarker](ACadSharp.Entities.MText.SubclassMarker) |  | 
@@ -54,4 +54,5 @@ This value will always be equal to or less than the value of group code 41  |
 | Returns | Name | Summary | 
 | :-: | :- | :- | 
 | `CadObject` | [Clone](ACadSharp.Entities.MText.Clone) |  | 
+| `BoundingBox` | [GetBoundingBox](ACadSharp.Entities.MText.GetBoundingBox) |  | 
 

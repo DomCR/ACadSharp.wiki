@@ -1,6 +1,6 @@
 # Flags Property
 
-Invisible edge flags
+Invisible edge flags.
 
 ## Definition
 

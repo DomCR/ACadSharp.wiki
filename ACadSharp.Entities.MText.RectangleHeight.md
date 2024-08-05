@@ -1,6 +1,6 @@
 # RectangleHeight Property
 
-Reference rectangle height
+Reference rectangle height.
 
 ## Definition
 

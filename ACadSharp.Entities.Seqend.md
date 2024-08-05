@@ -24,3 +24,9 @@ public class Seqend
 | `String` | [ObjectName](ACadSharp.Entities.Seqend.ObjectName) |  | 
 | `ObjectType` | [ObjectType](ACadSharp.Entities.Seqend.ObjectType) |  | 
 
+## Methods
+
+| Returns | Name | Summary | 
+| :-: | :- | :- | 
+| `BoundingBox` | [GetBoundingBox](ACadSharp.Entities.Seqend.GetBoundingBox) |  | 
+

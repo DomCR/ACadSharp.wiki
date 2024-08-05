@@ -1,6 +1,6 @@
 # Size Property
 
-Size
+Size.
 
 ## Definition
 

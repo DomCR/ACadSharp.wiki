@@ -32,3 +32,9 @@ public class Tolerance
 | `String` | [SubclassMarker](ACadSharp.Entities.Tolerance.SubclassMarker) |  | 
 | `String` | [Text](ACadSharp.Entities.Tolerance.Text) | Visual representation of the tolerance | 
 
+## Methods
+
+| Returns | Name | Summary | 
+| :-: | :- | :- | 
+| `BoundingBox` | [GetBoundingBox](ACadSharp.Entities.Tolerance.GetBoundingBox) |  | 
+

@@ -23,19 +23,25 @@ public class Spline
 
 | Returns | Name | Summary | 
 | :-: | :- | :- | 
-| `List<XYZ>` | [ControlPoints](ACadSharp.Entities.Spline.ControlPoints) | Number of control points (in WCS) | 
-| `Double` | [ControlPointTolerance](ACadSharp.Entities.Spline.ControlPointTolerance) | Control-point tolerance | 
-| `Int32` | [Degree](ACadSharp.Entities.Spline.Degree) | Degree of the spline curve | 
-| `XYZ` | [EndTangent](ACadSharp.Entities.Spline.EndTangent) | End tangent—may be omitted in WCS | 
-| `List<XYZ>` | [FitPoints](ACadSharp.Entities.Spline.FitPoints) | Number of fit points (in WCS) | 
-| `Double` | [FitTolerance](ACadSharp.Entities.Spline.FitTolerance) | Fit tolerance | 
-| `SplineFlags` | [Flags](ACadSharp.Entities.Spline.Flags) | Spline flags | 
-| `List<Double>` | [Knots](ACadSharp.Entities.Spline.Knots) | Number of knots | 
-| `Double` | [KnotTolerance](ACadSharp.Entities.Spline.KnotTolerance) | Knot tolerance | 
+| `List<XYZ>` | [ControlPoints](ACadSharp.Entities.Spline.ControlPoints) | Number of control points (in WCS). | 
+| `Double` | [ControlPointTolerance](ACadSharp.Entities.Spline.ControlPointTolerance) | Control-point tolerance. | 
+| `Int32` | [Degree](ACadSharp.Entities.Spline.Degree) | Degree of the spline curve. | 
+| `XYZ` | [EndTangent](ACadSharp.Entities.Spline.EndTangent) | End tangent—may be omitted in WCS. | 
+| `List<XYZ>` | [FitPoints](ACadSharp.Entities.Spline.FitPoints) | Number of fit points (in WCS). | 
+| `Double` | [FitTolerance](ACadSharp.Entities.Spline.FitTolerance) | Fit tolerance. | 
+| `SplineFlags` | [Flags](ACadSharp.Entities.Spline.Flags) | Spline flags. | 
+| `List<Double>` | [Knots](ACadSharp.Entities.Spline.Knots) | Number of knots. | 
+| `Double` | [KnotTolerance](ACadSharp.Entities.Spline.KnotTolerance) | Knot tolerance. | 
 | `XYZ` | [Normal](ACadSharp.Entities.Spline.Normal) | Specifies the three-dimensional normal unit vector for the object. | 
 | `String` | [ObjectName](ACadSharp.Entities.Spline.ObjectName) |  | 
 | `ObjectType` | [ObjectType](ACadSharp.Entities.Spline.ObjectType) |  | 
-| `XYZ` | [StartTangent](ACadSharp.Entities.Spline.StartTangent) | Start tangent—may be omitted in WCS | 
+| `XYZ` | [StartTangent](ACadSharp.Entities.Spline.StartTangent) | Start tangent—may be omitted in WCS. | 
 | `String` | [SubclassMarker](ACadSharp.Entities.Spline.SubclassMarker) |  | 
-| `List<Double>` | [Weights](ACadSharp.Entities.Spline.Weights) | Weight(if not 1); with multiple group pairs, they are present if all are not 1 | 
+| `List<Double>` | [Weights](ACadSharp.Entities.Spline.Weights) | Weight(if not 1); with multiple group pairs, they are present if all are not 1. | 
+
+## Methods
+
+| Returns | Name | Summary | 
+| :-: | :- | :- | 
+| `BoundingBox` | [GetBoundingBox](ACadSharp.Entities.Spline.GetBoundingBox) |  | 
 

@@ -1,6 +1,6 @@
 # Degree Property
 
-Degree of the spline curve
+Degree of the spline curve.
 
 ## Definition
 

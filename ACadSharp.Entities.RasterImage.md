@@ -27,9 +27,3 @@ public class RasterImage
 | `ObjectType` | [ObjectType](ACadSharp.Entities.RasterImage.ObjectType) |  | 
 | `String` | [SubclassMarker](ACadSharp.Entities.RasterImage.SubclassMarker) |  | 
 
-## Methods
-
-| Returns | Name | Summary | 
-| :-: | :- | :- | 
-| `Void` | [SetImageDefinition(ACadSharp.Objects.ImageDefinition)](ACadSharp.Entities.RasterImage.SetImageDefinition(ACadSharp.Objects.ImageDefinition)) | Set the image definition | 
-

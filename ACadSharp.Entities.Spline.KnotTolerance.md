@@ -1,6 +1,6 @@
 # KnotTolerance Property
 
-Knot tolerance
+Knot tolerance.
 
 ## Definition
 

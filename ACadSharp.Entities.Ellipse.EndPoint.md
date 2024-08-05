@@ -1,6 +1,6 @@
 # EndPoint Property
 
-Endpoint of major axis, relative to the center (in WCS)
+Endpoint of major axis, relative to the center (in WCS).
 
 ## Definition
 

@@ -25,3 +25,9 @@ public class UnknownEntity
 | `ObjectType` | [ObjectType](ACadSharp.Entities.UnknownEntity.ObjectType) |  | 
 | `String` | [SubclassMarker](ACadSharp.Entities.UnknownEntity.SubclassMarker) |  | 
 
+## Methods
+
+| Returns | Name | Summary | 
+| :-: | :- | :- | 
+| `BoundingBox` | [GetBoundingBox](ACadSharp.Entities.UnknownEntity.GetBoundingBox) |  | 
+

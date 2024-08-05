@@ -1,6 +1,6 @@
 # Knots Property
 
-Number of knots
+Number of knots.
 
 ## Definition
 

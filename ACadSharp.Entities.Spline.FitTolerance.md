@@ -1,6 +1,6 @@
 # FitTolerance Property
 
-Fit tolerance
+Fit tolerance.
 
 ## Definition
 

@@ -1,6 +1,6 @@
 # TextWidth Property
 
-Text annotation width
+Text annotation width.
 
 ## Definition
 

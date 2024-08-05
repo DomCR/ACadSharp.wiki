@@ -38,4 +38,5 @@ public class Block
 | Returns | Name | Summary | 
 | :-: | :- | :- | 
 | `CadObject` | [Clone](ACadSharp.Blocks.Block.Clone) |  | 
+| `BoundingBox` | [GetBoundingBox](ACadSharp.Blocks.Block.GetBoundingBox) |  | 
 

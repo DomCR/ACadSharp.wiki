@@ -1,6 +1,6 @@
 # RelativeXScale Property
 
-Relative X scale factor
+Relative X scale factor.
 
 ## Definition
 

@@ -1,6 +1,6 @@
 # Weights Property
 
-Weight(if not 1); with multiple group pairs, they are present if all are not 1
+Weight(if not 1); with multiple group pairs, they are present if all are not 1.
 
 ## Definition
 

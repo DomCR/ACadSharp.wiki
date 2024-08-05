@@ -46,4 +46,5 @@ public class Hatch
 | Returns | Name | Summary | 
 | :-: | :- | :- | 
 | `CadObject` | [Clone](ACadSharp.Entities.Hatch.Clone) |  | 
+| `BoundingBox` | [GetBoundingBox](ACadSharp.Entities.Hatch.GetBoundingBox) |  | 
 

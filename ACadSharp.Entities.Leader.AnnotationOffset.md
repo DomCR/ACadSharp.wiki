@@ -1,6 +1,6 @@
 # AnnotationOffset Property
 
-Offset of last leader vertex from annotation placement point
+Offset of last leader vertex from annotation placement point.
 
 ## Definition
 

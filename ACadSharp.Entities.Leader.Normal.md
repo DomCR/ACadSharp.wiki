@@ -1,6 +1,6 @@
 # Normal Property
 
-Normal vector
+Normal vector.
 
 ## Definition
 

@@ -1,6 +1,6 @@
 # BlockOffset Property
 
-Offset of last leader vertex from block reference insertion point
+Offset of last leader vertex from block reference insertion point.
 
 ## Definition
 

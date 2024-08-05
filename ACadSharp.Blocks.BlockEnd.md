@@ -32,4 +32,5 @@ public class BlockEnd
 | Returns | Name | Summary | 
 | :-: | :- | :- | 
 | `CadObject` | [Clone](ACadSharp.Blocks.BlockEnd.Clone) |  | 
+| `BoundingBox` | [GetBoundingBox](ACadSharp.Blocks.BlockEnd.GetBoundingBox) |  | 
 

@@ -1,6 +1,6 @@
 # FitPoints Property
 
-Number of fit points (in WCS)
+Number of fit points (in WCS).
 
 ## Definition
 

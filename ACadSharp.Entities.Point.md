@@ -31,3 +31,9 @@ public class Point
 | `String` | [SubclassMarker](ACadSharp.Entities.Point.SubclassMarker) |  | 
 | `Double` | [Thickness](ACadSharp.Entities.Point.Thickness) | Specifies the distance a 2D object is extruded above or below its elevation. | 
 
+## Methods
+
+| Returns | Name | Summary | 
+| :-: | :- | :- | 
+| `BoundingBox` | [GetBoundingBox](ACadSharp.Entities.Point.GetBoundingBox) |  | 
+

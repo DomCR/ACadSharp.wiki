@@ -39,4 +39,5 @@ public class LwPolyline
 | Returns | Name | Summary | 
 | :-: | :- | :- | 
 | `IEnumerable<Entity>` | [Explode](ACadSharp.Entities.LwPolyline.Explode) |  | 
+| `BoundingBox` | [GetBoundingBox](ACadSharp.Entities.LwPolyline.GetBoundingBox) |  | 
 

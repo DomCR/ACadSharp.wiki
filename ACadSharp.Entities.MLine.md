@@ -39,4 +39,5 @@ public class MLine
 | Returns | Name | Summary | 
 | :-: | :- | :- | 
 | `CadObject` | [Clone](ACadSharp.Entities.MLine.Clone) |  | 
+| `BoundingBox` | [GetBoundingBox](ACadSharp.Entities.MLine.GetBoundingBox) |  | 
 

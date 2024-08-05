@@ -35,4 +35,5 @@ public abstractclass Polyline
 | :-: | :- | :- | 
 | `CadObject` | [Clone](ACadSharp.Entities.Polyline.Clone) |  | 
 | `IEnumerable<Entity>` | [Explode](ACadSharp.Entities.Polyline.Explode) |  | 
+| `BoundingBox` | [GetBoundingBox](ACadSharp.Entities.Polyline.GetBoundingBox) |  | 
 

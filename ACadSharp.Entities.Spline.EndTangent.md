@@ -1,6 +1,6 @@
 # EndTangent Property
 
-End tangent—may be omitted in WCS
+End tangent—may be omitted in WCS.
 
 ## Definition
 

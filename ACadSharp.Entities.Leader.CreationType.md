@@ -1,6 +1,6 @@
 # CreationType Property
 
-Leader creation flag, AssociatedAnnotation type
+Leader creation flag, AssociatedAnnotation type.
 
 ## Definition
 

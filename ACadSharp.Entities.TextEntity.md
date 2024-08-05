@@ -45,4 +45,5 @@ public class TextEntity
 | Returns | Name | Summary | 
 | :-: | :- | :- | 
 | `CadObject` | [Clone](ACadSharp.Entities.TextEntity.Clone) |  | 
+| `BoundingBox` | [GetBoundingBox](ACadSharp.Entities.TextEntity.GetBoundingBox) |  | 
 

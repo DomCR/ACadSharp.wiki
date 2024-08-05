@@ -26,3 +26,9 @@ public abstractclass Vertex
 | `String` | [ObjectName](ACadSharp.Entities.Vertex.ObjectName) |  | 
 | `Double` | [StartWidth](ACadSharp.Entities.Vertex.StartWidth) | Starting width | 
 
+## Methods
+
+| Returns | Name | Summary | 
+| :-: | :- | :- | 
+| `BoundingBox` | [GetBoundingBox](ACadSharp.Entities.Vertex.GetBoundingBox) |  | 
+

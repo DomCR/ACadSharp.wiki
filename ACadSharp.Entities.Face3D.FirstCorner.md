@@ -1,6 +1,6 @@
 # FirstCorner Property
 
-First corner(in WCS)
+First corner(in WCS).
 
 ## Definition
 

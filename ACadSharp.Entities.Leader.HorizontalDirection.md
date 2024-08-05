@@ -1,6 +1,6 @@
 # HorizontalDirection Property
 
-Horizontal direction for leader
+Horizontal direction for leader.
 
 ## Definition
 

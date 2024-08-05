@@ -1,6 +1,6 @@
 # Direction Property
 
-Unit direction vector(in WCS)
+Unit direction vector(in WCS).
 
 ## Definition
 

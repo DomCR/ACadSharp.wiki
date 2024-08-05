@@ -1,6 +1,6 @@
 # StartTangent Property
 
-Start tangent—may be omitted in WCS
+Start tangent—may be omitted in WCS.
 
 ## Definition
 

@@ -1,6 +1,6 @@
 # HookLineDirection Property
 
-Hookline direction flag
+Hookline direction flag.
 
 ## Definition
 

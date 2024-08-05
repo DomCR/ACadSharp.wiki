@@ -1,6 +1,6 @@
 # StartPoint Property
 
-Start point(in WCS)
+Start point(in WCS).
 
 ## Definition
 

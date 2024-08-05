@@ -33,3 +33,9 @@ public class Solid
 | `Double` | [Thickness](ACadSharp.Entities.Solid.Thickness) | Specifies the distance a 2D object is extruded above or below its elevation. | 
 | `XYZ` | [ThirdCorner](ACadSharp.Entities.Solid.ThirdCorner) |  | 
 
+## Methods
+
+| Returns | Name | Summary | 
+| :-: | :- | :- | 
+| `BoundingBox` | [GetBoundingBox](ACadSharp.Entities.Solid.GetBoundingBox) |  | 
+

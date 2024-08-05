@@ -1,6 +1,6 @@
 # FirstPoint Property
 
-First point(in WCS)
+First point(in WCS).
 
 ## Definition
 

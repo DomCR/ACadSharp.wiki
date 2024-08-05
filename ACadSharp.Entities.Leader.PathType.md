@@ -1,6 +1,6 @@
 # PathType Property
 
-Leader Path Type
+Leader Path Type.
 
 ## Definition
 
