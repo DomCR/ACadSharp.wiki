@@ -16,6 +16,7 @@ public class Material
 
 | Returns | Name | Summary | 
 | :-: | :- | :- | 
+| `String` | [ObjectName](ACadSharp.Objects.Material.ObjectName) |  | 
 | `ObjectType` | [ObjectType](ACadSharp.Objects.Material.ObjectType) |  | 
 | `String` | [SubclassMarker](ACadSharp.Objects.Material.SubclassMarker) |  | 
 

@@ -61,6 +61,7 @@
 | [MText](ACadSharp.Entities.MText) | Represents a <see cref="T:ACadSharp.Entities.MText" /> entity. | 
 | [MultiLeader](ACadSharp.Entities.MultiLeader) | Represents a <see cref="T:ACadSharp.Entities.MultiLeader" /> entity. | 
 | [MultiLeaderPropertyOverrideFlags](ACadSharp.Entities.MultiLeaderPropertyOverrideFlags) |  | 
+| [PdfUnderlay](ACadSharp.Entities.PdfUnderlay) | Represents a <see cref="T:ACadSharp.Entities.PdfUnderlay" /> entity. | 
 | [Point](ACadSharp.Entities.Point) | Represents a <see cref="T:ACadSharp.Entities.Point" /> entity. | 
 | [PolyfaceMesh](ACadSharp.Entities.PolyfaceMesh) | Represents a <see cref="T:ACadSharp.Entities.PolyfaceMesh" /> entity. | 
 | [Polyline](ACadSharp.Entities.Polyline) | Represents a <see cref="T:ACadSharp.Entities.Polyline" /> entity | 
@@ -83,6 +84,8 @@
 | [TextMirrorFlag](ACadSharp.Entities.TextMirrorFlag) |  | 
 | [TextVerticalAlignmentType](ACadSharp.Entities.TextVerticalAlignmentType) | Text vertical justification. | 
 | [Tolerance](ACadSharp.Entities.Tolerance) | Represents a <see cref="T:ACadSharp.Entities.Tolerance" /> entity. | 
+| [UnderlayDisplayFlags](ACadSharp.Entities.UnderlayDisplayFlags) | Underlay display options. | 
+| [UnderlayEntity](ACadSharp.Entities.UnderlayEntity) | Common base class for all underlay entities, like <see cref="T:ACadSharp.Entities.PdfUnderlay" />. | 
 | [UnknownEntity](ACadSharp.Entities.UnknownEntity) | Class that holds the basic information for an unknown entity | 
 | [Vertex](ACadSharp.Entities.Vertex) | Represents a base type for Vertex entities | 
 | [Vertex2D](ACadSharp.Entities.Vertex2D) | Represents a <see cref="T:ACadSharp.Entities.Vertex2D" /> entity | 

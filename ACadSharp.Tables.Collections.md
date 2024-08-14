@@ -7,6 +7,7 @@
 | [AppIdsTable](ACadSharp.Tables.Collections.AppIdsTable) |  | 
 | [BlockRecordsTable](ACadSharp.Tables.Collections.BlockRecordsTable) |  | 
 | [DimensionStylesTable](ACadSharp.Tables.Collections.DimensionStylesTable) |  | 
+| [ITable](ACadSharp.Tables.Collections.ITable) |  | 
 | [LayersTable](ACadSharp.Tables.Collections.LayersTable) |  | 
 | [LineTypesTable](ACadSharp.Tables.Collections.LineTypesTable) |  | 
 | [Table\<T\>](ACadSharp.Tables.Collections.Table_T_) |  | 

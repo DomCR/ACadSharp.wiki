@@ -33,6 +33,7 @@ object, that are embedded into the MultiLeader entity. |
 | [MultiLeaderStyle](ACadSharp.Objects.MultiLeaderStyle) | Represents a <see cref="T:ACadSharp.Objects.MultiLeaderStyle" /> object. | 
 | [NonGraphicalObject](ACadSharp.Objects.NonGraphicalObject) | The standard class for a basic CAD non-graphical object. | 
 | [PaperMargin](ACadSharp.Objects.PaperMargin) | Represents the unprintable margins of a paper.  | 
+| [PdfUnderlayDefinition](ACadSharp.Objects.PdfUnderlayDefinition) | Represents a <see cref="T:ACadSharp.Objects.PdfUnderlayDefinition" /> object | 
 | [PlotFlags](ACadSharp.Objects.PlotFlags) | Defines the plot settings flag. | 
 | [PlotPaperUnits](ACadSharp.Objects.PlotPaperUnits) | Plot paper units | 
 | [PlotRotation](ACadSharp.Objects.PlotRotation) | Plot rotation | 
@@ -44,6 +45,7 @@ object, that are embedded into the MultiLeader entity. |
 | [ShadePlotMode](ACadSharp.Objects.ShadePlotMode) | Defines the shade plot mode | 
 | [ShadePlotResolutionMode](ACadSharp.Objects.ShadePlotResolutionMode) | Defines the shade plot resolution mode. | 
 | [SortEntitiesTable](ACadSharp.Objects.SortEntitiesTable) | Represents a <see cref="T:ACadSharp.Objects.SortEntitiesTable" /> object | 
+| [UnderlayDefinition](ACadSharp.Objects.UnderlayDefinition) | Common base class for all underlay definitions, like <see cref="T:ACadSharp.Objects.PdfUnderlayDefinition" />. | 
 | [VisualStyle](ACadSharp.Objects.VisualStyle) | Represents a <see cref="T:ACadSharp.Objects.VisualStyle" /> object | 
 | [XRecord](ACadSharp.Objects.XRecord) | Represents a <see cref="T:ACadSharp.Objects.XRecord" /> object | 
 
