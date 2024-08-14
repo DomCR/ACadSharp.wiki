@@ -25,6 +25,7 @@ public abstractclass ObjectDictionaryCollection<T>
 | Returns | Name | Summary | 
 | :-: | :- | :- | 
 | `Void` | [Add(T)](ACadSharp.Objects.Collections.ObjectDictionaryCollection.Add(T)) | Add an entry to the collection | 
+| `Void` | [Clear](ACadSharp.Objects.Collections.ObjectDictionaryCollection.Clear) | Removes all keys and values from the <see cref="T:ACadSharp.Objects.Collections.ObjectDictionaryCollection`1" />. | 
 | `Boolean` | [ContainsKey(System.String)](ACadSharp.Objects.Collections.ObjectDictionaryCollection.ContainsKey(System.String)) | Determines whether the <see cref="T:ACadSharp.Objects.Collections.ObjectDictionaryCollection`1" /> contains the specified key. | 
 | `IEnumerator<T>` | [GetEnumerator](ACadSharp.Objects.Collections.ObjectDictionaryCollection.GetEnumerator) |  | 
 | `Boolean` | [Remove(System.String, T@)](ACadSharp.Objects.Collections.ObjectDictionaryCollection.Remove(System.String,_T@)) | Remove an entry from the collection. | 
