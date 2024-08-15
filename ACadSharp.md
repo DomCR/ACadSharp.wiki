@@ -41,7 +41,7 @@
 | [OnNameChangedArgs](ACadSharp.OnNameChangedArgs) |  | 
 | [OrthographicType](ACadSharp.OrthographicType) | Orthographic type | 
 | [RenderMode](ACadSharp.RenderMode) | Viewport render mode | 
-| [SeqendCollection\<T\>](ACadSharp.SeqendCollection_T_) | Represents a collection of <see cref="T:ACadSharp.CadObject" /> ended by a <see cref="T:ACadSharp.Entities.Seqend" /> entity | 
+| [SeqendCollection\<T\>](ACadSharp.SeqendCollection_T_) | Represents a collection of <see cref="T:ACadSharp.CadObject" /> ended by a <see cref="T:ACadSharp.Entities.Seqend" /> entity. | 
 | [TextAlignmentType](ACadSharp.TextAlignmentType) |  | 
 | [TextAngleType](ACadSharp.TextAngleType) |  | 
 | [TextAttachmentDirectionType](ACadSharp.TextAttachmentDirectionType) |  | 

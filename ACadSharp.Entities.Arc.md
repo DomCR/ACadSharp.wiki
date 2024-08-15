@@ -33,5 +33,6 @@ public class Arc
 
 | Returns | Name | Summary | 
 | :-: | :- | :- | 
-| `Void` | [GetEndVertices(CSMath.XYZ@, CSMath.XYZ@)](ACadSharp.Entities.Arc.GetEndVertices(CSMath.XYZ@,_CSMath.XYZ@)) | Process the 2 points limiting the arc segment | 
+| `Void` | [GetEndVertices(CSMath.XY@, CSMath.XY@)](ACadSharp.Entities.Arc.GetEndVertices(CSMath.XY@,_CSMath.XY@)) | Process the 2 points limiting the arc segment | 
+| `List<XY>` | [PolygonalVertexes(System.Int32)](ACadSharp.Entities.Arc.PolygonalVertexes(System.Int32)) | Converts the arc in a list of vertexes. | 
 

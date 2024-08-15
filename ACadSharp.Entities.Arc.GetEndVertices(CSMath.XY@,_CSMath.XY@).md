@@ -1,4 +1,4 @@
-# GetEndVertices(CSMath.XYZ@, CSMath.XYZ@) Method
+# GetEndVertices(CSMath.XY@, CSMath.XY@) Method
 
 Process the 2 points limiting the arc segment
 
@@ -9,7 +9,7 @@ Process the 2 points limiting the arc segment
 **C#**
 
 ```C#
-public Void GetEndVertices(CSMath.XYZ@, CSMath.XYZ@)
+public Void GetEndVertices(CSMath.XY@, CSMath.XY@)
 ```
 
 ### Return Value

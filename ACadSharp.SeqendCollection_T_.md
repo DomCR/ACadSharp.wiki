@@ -1,6 +1,6 @@
 # SeqendCollection<T> Class
 
-Represents a collection of <see cref="T:ACadSharp.CadObject" /> ended by a <see cref="T:ACadSharp.Entities.Seqend" /> entity
+Represents a collection of <see cref="T:ACadSharp.CadObject" /> ended by a <see cref="T:ACadSharp.Entities.Seqend" /> entity.
 
 ## Definition
 
@@ -17,7 +17,7 @@ public class SeqendCollection<T>
 
 | Returns | Name | Summary | 
 | :-: | :- | :- | 
-| `Seqend` | [Seqend](ACadSharp.SeqendCollection.Seqend) |  | 
+| `Seqend` | [Seqend](ACadSharp.SeqendCollection.Seqend) | Sequence end entity for dxf. | 
 
 ## Methods
 

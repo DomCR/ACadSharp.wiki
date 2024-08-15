@@ -1,6 +1,6 @@
 # Seqend Property
 
-
+Sequence end entity for dxf.
 
 ## Definition
 
