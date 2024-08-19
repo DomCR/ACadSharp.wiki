@@ -1,6 +1,6 @@
 # GradientColor Property
 
-Gradient color pattern, if exists
+Gradient color pattern, if exists.
 
 ## Definition
 

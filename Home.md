@@ -39,7 +39,7 @@ C# library to read/write cad files like dxf/dwg.
 | [GroupCodeValueType](ACadSharp.GroupCodeValueType) | Group codes define the type of the associated value as an integer, a floating-point number, or a string, according to the following table of group code ranges. | 
 | [IHandledCadObject](ACadSharp.IHandledCadObject) | Defines a CadObject with a unique handle | 
 | [INamedCadObject](ACadSharp.INamedCadObject) | Defines a CadObject with a unique name | 
-| [IObservableCollection\<T\>](ACadSharp.IObservableCollection_T_) |  | 
+| [IObservableCadCollection\<T\>](ACadSharp.IObservableCadCollection_T_) |  | 
 | [ISeqendCollection](ACadSharp.ISeqendCollection) |  | 
 | [LineSpacingStyle](ACadSharp.LineSpacingStyle) |  | 
 | [LineweightType](ACadSharp.LineweightType) |  | 

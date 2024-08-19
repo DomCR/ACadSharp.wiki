@@ -1,6 +1,6 @@
 # IsAssociative Property
 
-Associativity flag
+Associativity flag.
 
 ## Definition
 

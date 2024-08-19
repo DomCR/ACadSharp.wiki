@@ -1,6 +1,6 @@
 # Paths Property
 
-Boundary paths (loops)
+Boundary paths (loops).
 
 ## Definition
 

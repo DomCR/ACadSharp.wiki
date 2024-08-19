@@ -1,6 +1,6 @@
 # Style Property
 
-Hatch style
+Hatch style.
 
 ## Definition
 
