@@ -1,6 +1,6 @@
 # EndWidth Property
 
-End width
+End width.
 
 ## Definition
 

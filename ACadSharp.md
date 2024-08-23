@@ -7,7 +7,7 @@
 | [ACadVersion](ACadSharp.ACadVersion) | Drawing format version. | 
 | [CadDocument](ACadSharp.CadDocument) | A CAD drawing | 
 | [CadObject](ACadSharp.CadObject) | Represents an element in a CadDocument | 
-| [CadObjectCollection\<T\>](ACadSharp.CadObjectCollection_T_) |  | 
+| [CadObjectCollection\<T\>](ACadSharp.CadObjectCollection_T_) | Collection formed by <see cref="T:ACadSharp.CadObject" /> managed by an owner. | 
 | [CadSummaryInfo](ACadSharp.CadSummaryInfo) |  | 
 | [CadSystemVariable](ACadSharp.CadSystemVariable) |  | 
 | [CollectionChangedEventArgs](ACadSharp.CollectionChangedEventArgs) |  | 
@@ -31,7 +31,7 @@
 | [GroupCodeValueType](ACadSharp.GroupCodeValueType) | Group codes define the type of the associated value as an integer, a floating-point number, or a string, according to the following table of group code ranges. | 
 | [IHandledCadObject](ACadSharp.IHandledCadObject) | Defines a CadObject with a unique handle | 
 | [INamedCadObject](ACadSharp.INamedCadObject) | Defines a CadObject with a unique name | 
-| [IObservableCadCollection\<T\>](ACadSharp.IObservableCadCollection_T_) |  | 
+| [IObservableCadCollection\<T\>](ACadSharp.IObservableCadCollection_T_) | Events for an observed cad collection. | 
 | [ISeqendCollection](ACadSharp.ISeqendCollection) |  | 
 | [LineSpacingStyle](ACadSharp.LineSpacingStyle) |  | 
 | [LineweightType](ACadSharp.LineweightType) |  | 

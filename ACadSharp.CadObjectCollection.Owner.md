@@ -1,6 +1,6 @@
 # Owner Property
 
-Owner of the collection
+Owner of the collection.
 
 ## Definition
 

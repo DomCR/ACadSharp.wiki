@@ -1,6 +1,6 @@
 # StartWidth Property
 
-Start width
+Start width.
 
 ## Definition
 

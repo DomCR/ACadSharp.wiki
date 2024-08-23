@@ -1,6 +1,6 @@
 # IObservableCadCollection<T> Class
 
-
+Events for an observed cad collection.
 
 ## Definition
 

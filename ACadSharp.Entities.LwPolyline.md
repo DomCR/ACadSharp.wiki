@@ -25,8 +25,8 @@ public class LwPolyline
 | :-: | :- | :- | 
 | `Double` | [ConstantWidth](ACadSharp.Entities.LwPolyline.ConstantWidth) | Constant width | 
 | `Double` | [Elevation](ACadSharp.Entities.LwPolyline.Elevation) | The current elevation of the object. | 
-| `LwPolylineFlags` | [Flags](ACadSharp.Entities.LwPolyline.Flags) | Polyline flags | 
-| `Boolean` | [IsClosed](ACadSharp.Entities.LwPolyline.IsClosed) | Indicates that the polyline is closed | 
+| `LwPolylineFlags` | [Flags](ACadSharp.Entities.LwPolyline.Flags) | Polyline flags. | 
+| `Boolean` | [IsClosed](ACadSharp.Entities.LwPolyline.IsClosed) | Indicates that the polyline is closed. | 
 | `XYZ` | [Normal](ACadSharp.Entities.LwPolyline.Normal) | Specifies the three-dimensional normal unit vector for the object. | 
 | `String` | [ObjectName](ACadSharp.Entities.LwPolyline.ObjectName) |  | 
 | `ObjectType` | [ObjectType](ACadSharp.Entities.LwPolyline.ObjectType) |  | 
@@ -38,6 +38,6 @@ public class LwPolyline
 
 | Returns | Name | Summary | 
 | :-: | :- | :- | 
-| `IEnumerable<Entity>` | [Explode](ACadSharp.Entities.LwPolyline.Explode) |  | 
+| `IEnumerable<Entity>` | [Explode](ACadSharp.Entities.LwPolyline.Explode) | Explodes the polyline into a collection of entities formed by <see cref="T:ACadSharp.Entities.Line" /> and <see cref="T:ACadSharp.Entities.Arc" />. | 
 | `BoundingBox` | [GetBoundingBox](ACadSharp.Entities.LwPolyline.GetBoundingBox) |  | 
 

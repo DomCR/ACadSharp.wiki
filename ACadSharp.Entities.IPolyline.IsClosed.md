@@ -1,6 +1,6 @@
 # IsClosed Property
 
-Indicates that the polyline is closed
+Indicates that the polyline is closed.
 
 ## Definition
 

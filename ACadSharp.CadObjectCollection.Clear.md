@@ -1,6 +1,6 @@
 # Clear Method
 
-Removes all elements from the Collection
+Removes all elements from the Collection.
 
 ## Definition
 

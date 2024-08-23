@@ -1,6 +1,6 @@
 # Count Property
 
-Gets the number of elements that are contained in the collection
+Gets the number of elements that are contained in the collection.
 
 ## Definition
 

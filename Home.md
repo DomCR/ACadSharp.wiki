@@ -15,7 +15,7 @@ C# library to read/write cad files like dxf/dwg.
 | [ACadVersion](ACadSharp.ACadVersion) | Drawing format version. | 
 | [CadDocument](ACadSharp.CadDocument) | A CAD drawing | 
 | [CadObject](ACadSharp.CadObject) | Represents an element in a CadDocument | 
-| [CadObjectCollection\<T\>](ACadSharp.CadObjectCollection_T_) |  | 
+| [CadObjectCollection\<T\>](ACadSharp.CadObjectCollection_T_) | Collection formed by <see cref="T:ACadSharp.CadObject" /> managed by an owner. | 
 | [CadSummaryInfo](ACadSharp.CadSummaryInfo) |  | 
 | [CadSystemVariable](ACadSharp.CadSystemVariable) |  | 
 | [CollectionChangedEventArgs](ACadSharp.CollectionChangedEventArgs) |  | 
@@ -39,7 +39,7 @@ C# library to read/write cad files like dxf/dwg.
 | [GroupCodeValueType](ACadSharp.GroupCodeValueType) | Group codes define the type of the associated value as an integer, a floating-point number, or a string, according to the following table of group code ranges. | 
 | [IHandledCadObject](ACadSharp.IHandledCadObject) | Defines a CadObject with a unique handle | 
 | [INamedCadObject](ACadSharp.INamedCadObject) | Defines a CadObject with a unique name | 
-| [IObservableCadCollection\<T\>](ACadSharp.IObservableCadCollection_T_) |  | 
+| [IObservableCadCollection\<T\>](ACadSharp.IObservableCadCollection_T_) | Events for an observed cad collection. | 
 | [ISeqendCollection](ACadSharp.ISeqendCollection) |  | 
 | [LineSpacingStyle](ACadSharp.LineSpacingStyle) |  | 
 | [LineweightType](ACadSharp.LineweightType) |  | 
@@ -160,7 +160,7 @@ relative to the landing point. |
 | [PdfUnderlay](ACadSharp.Entities.PdfUnderlay) | Represents a <see cref="T:ACadSharp.Entities.PdfUnderlay" /> entity. | 
 | [Point](ACadSharp.Entities.Point) | Represents a <see cref="T:ACadSharp.Entities.Point" /> entity. | 
 | [PolyfaceMesh](ACadSharp.Entities.PolyfaceMesh) | Represents a <see cref="T:ACadSharp.Entities.PolyfaceMesh" /> entity. | 
-| [Polyline](ACadSharp.Entities.Polyline) | Represents a <see cref="T:ACadSharp.Entities.Polyline" /> entity | 
+| [Polyline](ACadSharp.Entities.Polyline) | Represents a <see cref="T:ACadSharp.Entities.Polyline" /> entity. | 
 | [Polyline2D](ACadSharp.Entities.Polyline2D) | Represents a <see cref="T:ACadSharp.Entities.Polyline2D" /> entity. | 
 | [Polyline3D](ACadSharp.Entities.Polyline3D) | Represents a <see cref="T:ACadSharp.Entities.Polyline3D" /> entity. | 
 | [PolylineFlags](ACadSharp.Entities.PolylineFlags) | Defines the polyline flags. | 

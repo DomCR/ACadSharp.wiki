@@ -1,6 +1,6 @@
 # Flags Property
 
-Polyline flags
+Polyline flags.
 
 ## Definition
 

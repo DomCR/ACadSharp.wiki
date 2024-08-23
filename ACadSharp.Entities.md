@@ -64,7 +64,7 @@
 | [PdfUnderlay](ACadSharp.Entities.PdfUnderlay) | Represents a <see cref="T:ACadSharp.Entities.PdfUnderlay" /> entity. | 
 | [Point](ACadSharp.Entities.Point) | Represents a <see cref="T:ACadSharp.Entities.Point" /> entity. | 
 | [PolyfaceMesh](ACadSharp.Entities.PolyfaceMesh) | Represents a <see cref="T:ACadSharp.Entities.PolyfaceMesh" /> entity. | 
-| [Polyline](ACadSharp.Entities.Polyline) | Represents a <see cref="T:ACadSharp.Entities.Polyline" /> entity | 
+| [Polyline](ACadSharp.Entities.Polyline) | Represents a <see cref="T:ACadSharp.Entities.Polyline" /> entity. | 
 | [Polyline2D](ACadSharp.Entities.Polyline2D) | Represents a <see cref="T:ACadSharp.Entities.Polyline2D" /> entity. | 
 | [Polyline3D](ACadSharp.Entities.Polyline3D) | Represents a <see cref="T:ACadSharp.Entities.Polyline3D" /> entity. | 
 | [PolylineFlags](ACadSharp.Entities.PolylineFlags) | Defines the polyline flags. | 

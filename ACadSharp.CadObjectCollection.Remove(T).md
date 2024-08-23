@@ -1,6 +1,6 @@
 # Remove(T) Method
 
-Removes a <see cref="T:ACadSharp.CadObject" /> from the collection, this method triggers <see cref="E:ACadSharp.CadObjectCollection`1.OnRemove" />
+Removes a <see cref="T:ACadSharp.CadObject" /> from the collection, this method triggers <see cref="E:ACadSharp.CadObjectCollection`1.OnRemove" />.
 
 ## Definition
 

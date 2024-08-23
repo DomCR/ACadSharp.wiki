@@ -1,6 +1,6 @@
 # Vertices Property
 
-
+Vertices that form the Polyline.
 
 ## Definition
 

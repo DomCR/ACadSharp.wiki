@@ -1,6 +1,6 @@
 # SmoothSurface Property
 
-Curves and smooth surface type
+Curves and smooth surface type.
 
 ## Definition
 

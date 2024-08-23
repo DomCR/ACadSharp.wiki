@@ -1,6 +1,6 @@
 # Add(T) Method
 
-Add a <see cref="T:ACadSharp.CadObject" /> to the collection, this method triggers <see cref="E:ACadSharp.CadObjectCollection`1.OnAdd" />
+Add a <see cref="T:ACadSharp.CadObject" /> to the collection, this method triggers <see cref="E:ACadSharp.CadObjectCollection`1.OnAdd" />.
 
 ## Definition
 
