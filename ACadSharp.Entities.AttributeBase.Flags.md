@@ -1,6 +1,6 @@
 # Flags Property
 
-Attribute flags
+Attribute flags.
 
 ## Definition
 

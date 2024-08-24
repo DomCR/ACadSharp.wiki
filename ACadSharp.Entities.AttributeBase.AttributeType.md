@@ -1,6 +1,6 @@
 # AttributeType Property
 
-MText flag
+Attribute type.
 
 ## Definition
 
@@ -9,6 +9,7 @@ MText flag
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public AttributeType AttributeType { get; set; }
 ```
 
