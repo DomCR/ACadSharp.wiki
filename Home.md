@@ -182,7 +182,7 @@ relative to the landing point. |
 | [Tolerance](ACadSharp.Entities.Tolerance) | Represents a <see cref="T:ACadSharp.Entities.Tolerance" /> entity. | 
 | [UnderlayDisplayFlags](ACadSharp.Entities.UnderlayDisplayFlags) | Underlay display options. | 
 | [UnderlayEntity](ACadSharp.Entities.UnderlayEntity) | Common base class for all underlay entities, like <see cref="T:ACadSharp.Entities.PdfUnderlay" />. | 
-| [UnknownEntity](ACadSharp.Entities.UnknownEntity) | Class that holds the basic information for an unknown entity | 
+| [UnknownEntity](ACadSharp.Entities.UnknownEntity) | Class that holds the basic information for an unknown <see cref="T:ACadSharp.Entities.Entity" />. | 
 | [Vertex](ACadSharp.Entities.Vertex) | Represents a base type for Vertex entities | 
 | [Vertex2D](ACadSharp.Entities.Vertex2D) | Represents a <see cref="T:ACadSharp.Entities.Vertex2D" /> entity | 
 | [Vertex3D](ACadSharp.Entities.Vertex3D) | Represents a <see cref="T:ACadSharp.Entities.Vertex3D" /> entity | 
@@ -299,6 +299,7 @@ object, that are embedded into the MultiLeader entity. |
 | [ShadePlotResolutionMode](ACadSharp.Objects.ShadePlotResolutionMode) | Defines the shade plot resolution mode. | 
 | [SortEntitiesTable](ACadSharp.Objects.SortEntitiesTable) | Represents a <see cref="T:ACadSharp.Objects.SortEntitiesTable" /> object | 
 | [UnderlayDefinition](ACadSharp.Objects.UnderlayDefinition) | Common base class for all underlay definitions, like <see cref="T:ACadSharp.Objects.PdfUnderlayDefinition" />. | 
+| [UnknownNonGraphicalObject](ACadSharp.Objects.UnknownNonGraphicalObject) | Class that holds the basic information for an unknown <see cref="T:ACadSharp.Objects.NonGraphicalObject" />. | 
 | [VisualStyle](ACadSharp.Objects.VisualStyle) | Represents a <see cref="T:ACadSharp.Objects.VisualStyle" /> object | 
 | [XRecord](ACadSharp.Objects.XRecord) | Represents a <see cref="T:ACadSharp.Objects.XRecord" /> object | 
 

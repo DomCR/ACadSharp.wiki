@@ -5,7 +5,7 @@ which may be a proxy or an entity that is not yet supported by ACadSharp, defaul
 
 ## Remarks
 
-These entities do not contain any geometric information and will be ignored by the writers
+These entities do not contain any geometric information and will be ignored by the writers.
 
 ## Definition
 

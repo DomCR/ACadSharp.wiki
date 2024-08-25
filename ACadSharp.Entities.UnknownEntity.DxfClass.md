@@ -1,6 +1,6 @@
 # DxfClass Property
 
-Dxf class linked to this entity
+Dxf class linked to this entity.
 
 ## Definition
 

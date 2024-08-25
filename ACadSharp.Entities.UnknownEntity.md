@@ -1,10 +1,10 @@
 # UnknownEntity Class
 
-Class that holds the basic information for an unknown entity
+Class that holds the basic information for an unknown <see cref="T:ACadSharp.Entities.Entity" />.
 
 ## Remarks
 
-Unknown entities may appear in the <see cref="T:ACadSharp.CadDocument" /> if the dwg file contains proxies or entities not yet supported by ACadSharp
+Unknown entities may appear in the <see cref="T:ACadSharp.CadDocument" /> if the cad file contains proxies or entities not yet supported by ACadSharp.
 
 ## Definition
 
@@ -20,7 +20,7 @@ public class UnknownEntity
 
 | Returns | Name | Summary | 
 | :-: | :- | :- | 
-| `DxfClass` | [DxfClass](ACadSharp.Entities.UnknownEntity.DxfClass) | Dxf class linked to this entity | 
+| `DxfClass` | [DxfClass](ACadSharp.Entities.UnknownEntity.DxfClass) | Dxf class linked to this entity. | 
 | `String` | [ObjectName](ACadSharp.Entities.UnknownEntity.ObjectName) |  | 
 | `ObjectType` | [ObjectType](ACadSharp.Entities.UnknownEntity.ObjectType) |  | 
 | `String` | [SubclassMarker](ACadSharp.Entities.UnknownEntity.SubclassMarker) |  | 
