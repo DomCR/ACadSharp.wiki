@@ -1,6 +1,6 @@
 # UcsOrthographicType Property
 
-Orthographic type of UCS
+Orthographic type of UCS.
 
 ## Definition
 

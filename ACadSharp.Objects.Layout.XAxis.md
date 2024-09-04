@@ -1,6 +1,6 @@
 # XAxis Property
 
-UCS X-axis
+UCS X-axis.
 
 ## Definition
 

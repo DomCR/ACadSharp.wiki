@@ -1,6 +1,6 @@
 # InsertionBasePoint Property
 
-Insertion base point for this layout(defined by INSBASE while this layout is current) 
+Insertion base point for this layout(defined by INSBASE while this layout is current).
 
 ## Definition
 

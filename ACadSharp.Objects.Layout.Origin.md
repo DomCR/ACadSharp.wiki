@@ -1,6 +1,6 @@
 # Origin Property
 
-UCS origin
+UCS origin.
 
 ## Definition
 

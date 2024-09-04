@@ -1,6 +1,6 @@
 # Name Property
 
-Layout name
+Layout name.
 
 ## Definition
 

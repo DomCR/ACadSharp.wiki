@@ -1,6 +1,6 @@
 # MinLimits Property
 
-Minimum limits for this layout (defined by LIMMIN while this layout is current)
+Minimum limits for this layout (defined by LIMMIN while this layout is current).
 
 ## Definition
 

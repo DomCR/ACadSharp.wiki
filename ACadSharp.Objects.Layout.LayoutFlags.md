@@ -1,6 +1,6 @@
 # LayoutFlags Property
 
-Layout flags
+Layout flags.
 
 ## Definition
 

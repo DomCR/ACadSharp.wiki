@@ -16,7 +16,7 @@
 | [Group](ACadSharp.Objects.Group) | Represents a <see cref="T:ACadSharp.Objects.Group" /> object. | 
 | [ImageDefinition](ACadSharp.Objects.ImageDefinition) | Represents a <see cref="T:ACadSharp.Objects.ImageDefinition" /> object. | 
 | [ImageDefinitionReactor](ACadSharp.Objects.ImageDefinitionReactor) | Represents a <see cref="T:ACadSharp.Objects.ImageDefinitionReactor" /> object. | 
-| [Layout](ACadSharp.Objects.Layout) | Represents a <see cref="T:ACadSharp.Objects.Layout" /> object | 
+| [Layout](ACadSharp.Objects.Layout) | Represents a <see cref="T:ACadSharp.Objects.Layout" /> object. | 
 | [LayoutFlags](ACadSharp.Objects.LayoutFlags) | Layout flags | 
 | [LeaderContentType](ACadSharp.Objects.LeaderContentType) |  | 
 | [LeaderDrawOrderType](ACadSharp.Objects.LeaderDrawOrderType) | Specifies the draw order of a <see cref="T:ACadSharp.Objects.MultiLeaderAnnotContext.LeaderRoot" />

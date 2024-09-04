@@ -1,10 +1,10 @@
 # UCS Property
 
-UCS Table Record if UCS is a named UCS
+UCS Table Record if UCS is a named UCS.
 
 ## Remarks
 
-If not present, then UCS is unnamed
+If not present, then UCS is unnamed.
 
 ## Definition
 

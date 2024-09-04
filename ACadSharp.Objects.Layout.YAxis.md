@@ -1,6 +1,6 @@
 # YAxis Property
 
-UCS Y-axis
+UCS Y-axis.
 
 ## Definition
 

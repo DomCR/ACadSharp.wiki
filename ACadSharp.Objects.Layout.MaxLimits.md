@@ -1,6 +1,6 @@
 # MaxLimits Property
 
-Maximum limits for this layout(defined by LIMMAX while this layout is current)
+Maximum limits for this layout(defined by LIMMAX while this layout is current).
 
 ## Definition
 

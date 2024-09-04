@@ -1,6 +1,6 @@
 # MaxExtents Property
 
-Maximum extents for this layout(defined by EXTMAX while this layout is current)
+Maximum extents for this layout(defined by EXTMAX while this layout is current).
 
 ## Definition
 

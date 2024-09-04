@@ -1,10 +1,10 @@
 # BaseUCS Property
 
-UCSTableRecord of base UCS if UCS is orthographic (<see cref="P:ACadSharp.Objects.Layout.UcsOrthographicType" /> is non-zero)
+UCSTableRecord of base UCS if UCS is orthographic (<see cref="P:ACadSharp.Objects.Layout.UcsOrthographicType" /> is non-zero).
 
 ## Remarks
 
-If not present and <see cref="P:ACadSharp.Objects.Layout.UcsOrthographicType" /> is non-zero, then base UCS is taken to be WORLD
+If not present and <see cref="P:ACadSharp.Objects.Layout.UcsOrthographicType" /> is non-zero, then base UCS is taken to be WORLD.
 
 ## Definition
 

@@ -1,6 +1,6 @@
 # Elevation Property
 
-Layout elevation
+Layout elevation.
 
 ## Definition
 

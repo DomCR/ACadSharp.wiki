@@ -1,6 +1,6 @@
 # AssociatedBlock Property
 
-The associated paper space block table record
+The associated paper space block table record.
 
 ## Definition
 
