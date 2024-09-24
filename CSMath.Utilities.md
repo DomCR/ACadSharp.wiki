@@ -1,4 +1,4 @@
-# MathUtils Class
+# Utilities Class
 
 
 
@@ -9,6 +9,6 @@
 **C#**
 
 ```C#
-public staticclass MathUtils
+public staticclass Utilities
 ```
 

@@ -26,4 +26,5 @@ public sealedstruct BoundingBox
 | Returns | Name | Summary | 
 | :-: | :- | :- | 
 | `BoundingBox` | [Merge(CSMath.BoundingBox)](CSMath.BoundingBox.Merge(CSMath.BoundingBox)) | Merge 2 boxes into the common one. | 
+| `BoundingBox` | [Move(CSMath.XYZ)](CSMath.BoundingBox.Move(CSMath.XYZ)) | Move the bounding box the amount of specified units. | 
 
