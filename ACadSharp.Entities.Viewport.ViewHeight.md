@@ -1,6 +1,6 @@
 # ViewHeight Property
 
-View height(in model space units)
+View height(in model space units).
 
 ## Definition
 

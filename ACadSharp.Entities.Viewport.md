@@ -24,7 +24,7 @@ public class Viewport
 | Returns | Name | Summary | 
 | :-: | :- | :- | 
 | `Color` | [AmbientLightColor](ACadSharp.Entities.Viewport.AmbientLightColor) | Ambient light color.Write only if not black color. | 
-| `Double` | [BackClipPlane](ACadSharp.Entities.Viewport.BackClipPlane) | Back clip plane Z value | 
+| `Double` | [BackClipPlane](ACadSharp.Entities.Viewport.BackClipPlane) | Back clip plane Z value. | 
 | `Entity` | [Boundary](ACadSharp.Entities.Viewport.Boundary) | Hard-pointer ID/handle to entity that serves as the viewport's clipping boundary (only present if viewport is non-rectangular) | 
 | `Double` | [Brightness](ACadSharp.Entities.Viewport.Brightness) | View brightness | 
 | `XYZ` | [Center](ACadSharp.Entities.Viewport.Center) | Center point(in WCS) | 
@@ -33,7 +33,7 @@ public class Viewport
 | `LightingType` | [DefaultLightingType](ACadSharp.Entities.Viewport.DefaultLightingType) | Default lighting type. | 
 | `Boolean` | [DisplayUcsIcon](ACadSharp.Entities.Viewport.DisplayUcsIcon) | Display UCS icon at UCS origin flag | 
 | `Double` | [Elevation](ACadSharp.Entities.Viewport.Elevation) | Viewport elevation | 
-| `Double` | [FrontClipPlane](ACadSharp.Entities.Viewport.FrontClipPlane) | Front clip plane Z value | 
+| `Double` | [FrontClipPlane](ACadSharp.Entities.Viewport.FrontClipPlane) | Front clip plane Z value. | 
 | `List<Layer>` | [FrozenLayers](ACadSharp.Entities.Viewport.FrozenLayers) | Frozen layer object ID/handle(multiple entries may exist) | 
 | `XY` | [GridSpacing](ACadSharp.Entities.Viewport.GridSpacing) | Grid spacing | 
 | `Double` | [Height](ACadSharp.Entities.Viewport.Height) | Height in paper space units | 
@@ -59,8 +59,9 @@ public class Viewport
 | `Boolean` | [UseDefaultLighting](ACadSharp.Entities.Viewport.UseDefaultLighting) | Default lighting flag.On when no user lights are specified. | 
 | `XY` | [ViewCenter](ACadSharp.Entities.Viewport.ViewCenter) | View center point(in DCS) | 
 | `XYZ` | [ViewDirection](ACadSharp.Entities.Viewport.ViewDirection) | View direction vector(in WCS) | 
-| `Double` | [ViewHeight](ACadSharp.Entities.Viewport.ViewHeight) | View height(in model space units) | 
+| `Double` | [ViewHeight](ACadSharp.Entities.Viewport.ViewHeight) | View height(in model space units). | 
 | `XYZ` | [ViewTarget](ACadSharp.Entities.Viewport.ViewTarget) | View target point(in WCS) | 
+| `Double` | [ViewWidth](ACadSharp.Entities.Viewport.ViewWidth) | View width (in model space units). | 
 | `VisualStyle` | [VisualStyle](ACadSharp.Entities.Viewport.VisualStyle) | Visual style | 
 | `Double` | [Width](ACadSharp.Entities.Viewport.Width) | Width in paper space units | 
 

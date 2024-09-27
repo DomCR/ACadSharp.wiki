@@ -1,6 +1,6 @@
 # BackClipPlane Property
 
-Back clip plane Z value
+Back clip plane Z value.
 
 ## Definition
 

@@ -1,6 +1,6 @@
 # FrontClipPlane Property
 
-Front clip plane Z value
+Front clip plane Z value.
 
 ## Definition
 
