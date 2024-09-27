@@ -1,6 +1,6 @@
 # Height Property
 
-View height (in DCS)
+View height (in DCS).
 
 ## Definition
 

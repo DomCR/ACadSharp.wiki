@@ -30,7 +30,7 @@ measurement for all types of dimensions except angular
 (see DIMALTD System Variable). | 
 | `Boolean` | [AlternateUnitDimensioning](ACadSharp.Tables.DimensionStyle.AlternateUnitDimensioning) | Controls the display of alternate units in dimensions
 (see DIMALT System Variable). | 
-| `LinearUnitFormat` | [AlternateUnitFormat](ACadSharp.Tables.DimensionStyle.AlternateUnitFormat) | Gets or sets the units format for alternate units of all dimension substyles
+| `LinearUnitFormat` | [AlternateUnitFormat](ACadSharp.Tables.DimensionStyle.AlternateUnitFormat) | Gets or sets the units format for alternate units of all dimension sub-styles
 except Angular
 (see DIMALTU System Variable). | 
 | `Double` | [AlternateUnitRounding](ACadSharp.Tables.DimensionStyle.AlternateUnitRounding) | Rounds off the alternate dimension units
@@ -87,7 +87,7 @@ accommodate dimension text
 (see DIMGAP System Variable). | 
 | `Double` | [DimensionLineIncrement](ACadSharp.Tables.DimensionStyle.DimensionLineIncrement) | Controls the spacing of the dimension lines in baseline dimensions
 (see DIMDLI System Variable). | 
-| `LineweightType` | [DimensionLineWeight](ACadSharp.Tables.DimensionStyle.DimensionLineWeight) | Assigns lineweight to dimension lines
+| `LineweightType` | [DimensionLineWeight](ACadSharp.Tables.DimensionStyle.DimensionLineWeight) | Assigns line weight to dimension lines
 (see DIMLWD System Variable). | 
 | `TextArrowFitType` | [DimensionTextArrowFit](ACadSharp.Tables.DimensionStyle.DimensionTextArrowFit) | Determines how dimension text and arrows are arranged when space is not sufficient
 to place both within the extension lines.
@@ -99,7 +99,7 @@ to place both within the extension lines.
 (see DIMEXE System Variable). | 
 | `Double` | [ExtensionLineOffset](ACadSharp.Tables.DimensionStyle.ExtensionLineOffset) | Specifies how far extension lines are offset from origin points
 (see DIMEXO System Variable). | 
-| `LineweightType` | [ExtensionLineWeight](ACadSharp.Tables.DimensionStyle.ExtensionLineWeight) | Assigns lineweight to extension lines
+| `LineweightType` | [ExtensionLineWeight](ACadSharp.Tables.DimensionStyle.ExtensionLineWeight) | Assigns line weight to extension lines
 (see DIMLWE System Variable). | 
 | `Double` | [FixedExtensionLineLength](ACadSharp.Tables.DimensionStyle.FixedExtensionLineLength) | Sets the total length of the extension lines starting from the dimension line
 toward the dimension origin

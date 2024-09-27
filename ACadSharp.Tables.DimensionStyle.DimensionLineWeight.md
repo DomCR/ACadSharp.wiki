@@ -1,6 +1,6 @@
 # DimensionLineWeight Property
 
-Assigns lineweight to dimension lines
+Assigns line weight to dimension lines
 (see DIMLWD System Variable).
 
 ## Definition

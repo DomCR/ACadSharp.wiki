@@ -1,6 +1,6 @@
 # Origin Property
 
-Origin (in WCS)
+Origin (in WCS).
 
 ## Definition
 

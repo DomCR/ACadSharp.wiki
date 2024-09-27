@@ -18,7 +18,7 @@
 | [GridFlags](ACadSharp.Tables.GridFlags) |  | 
 | [Layer](ACadSharp.Tables.Layer) | Represents a <see cref="T:ACadSharp.Tables.Layer" /> entry | 
 | [LayerFlags](ACadSharp.Tables.LayerFlags) | Standard layer flags (bit-coded values). | 
-| [LineType](ACadSharp.Tables.LineType) | Represents a <see cref="T:ACadSharp.Tables.LineType" /> entry | 
+| [LineType](ACadSharp.Tables.LineType) | Represents a <see cref="T:ACadSharp.Tables.LineType" /> entry. | 
 | [LinetypeShapeFlags](ACadSharp.Tables.LinetypeShapeFlags) | Represents a line type complex element type. | 
 | [StandardFlags](ACadSharp.Tables.StandardFlags) | Standard flags for tables | 
 | [StyleFlags](ACadSharp.Tables.StyleFlags) | Standard layer flags (bit-coded values). | 
@@ -26,11 +26,11 @@
 | [TextArrowFitType](ACadSharp.Tables.TextArrowFitType) | How dimension text and arrows are arranged when space is not sufficient to place both within the extension lines. | 
 | [TextDirection](ACadSharp.Tables.TextDirection) | Represents the text direction (left-to-right or right-to-left). | 
 | [TextMovement](ACadSharp.Tables.TextMovement) | Text movement rules. | 
-| [TextStyle](ACadSharp.Tables.TextStyle) | Represents a <see cref="T:ACadSharp.Tables.TextStyle" /> entry | 
+| [TextStyle](ACadSharp.Tables.TextStyle) | Represents a <see cref="T:ACadSharp.Tables.TextStyle" /> entry. | 
 | [ToleranceAlignment](ACadSharp.Tables.ToleranceAlignment) | Tolerance alignment. | 
-| [UCS](ACadSharp.Tables.UCS) | Represents a <see cref="T:ACadSharp.Tables.UCS" /> entry | 
+| [UCS](ACadSharp.Tables.UCS) | Represents a <see cref="T:ACadSharp.Tables.UCS" /> entry. | 
 | [UscIconType](ACadSharp.Tables.UscIconType) | Display Ucs icon | 
-| [View](ACadSharp.Tables.View) | Represents a <see cref="T:ACadSharp.Tables.View" /> entry | 
+| [View](ACadSharp.Tables.View) | Represents a <see cref="T:ACadSharp.Tables.View" /> entry. | 
 | [ViewModeType](ACadSharp.Tables.ViewModeType) |  | 
 | [VPort](ACadSharp.Tables.VPort) | Represents a <see cref="T:ACadSharp.Tables.VPort" /> table entry | 
 | [ZeroHandling](ACadSharp.Tables.ZeroHandling) | Represents supression of zeros in displaying decimal numbers. | 

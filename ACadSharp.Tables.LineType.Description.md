@@ -1,6 +1,6 @@
 # Description Property
 
-Descriptive text for linetype
+Descriptive text for line type.
 
 ## Definition
 

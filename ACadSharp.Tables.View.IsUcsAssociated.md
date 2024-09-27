@@ -1,6 +1,6 @@
 # IsUcsAssociated Property
 
-1 if there is a UCS associated to this view; 0 otherwise
+1 if there is a UCS associated to this view; 0 otherwise.
 
 ## Definition
 

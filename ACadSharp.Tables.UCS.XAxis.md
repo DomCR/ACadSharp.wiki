@@ -1,6 +1,6 @@
 # XAxis Property
 
-X-axis direction (in WCS)
+X-axis direction (in WCS).
 
 ## Definition
 

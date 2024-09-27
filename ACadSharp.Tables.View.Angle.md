@@ -1,6 +1,6 @@
 # Angle Property
 
-Twist angle
+Twist angle.
 
 ## Definition
 

@@ -1,6 +1,6 @@
 # ExtensionLineWeight Property
 
-Assigns lineweight to extension lines
+Assigns line weight to extension lines
 (see DIMLWE System Variable).
 
 ## Definition

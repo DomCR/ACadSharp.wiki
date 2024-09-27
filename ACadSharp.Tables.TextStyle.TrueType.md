@@ -1,6 +1,6 @@
 # TrueType Property
 
-A long value which contains a truetype font’s pitch and family, character set, and italic and bold flags
+A long value which contains a true-type font’s pitch and family, character set, and italic and bold flags
 
 ## Definition
 

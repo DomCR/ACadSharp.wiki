@@ -1,6 +1,6 @@
 # BackClipping Property
 
-Back clipping plane (offset from target point)
+Back clipping plane (offset from target point).
 
 ## Definition
 

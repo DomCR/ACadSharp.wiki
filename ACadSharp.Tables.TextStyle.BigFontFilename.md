@@ -1,6 +1,6 @@
 # BigFontFilename Property
 
-Bigfont file name, blank if none.
+Big-font file name, blank if none.
 
 ## Definition
 

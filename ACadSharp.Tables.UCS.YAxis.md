@@ -1,6 +1,6 @@
 # YAxis Property
 
-Y-axis direction(in WCS)
+Y-axis direction(in WCS).
 
 ## Definition
 

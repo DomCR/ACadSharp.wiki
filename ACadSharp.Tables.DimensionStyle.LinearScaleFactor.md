@@ -11,8 +11,8 @@ by this <i>LinearScaleFactor</i> before being converted to dimension text.
 Positive values of <i>LinearScaleFactor</i> are applied to dimensions in both model space and
 paper space; negative values are applied to paper space only.
 </para><para>
-<i>LinearScaleFactor</i> applies primarily to nonassociative dimensions (DIMASSOC set 0 or 1).
-For nonassociative dimensions in paper space, <i>LinearScaleFactor</i> must be set individually
+<i>LinearScaleFactor</i> applies primarily to non-associative dimensions (DIMASSOC set 0 or 1).
+For non-associative dimensions in paper space, <i>LinearScaleFactor</i> must be set individually
 for each layout viewport to accommodate viewport scaling.
 </para><para>
 <i>LinearScaleFactor</i> has no effect on angular dimensions, and is not applied to the values held in

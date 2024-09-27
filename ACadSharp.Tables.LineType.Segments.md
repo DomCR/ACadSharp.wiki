@@ -1,6 +1,6 @@
 # Segments Property
 
-Linetype Segments
+LineType Segments
 
 ## Definition
 

@@ -1,6 +1,6 @@
 # Alignment Property
 
-Alignment code
+Alignment code.
 
 ## Definition
 
@@ -19,5 +19,5 @@ Char
 
 ## Value
 
-value is always 65, the ASCII code for A
+value is always 65, the ASCII code for A.
 

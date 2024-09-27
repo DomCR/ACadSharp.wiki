@@ -1,6 +1,6 @@
 # OrthographicViewType Property
 
-Always 0
+Always 0.
 
 ## Definition
 

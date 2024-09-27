@@ -1,6 +1,6 @@
 # Elevation Property
 
-Elevation
+Elevation.
 
 ## Definition
 

@@ -1,6 +1,6 @@
 # AddSegment(ACadSharp.Tables.LineType.Segment) Method
 
-
+Add a segment to this line type.
 
 ## Definition
 

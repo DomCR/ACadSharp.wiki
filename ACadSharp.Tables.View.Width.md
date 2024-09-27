@@ -1,6 +1,6 @@
 # Width Property
 
-View width (in DCS)
+View width (in DCS).
 
 ## Definition
 

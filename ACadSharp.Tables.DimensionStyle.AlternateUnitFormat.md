@@ -1,6 +1,6 @@
 # AlternateUnitFormat Property
 
-Gets or sets the units format for alternate units of all dimension substyles
+Gets or sets the units format for alternate units of all dimension sub-styles
 except Angular
 (see DIMALTU System Variable).
 

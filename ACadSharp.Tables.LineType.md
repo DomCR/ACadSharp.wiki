@@ -1,6 +1,6 @@
 # LineType Class
 
-Represents a <see cref="T:ACadSharp.Tables.LineType" /> entry
+Represents a <see cref="T:ACadSharp.Tables.LineType" /> entry.
 
 ## Remarks
 
@@ -23,18 +23,18 @@ public class LineType
 
 | Returns | Name | Summary | 
 | :-: | :- | :- | 
-| `Char` | [Alignment](ACadSharp.Tables.LineType.Alignment) | Alignment code | 
-| `String` | [Description](ACadSharp.Tables.LineType.Description) | Descriptive text for linetype | 
+| `Char` | [Alignment](ACadSharp.Tables.LineType.Alignment) | Alignment code. | 
+| `String` | [Description](ACadSharp.Tables.LineType.Description) | Descriptive text for line type. | 
 | `String` | [ObjectName](ACadSharp.Tables.LineType.ObjectName) |  | 
 | `ObjectType` | [ObjectType](ACadSharp.Tables.LineType.ObjectType) |  | 
-| `Double` | [PatternLen](ACadSharp.Tables.LineType.PatternLen) | Total pattern length | 
-| `IEnumerable<Segment>` | [Segments](ACadSharp.Tables.LineType.Segments) | Linetype Segments | 
+| `Double` | [PatternLen](ACadSharp.Tables.LineType.PatternLen) | Total pattern length. | 
+| `IEnumerable<Segment>` | [Segments](ACadSharp.Tables.LineType.Segments) | LineType Segments | 
 | `String` | [SubclassMarker](ACadSharp.Tables.LineType.SubclassMarker) |  | 
 
 ## Methods
 
 | Returns | Name | Summary | 
 | :-: | :- | :- | 
-| `Void` | [AddSegment(ACadSharp.Tables.LineType.Segment)](ACadSharp.Tables.LineType.AddSegment(ACadSharp.Tables.LineType.Segment)) |  | 
+| `Void` | [AddSegment(ACadSharp.Tables.LineType.Segment)](ACadSharp.Tables.LineType.AddSegment(ACadSharp.Tables.LineType.Segment)) | Add a segment to this line type. | 
 | `CadObject` | [Clone](ACadSharp.Tables.LineType.Clone) |  | 
 

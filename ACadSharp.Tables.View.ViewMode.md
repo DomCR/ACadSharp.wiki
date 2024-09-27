@@ -1,6 +1,6 @@
 # ViewMode Property
 
-View mode (see VIEWMODE system variable)
+View mode (see VIEWMODE system variable).
 
 ## Definition
 

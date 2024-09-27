@@ -1,6 +1,6 @@
 # FrontClipping Property
 
-Front clipping plane (offset from target point)
+Front clipping plane (offset from target point).
 
 ## Definition
 

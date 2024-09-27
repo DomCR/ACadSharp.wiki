@@ -1,6 +1,6 @@
 # OrthographicType Property
 
-Orthographic type
+Orthographic type.
 
 ## Definition
 

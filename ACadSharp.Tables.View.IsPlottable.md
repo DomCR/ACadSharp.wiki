@@ -1,6 +1,6 @@
 # IsPlottable Property
 
-1 if the camera is plottable
+1 if the camera is plottable.
 
 ## Definition
 

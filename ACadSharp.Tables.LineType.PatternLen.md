@@ -1,6 +1,6 @@
 # PatternLen Property
 
-Total pattern length
+Total pattern length.
 
 ## Definition
 
