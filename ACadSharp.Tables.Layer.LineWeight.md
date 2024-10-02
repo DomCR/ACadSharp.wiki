@@ -1,6 +1,6 @@
 # LineWeight Property
 
-Specifies the lineweight of an individual object or the default lineweight for the drawing.
+Specifies the line weight of an individual object or the default line weight for the drawing.
 
 ## Definition
 

@@ -1,4 +1,4 @@
-# Constrast Property
+# Contrast Property
 
 View contrast
 
@@ -10,7 +10,7 @@ View contrast
 
 ```C#
 DxfCodeValueAttribute
-public Double Constrast { get; set; }
+public Double Contrast { get; set; }
 ```
 
 ### Property Value

@@ -10,7 +10,7 @@ Viewport ID
 
 ```C#
 DxfCodeValueAttribute
-public Int16 Id { get; set; }
+public Int16 Id { get; }
 ```
 
 ### Property Value

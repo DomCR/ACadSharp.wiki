@@ -29,7 +29,7 @@ public class Viewport
 | `Double` | [Brightness](ACadSharp.Entities.Viewport.Brightness) | View brightness | 
 | `XYZ` | [Center](ACadSharp.Entities.Viewport.Center) | Center point(in WCS) | 
 | `Int16` | [CircleZoomPercent](ACadSharp.Entities.Viewport.CircleZoomPercent) | Circle zoom percent | 
-| `Double` | [Constrast](ACadSharp.Entities.Viewport.Constrast) | View contrast | 
+| `Double` | [Contrast](ACadSharp.Entities.Viewport.Contrast) | View contrast | 
 | `LightingType` | [DefaultLightingType](ACadSharp.Entities.Viewport.DefaultLightingType) | Default lighting type. | 
 | `Boolean` | [DisplayUcsIcon](ACadSharp.Entities.Viewport.DisplayUcsIcon) | Display UCS icon at UCS origin flag | 
 | `Double` | [Elevation](ACadSharp.Entities.Viewport.Elevation) | Viewport elevation | 
