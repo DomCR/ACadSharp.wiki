@@ -37,5 +37,5 @@ public abstractclass CadImageBase
 | Returns | Name | Summary | 
 | :-: | :- | :- | 
 | `CadObject` | [Clone](ACadSharp.Entities.CadImageBase.Clone) |  | 
-| `BoundingBox` | [GetBoundingBox](ACadSharp.Entities.CadImageBase.GetBoundingBox) |  | 
+| `BoundingBox` | [GetBoundingBox](ACadSharp.Entities.CadImageBase.GetBoundingBox) | Gets the bounding box aligned with the axis XYZ that occupies this entity. | 
 

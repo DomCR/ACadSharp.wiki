@@ -1,6 +1,6 @@
 # Center Property
 
-Center point(in WCS)
+Center point(in WCS).
 
 ## Definition
 

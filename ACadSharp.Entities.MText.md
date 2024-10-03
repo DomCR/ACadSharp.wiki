@@ -54,5 +54,5 @@ This value will always be equal to or less than the value of group code 41  |
 | Returns | Name | Summary | 
 | :-: | :- | :- | 
 | `CadObject` | [Clone](ACadSharp.Entities.MText.Clone) |  | 
-| `BoundingBox` | [GetBoundingBox](ACadSharp.Entities.MText.GetBoundingBox) |  | 
+| `BoundingBox` | [GetBoundingBox](ACadSharp.Entities.MText.GetBoundingBox) | Gets the bounding box aligned with the axis XYZ that occupies this entity. | 
 

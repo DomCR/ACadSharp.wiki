@@ -45,5 +45,5 @@ public class TextEntity
 | Returns | Name | Summary | 
 | :-: | :- | :- | 
 | `CadObject` | [Clone](ACadSharp.Entities.TextEntity.Clone) |  | 
-| `BoundingBox` | [GetBoundingBox](ACadSharp.Entities.TextEntity.GetBoundingBox) |  | 
+| `BoundingBox` | [GetBoundingBox](ACadSharp.Entities.TextEntity.GetBoundingBox) | Gets the bounding box aligned with the axis XYZ that occupies this entity. | 
 

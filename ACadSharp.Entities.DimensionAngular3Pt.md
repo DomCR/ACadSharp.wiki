@@ -35,5 +35,5 @@ public class DimensionAngular3Pt
 
 | Returns | Name | Summary | 
 | :-: | :- | :- | 
-| `BoundingBox` | [GetBoundingBox](ACadSharp.Entities.DimensionAngular3Pt.GetBoundingBox) |  | 
+| `BoundingBox` | [GetBoundingBox](ACadSharp.Entities.DimensionAngular3Pt.GetBoundingBox) | Gets the bounding box aligned with the axis XYZ that occupies this entity. | 
 

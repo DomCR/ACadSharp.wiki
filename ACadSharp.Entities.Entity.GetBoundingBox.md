@@ -1,6 +1,6 @@
 # GetBoundingBox Method
 
-Gets the bounding box aligned with the axis XYZ that ocupies this entity
+Gets the bounding box aligned with the axis XYZ that occupies this entity.
 
 ## Definition
 

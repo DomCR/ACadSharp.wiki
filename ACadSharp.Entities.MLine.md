@@ -39,5 +39,5 @@ public class MLine
 | Returns | Name | Summary | 
 | :-: | :- | :- | 
 | `CadObject` | [Clone](ACadSharp.Entities.MLine.Clone) |  | 
-| `BoundingBox` | [GetBoundingBox](ACadSharp.Entities.MLine.GetBoundingBox) |  | 
+| `BoundingBox` | [GetBoundingBox](ACadSharp.Entities.MLine.GetBoundingBox) | Gets the bounding box aligned with the axis XYZ that occupies this entity. | 
 

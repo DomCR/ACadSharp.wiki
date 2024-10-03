@@ -36,5 +36,5 @@ public class DimensionAngular2Line
 
 | Returns | Name | Summary | 
 | :-: | :- | :- | 
-| `BoundingBox` | [GetBoundingBox](ACadSharp.Entities.DimensionAngular2Line.GetBoundingBox) |  | 
+| `BoundingBox` | [GetBoundingBox](ACadSharp.Entities.DimensionAngular2Line.GetBoundingBox) | Gets the bounding box aligned with the axis XYZ that occupies this entity. | 
 

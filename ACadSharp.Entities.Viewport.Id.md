@@ -1,6 +1,6 @@
 # Id Property
 
-Viewport ID
+Viewport ID.
 
 ## Definition
 

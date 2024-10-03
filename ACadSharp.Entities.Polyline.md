@@ -35,5 +35,5 @@ public abstractclass Polyline
 | :-: | :- | :- | 
 | `CadObject` | [Clone](ACadSharp.Entities.Polyline.Clone) |  | 
 | `IEnumerable<Entity>` | [Explode](ACadSharp.Entities.Polyline.Explode) | Explodes the polyline into a collection of entities formed by <see cref="T:ACadSharp.Entities.Line" /> and <see cref="T:ACadSharp.Entities.Arc" />. | 
-| `BoundingBox` | [GetBoundingBox](ACadSharp.Entities.Polyline.GetBoundingBox) |  | 
+| `BoundingBox` | [GetBoundingBox](ACadSharp.Entities.Polyline.GetBoundingBox) | Gets the bounding box aligned with the axis XYZ that occupies this entity. | 
 

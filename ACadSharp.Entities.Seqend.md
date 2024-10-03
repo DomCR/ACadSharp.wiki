@@ -28,5 +28,5 @@ public class Seqend
 
 | Returns | Name | Summary | 
 | :-: | :- | :- | 
-| `BoundingBox` | [GetBoundingBox](ACadSharp.Entities.Seqend.GetBoundingBox) |  | 
+| `BoundingBox` | [GetBoundingBox](ACadSharp.Entities.Seqend.GetBoundingBox) | Gets the bounding box aligned with the axis XYZ that occupies this entity. | 
 

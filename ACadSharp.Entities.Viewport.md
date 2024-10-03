@@ -27,7 +27,7 @@ public class Viewport
 | `Double` | [BackClipPlane](ACadSharp.Entities.Viewport.BackClipPlane) | Back clip plane Z value. | 
 | `Entity` | [Boundary](ACadSharp.Entities.Viewport.Boundary) | Hard-pointer ID/handle to entity that serves as the viewport's clipping boundary (only present if viewport is non-rectangular) | 
 | `Double` | [Brightness](ACadSharp.Entities.Viewport.Brightness) | View brightness | 
-| `XYZ` | [Center](ACadSharp.Entities.Viewport.Center) | Center point(in WCS) | 
+| `XYZ` | [Center](ACadSharp.Entities.Viewport.Center) | Center point(in WCS). | 
 | `Int16` | [CircleZoomPercent](ACadSharp.Entities.Viewport.CircleZoomPercent) | Circle zoom percent | 
 | `Double` | [Contrast](ACadSharp.Entities.Viewport.Contrast) | View contrast | 
 | `LightingType` | [DefaultLightingType](ACadSharp.Entities.Viewport.DefaultLightingType) | Default lighting type. | 
@@ -36,8 +36,8 @@ public class Viewport
 | `Double` | [FrontClipPlane](ACadSharp.Entities.Viewport.FrontClipPlane) | Front clip plane Z value. | 
 | `List<Layer>` | [FrozenLayers](ACadSharp.Entities.Viewport.FrozenLayers) | Frozen layer object ID/handle(multiple entries may exist) | 
 | `XY` | [GridSpacing](ACadSharp.Entities.Viewport.GridSpacing) | Grid spacing | 
-| `Double` | [Height](ACadSharp.Entities.Viewport.Height) | Height in paper space units | 
-| `Int16` | [Id](ACadSharp.Entities.Viewport.Id) | Viewport ID | 
+| `Double` | [Height](ACadSharp.Entities.Viewport.Height) | Height in paper space units. | 
+| `Int16` | [Id](ACadSharp.Entities.Viewport.Id) | Viewport ID. | 
 | `Double` | [LensLength](ACadSharp.Entities.Viewport.LensLength) | Perspective lens length | 
 | `Int16` | [MajorGridLineFrequency](ACadSharp.Entities.Viewport.MajorGridLineFrequency) | Frequency of major grid lines compared to minor grid lines | 
 | `String` | [ObjectName](ACadSharp.Entities.Viewport.ObjectName) |  | 
@@ -57,18 +57,19 @@ public class Viewport
 | `XYZ` | [UcsXAxis](ACadSharp.Entities.Viewport.UcsXAxis) | UCS X-axis | 
 | `XYZ` | [UcsYAxis](ACadSharp.Entities.Viewport.UcsYAxis) | UCS Y-axis | 
 | `Boolean` | [UseDefaultLighting](ACadSharp.Entities.Viewport.UseDefaultLighting) | Default lighting flag.On when no user lights are specified. | 
-| `XY` | [ViewCenter](ACadSharp.Entities.Viewport.ViewCenter) | View center point(in DCS) | 
+| `XY` | [ViewCenter](ACadSharp.Entities.Viewport.ViewCenter) | View center point(in DCS). | 
 | `XYZ` | [ViewDirection](ACadSharp.Entities.Viewport.ViewDirection) | View direction vector(in WCS) | 
 | `Double` | [ViewHeight](ACadSharp.Entities.Viewport.ViewHeight) | View height(in model space units). | 
 | `XYZ` | [ViewTarget](ACadSharp.Entities.Viewport.ViewTarget) | View target point(in WCS) | 
 | `Double` | [ViewWidth](ACadSharp.Entities.Viewport.ViewWidth) | View width (in model space units). | 
 | `VisualStyle` | [VisualStyle](ACadSharp.Entities.Viewport.VisualStyle) | Visual style | 
-| `Double` | [Width](ACadSharp.Entities.Viewport.Width) | Width in paper space units | 
+| `Double` | [Width](ACadSharp.Entities.Viewport.Width) | Width in paper space units. | 
 
 ## Methods
 
 | Returns | Name | Summary | 
 | :-: | :- | :- | 
 | `CadObject` | [Clone](ACadSharp.Entities.Viewport.Clone) |  | 
-| `BoundingBox` | [GetBoundingBox](ACadSharp.Entities.Viewport.GetBoundingBox) |  | 
+| `BoundingBox` | [GetBoundingBox](ACadSharp.Entities.Viewport.GetBoundingBox) | Gets the bounding box aligned with the axis XYZ that occupies this entity. | 
+| `BoundingBox` | [GetModelBoundingBox](ACadSharp.Entities.Viewport.GetModelBoundingBox) |  | 
 

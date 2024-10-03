@@ -40,5 +40,5 @@ public class Shape
 | Returns | Name | Summary | 
 | :-: | :- | :- | 
 | `CadObject` | [Clone](ACadSharp.Entities.Shape.Clone) |  | 
-| `BoundingBox` | [GetBoundingBox](ACadSharp.Entities.Shape.GetBoundingBox) |  | 
+| `BoundingBox` | [GetBoundingBox](ACadSharp.Entities.Shape.GetBoundingBox) | Gets the bounding box aligned with the axis XYZ that occupies this entity. | 
 

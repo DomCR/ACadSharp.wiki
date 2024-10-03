@@ -33,5 +33,5 @@ public abstractclass UnderlayEntity
 
 | Returns | Name | Summary | 
 | :-: | :- | :- | 
-| `BoundingBox` | [GetBoundingBox](ACadSharp.Entities.UnderlayEntity.GetBoundingBox) |  | 
+| `BoundingBox` | [GetBoundingBox](ACadSharp.Entities.UnderlayEntity.GetBoundingBox) | Gets the bounding box aligned with the axis XYZ that occupies this entity. | 
 

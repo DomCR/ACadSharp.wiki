@@ -36,5 +36,5 @@ public class Face3D
 
 | Returns | Name | Summary | 
 | :-: | :- | :- | 
-| `BoundingBox` | [GetBoundingBox](ACadSharp.Entities.Face3D.GetBoundingBox) |  | 
+| `BoundingBox` | [GetBoundingBox](ACadSharp.Entities.Face3D.GetBoundingBox) | Gets the bounding box aligned with the axis XYZ that occupies this entity. | 
 

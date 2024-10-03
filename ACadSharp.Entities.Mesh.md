@@ -37,5 +37,5 @@ public class Mesh
 
 | Returns | Name | Summary | 
 | :-: | :- | :- | 
-| `BoundingBox` | [GetBoundingBox](ACadSharp.Entities.Mesh.GetBoundingBox) |  | 
+| `BoundingBox` | [GetBoundingBox](ACadSharp.Entities.Mesh.GetBoundingBox) | Gets the bounding box aligned with the axis XYZ that occupies this entity. | 
 

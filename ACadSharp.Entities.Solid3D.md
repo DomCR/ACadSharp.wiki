@@ -31,5 +31,5 @@ public class Solid3D
 
 | Returns | Name | Summary | 
 | :-: | :- | :- | 
-| `BoundingBox` | [GetBoundingBox](ACadSharp.Entities.Solid3D.GetBoundingBox) |  | 
+| `BoundingBox` | [GetBoundingBox](ACadSharp.Entities.Solid3D.GetBoundingBox) | Gets the bounding box aligned with the axis XYZ that occupies this entity. | 
 

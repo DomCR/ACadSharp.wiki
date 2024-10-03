@@ -1,6 +1,6 @@
 # ViewCenter Property
 
-View center point(in DCS)
+View center point(in DCS).
 
 ## Definition
 

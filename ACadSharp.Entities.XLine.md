@@ -33,5 +33,5 @@ public class XLine
 
 | Returns | Name | Summary | 
 | :-: | :- | :- | 
-| `BoundingBox` | [GetBoundingBox](ACadSharp.Entities.XLine.GetBoundingBox) |  | 
+| `BoundingBox` | [GetBoundingBox](ACadSharp.Entities.XLine.GetBoundingBox) | Gets the bounding box aligned with the axis XYZ that occupies this entity. | 
 

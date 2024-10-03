@@ -46,5 +46,5 @@ public class Hatch
 | Returns | Name | Summary | 
 | :-: | :- | :- | 
 | `CadObject` | [Clone](ACadSharp.Entities.Hatch.Clone) |  | 
-| `BoundingBox` | [GetBoundingBox](ACadSharp.Entities.Hatch.GetBoundingBox) |  | 
+| `BoundingBox` | [GetBoundingBox](ACadSharp.Entities.Hatch.GetBoundingBox) | Gets the bounding box aligned with the axis XYZ that occupies this entity. | 
 

@@ -30,5 +30,5 @@ public abstractclass Vertex
 
 | Returns | Name | Summary | 
 | :-: | :- | :- | 
-| `BoundingBox` | [GetBoundingBox](ACadSharp.Entities.Vertex.GetBoundingBox) |  | 
+| `BoundingBox` | [GetBoundingBox](ACadSharp.Entities.Vertex.GetBoundingBox) | Gets the bounding box aligned with the axis XYZ that occupies this entity. | 
 

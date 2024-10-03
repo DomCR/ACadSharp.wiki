@@ -35,5 +35,5 @@ public class Point
 
 | Returns | Name | Summary | 
 | :-: | :- | :- | 
-| `BoundingBox` | [GetBoundingBox](ACadSharp.Entities.Point.GetBoundingBox) |  | 
+| `BoundingBox` | [GetBoundingBox](ACadSharp.Entities.Point.GetBoundingBox) | Gets the bounding box aligned with the axis XYZ that occupies this entity. | 
 

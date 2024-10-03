@@ -1,6 +1,6 @@
 # Height Property
 
-Height in paper space units
+Height in paper space units.
 
 ## Definition
 

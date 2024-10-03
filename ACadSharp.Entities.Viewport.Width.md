@@ -1,6 +1,6 @@
 # Width Property
 
-Width in paper space units
+Width in paper space units.
 
 ## Definition
 

@@ -150,5 +150,5 @@ when the <see cref="F:ACadSharp.Entities.MultiLeaderPropertyOverrideFlags.TextTo
 | Returns | Name | Summary | 
 | :-: | :- | :- | 
 | `CadObject` | [Clone](ACadSharp.Entities.MultiLeader.Clone) |  | 
-| `BoundingBox` | [GetBoundingBox](ACadSharp.Entities.MultiLeader.GetBoundingBox) |  | 
+| `BoundingBox` | [GetBoundingBox](ACadSharp.Entities.MultiLeader.GetBoundingBox) | Gets the bounding box aligned with the axis XYZ that occupies this entity. | 
 

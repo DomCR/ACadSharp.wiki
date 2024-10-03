@@ -5,8 +5,8 @@ to be flipped.
 
 ## Remarks
 
-Arrows are by default drawn inside the extension lines if there is enaugh
-space; otherwise, outside. This flag overrules the standard behaviour.
+Arrows are by default drawn inside the extension lines if there is enough
+space; otherwise, outside. This flag overrules the standard behavior.
 
 ## Definition
 

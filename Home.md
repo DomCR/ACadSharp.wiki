@@ -135,6 +135,7 @@ relative to the landing point. |
 | [HatchPatternType](ACadSharp.Entities.HatchPatternType) | Hatch pattern fill type. | 
 | [HatchStyleType](ACadSharp.Entities.HatchStyleType) | Hatch pattern style. | 
 | [IEntity](ACadSharp.Entities.IEntity) |  | 
+| [IGeometricEntity](ACadSharp.Entities.IGeometricEntity) | Objects with geometric qualities in the drawing. | 
 | [ImageDisplayFlags](ACadSharp.Entities.ImageDisplayFlags) |  | 
 | [Insert](ACadSharp.Entities.Insert) | Represents a <see cref="T:ACadSharp.Entities.Insert" /> entity. | 
 | [InvisibleEdgeFlags](ACadSharp.Entities.InvisibleEdgeFlags) | Defines which edges are hidden. | 

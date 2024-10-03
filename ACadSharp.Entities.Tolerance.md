@@ -36,5 +36,5 @@ public class Tolerance
 
 | Returns | Name | Summary | 
 | :-: | :- | :- | 
-| `BoundingBox` | [GetBoundingBox](ACadSharp.Entities.Tolerance.GetBoundingBox) |  | 
+| `BoundingBox` | [GetBoundingBox](ACadSharp.Entities.Tolerance.GetBoundingBox) | Gets the bounding box aligned with the axis XYZ that occupies this entity. | 
 
