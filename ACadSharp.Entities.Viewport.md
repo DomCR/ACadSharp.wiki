@@ -72,4 +72,5 @@ public class Viewport
 | `CadObject` | [Clone](ACadSharp.Entities.Viewport.Clone) |  | 
 | `BoundingBox` | [GetBoundingBox](ACadSharp.Entities.Viewport.GetBoundingBox) | Gets the bounding box aligned with the axis XYZ that occupies this entity. | 
 | `BoundingBox` | [GetModelBoundingBox](ACadSharp.Entities.Viewport.GetModelBoundingBox) |  | 
+| `List<Entity>` | [SelectEntities(System.Boolean)](ACadSharp.Entities.Viewport.SelectEntities(System.Boolean)) | Gets all the entities from the model that are in the view of the viewport. | 
 

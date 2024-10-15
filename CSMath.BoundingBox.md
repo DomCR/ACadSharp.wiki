@@ -25,6 +25,9 @@ public sealedstruct BoundingBox
 
 | Returns | Name | Summary | 
 | :-: | :- | :- | 
+| `Boolean` | [IsIn(CSMath.BoundingBox, System.Boolean@)](CSMath.BoundingBox.IsIn(CSMath.BoundingBox,_System.Boolean@)) | Checks if the given box is in the bounds of this box. | 
+| `Boolean` | [IsIn(CSMath.BoundingBox)](CSMath.BoundingBox.IsIn(CSMath.BoundingBox)) | Checks if the given box is in the bounds of this box. | 
+| `Boolean` | [IsIn(CSMath.XYZ)](CSMath.BoundingBox.IsIn(CSMath.XYZ)) | Checks if the point is in the bounds of the box. | 
 | `BoundingBox` | [Merge(CSMath.BoundingBox)](CSMath.BoundingBox.Merge(CSMath.BoundingBox)) | Merge 2 boxes into the common one. | 
 | `BoundingBox` | [Move(CSMath.XYZ)](CSMath.BoundingBox.Move(CSMath.XYZ)) | Move the bounding box the amount of specified units. | 
 
