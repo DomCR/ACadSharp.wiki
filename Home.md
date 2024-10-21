@@ -302,7 +302,7 @@ object, that are embedded into the MultiLeader entity. |
 | [UnderlayDefinition](ACadSharp.Objects.UnderlayDefinition) | Common base class for all underlay definitions, like <see cref="T:ACadSharp.Objects.PdfUnderlayDefinition" />. | 
 | [UnknownNonGraphicalObject](ACadSharp.Objects.UnknownNonGraphicalObject) | Class that holds the basic information for an unknown <see cref="T:ACadSharp.Objects.NonGraphicalObject" />. | 
 | [VisualStyle](ACadSharp.Objects.VisualStyle) | Represents a <see cref="T:ACadSharp.Objects.VisualStyle" /> object | 
-| [XRecord](ACadSharp.Objects.XRecord) | Represents a <see cref="T:ACadSharp.Objects.XRecord" /> object | 
+| [XRecord](ACadSharp.Objects.XRecord) | Represents a <see cref="T:ACadSharp.Objects.XRecord" /> object. | 
 
 
 ## [ACadSharp.Objects.Collections Namespace](ACadSharp.Objects.Collections)

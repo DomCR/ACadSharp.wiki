@@ -9,7 +9,7 @@ Add an entry to the collection
 **C#**
 
 ```C#
-public Void Add(T)
+public virtualVoid Add(T)
 ```
 
 ### Return Value

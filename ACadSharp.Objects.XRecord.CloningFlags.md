@@ -1,4 +1,4 @@
-# ClonningFlags Property
+# CloningFlags Property
 
 Duplicate record cloning flag (determines how to merge duplicate entries)
 
@@ -10,7 +10,7 @@ Duplicate record cloning flag (determines how to merge duplicate entries)
 
 ```C#
 DxfCodeValueAttribute
-public DictionaryCloningFlags ClonningFlags { get; set; }
+public DictionaryCloningFlags CloningFlags { get; set; }
 ```
 
 ### Property Value

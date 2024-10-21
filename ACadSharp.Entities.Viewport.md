@@ -43,6 +43,7 @@ public class Viewport
 | `String` | [ObjectName](ACadSharp.Entities.Viewport.ObjectName) |  | 
 | `ObjectType` | [ObjectType](ACadSharp.Entities.Viewport.ObjectType) |  | 
 | `RenderMode` | [RenderMode](ACadSharp.Entities.Viewport.RenderMode) | Render mode | 
+| `Scale` | [Scale](ACadSharp.Entities.Viewport.Scale) |  | 
 | `ShadePlotMode` | [ShadePlotMode](ACadSharp.Entities.Viewport.ShadePlotMode) | Orthographic type of UCS | 
 | `Double` | [SnapAngle](ACadSharp.Entities.Viewport.SnapAngle) | Snap angle | 
 | `XY` | [SnapBase](ACadSharp.Entities.Viewport.SnapBase) | Snap base point | 
