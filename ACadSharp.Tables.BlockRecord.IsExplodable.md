@@ -1,6 +1,6 @@
 # IsExplodable Property
 
-Specifies whether the block can be exploded
+Specifies whether the block can be exploded.
 
 ## Definition
 

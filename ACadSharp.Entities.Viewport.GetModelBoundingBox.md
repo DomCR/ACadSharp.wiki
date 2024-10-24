@@ -1,6 +1,6 @@
 # GetModelBoundingBox Method
 
-
+Gets the bounding box of this viewport in the model space.
 
 ## Definition
 

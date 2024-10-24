@@ -1,6 +1,6 @@
 # PaperRotation Property
 
-Plot paper units.
+Plot paper rotation.
 
 ## Definition
 

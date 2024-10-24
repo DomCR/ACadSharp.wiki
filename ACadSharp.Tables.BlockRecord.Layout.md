@@ -1,6 +1,6 @@
 # Layout Property
 
-Associated Layout
+Associated Layout.
 
 ## Definition
 

@@ -29,5 +29,13 @@ public class Scale
 | `String` | [ObjectName](ACadSharp.Objects.Scale.ObjectName) |  | 
 | `ObjectType` | [ObjectType](ACadSharp.Objects.Scale.ObjectType) |  | 
 | `Double` | [PaperUnits](ACadSharp.Objects.Scale.PaperUnits) | Group description. | 
+| `Double` | [ScaleFactor](ACadSharp.Objects.Scale.ScaleFactor) |  | 
 | `String` | [SubclassMarker](ACadSharp.Objects.Scale.SubclassMarker) |  | 
+
+## Methods
+
+| Returns | Name | Summary | 
+| :-: | :- | :- | 
+| `Double` | [ApplyTo(System.Double)](ACadSharp.Objects.Scale.ApplyTo(System.Double)) |  | 
+| `T` | [ApplyTo\<T\>(T)](ACadSharp.Objects.Scale.ApplyTo_T_(T)) |  | 
 

@@ -33,7 +33,7 @@ public class PlotSettings
 | `XY` | [PaperImageOrigin](ACadSharp.Objects.PlotSettings.PaperImageOrigin) | Paper image origin | 
 | `Double` | [PaperImageOriginX](ACadSharp.Objects.PlotSettings.PaperImageOriginX) | Paper image origin: X value | 
 | `Double` | [PaperImageOriginY](ACadSharp.Objects.PlotSettings.PaperImageOriginY) | Paper image origin: Y value | 
-| `PlotRotation` | [PaperRotation](ACadSharp.Objects.PlotSettings.PaperRotation) | Plot paper units. | 
+| `PlotRotation` | [PaperRotation](ACadSharp.Objects.PlotSettings.PaperRotation) | Plot paper rotation. | 
 | `String` | [PaperSize](ACadSharp.Objects.PlotSettings.PaperSize) | Paper size | 
 | `PlotPaperUnits` | [PaperUnits](ACadSharp.Objects.PlotSettings.PaperUnits) | Plot paper units. | 
 | `Double` | [PaperWidth](ACadSharp.Objects.PlotSettings.PaperWidth) | Physical paper width in millimeters | 

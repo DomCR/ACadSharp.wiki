@@ -1,6 +1,6 @@
 # CanScale Property
 
-Specifies the scaling allowed for the block
+Specifies the scaling allowed for the block.
 
 ## Definition
 

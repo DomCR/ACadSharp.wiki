@@ -26,19 +26,19 @@ public class BlockRecord
 | `IEnumerable<AttributeDefinition>` | [AttributeDefinitions](ACadSharp.Tables.BlockRecord.AttributeDefinitions) | Attribute definitions in this block | 
 | `BlockEnd` | [BlockEnd](ACadSharp.Tables.BlockRecord.BlockEnd) | End block entity for this Block record. | 
 | `Block` | [BlockEntity](ACadSharp.Tables.BlockRecord.BlockEntity) | Block entity for this record | 
-| `Boolean` | [CanScale](ACadSharp.Tables.BlockRecord.CanScale) | Specifies the scaling allowed for the block | 
+| `Boolean` | [CanScale](ACadSharp.Tables.BlockRecord.CanScale) | Specifies the scaling allowed for the block. | 
 | `CadObjectCollection<Entity>` | [Entities](ACadSharp.Tables.BlockRecord.Entities) | Entities owned by this block. | 
 | `BlockTypeFlags` | [Flags](ACadSharp.Tables.BlockRecord.Flags) |  | 
 | `Boolean` | [HasAttributes](ACadSharp.Tables.BlockRecord.HasAttributes) | Flag indicating if the Block has Attributes attached | 
-| `Boolean` | [IsExplodable](ACadSharp.Tables.BlockRecord.IsExplodable) | Specifies whether the block can be exploded | 
-| `Layout` | [Layout](ACadSharp.Tables.BlockRecord.Layout) | Associated Layout | 
+| `Boolean` | [IsExplodable](ACadSharp.Tables.BlockRecord.IsExplodable) | Specifies whether the block can be exploded. | 
+| `Layout` | [Layout](ACadSharp.Tables.BlockRecord.Layout) | Associated Layout. | 
 | `String` | [ObjectName](ACadSharp.Tables.BlockRecord.ObjectName) |  | 
 | `ObjectType` | [ObjectType](ACadSharp.Tables.BlockRecord.ObjectType) |  | 
-| `Byte[]` | [Preview](ACadSharp.Tables.BlockRecord.Preview) | DXF: Binary data for bitmap preview | 
+| `Byte[]` | [Preview](ACadSharp.Tables.BlockRecord.Preview) | DXF: Binary data for bitmap preview. | 
 | `SortEntitiesTable` | [SortEntitiesTable](ACadSharp.Tables.BlockRecord.SortEntitiesTable) | Sort entities table for this block record. | 
 | `String` | [SubclassMarker](ACadSharp.Tables.BlockRecord.SubclassMarker) |  | 
 | `UnitsType` | [Units](ACadSharp.Tables.BlockRecord.Units) | Block insertion units | 
-| `IEnumerable<Viewport>` | [Viewports](ACadSharp.Tables.BlockRecord.Viewports) | Viewports attached to this block | 
+| `IEnumerable<Viewport>` | [Viewports](ACadSharp.Tables.BlockRecord.Viewports) | ViewPorts attached to this block | 
 
 ## Methods
 

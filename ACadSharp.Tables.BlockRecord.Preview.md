@@ -1,6 +1,6 @@
 # Preview Property
 
-DXF: Binary data for bitmap preview
+DXF: Binary data for bitmap preview.
 
 ## Remarks
 

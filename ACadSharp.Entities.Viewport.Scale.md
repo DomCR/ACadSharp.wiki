@@ -1,6 +1,6 @@
 # Scale Property
 
-
+Scale assigned for this viewport.
 
 ## Definition
 

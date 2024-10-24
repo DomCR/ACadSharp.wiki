@@ -1,6 +1,6 @@
 # Viewports Property
 
-Viewports attached to this block
+ViewPorts attached to this block
 
 ## Definition
 

@@ -43,7 +43,9 @@ public class Viewport
 | `String` | [ObjectName](ACadSharp.Entities.Viewport.ObjectName) |  | 
 | `ObjectType` | [ObjectType](ACadSharp.Entities.Viewport.ObjectType) |  | 
 | `RenderMode` | [RenderMode](ACadSharp.Entities.Viewport.RenderMode) | Render mode | 
-| `Scale` | [Scale](ACadSharp.Entities.Viewport.Scale) |  | 
+| `Boolean` | [RepresentsPaper](ACadSharp.Entities.Viewport.RepresentsPaper) | Flag that set for those viewports that represent the paper in the view. | 
+| `Scale` | [Scale](ACadSharp.Entities.Viewport.Scale) | Scale assigned for this viewport. | 
+| `Double` | [ScaleFactor](ACadSharp.Entities.Viewport.ScaleFactor) | Scale factor applied in this viewport. | 
 | `ShadePlotMode` | [ShadePlotMode](ACadSharp.Entities.Viewport.ShadePlotMode) | Orthographic type of UCS | 
 | `Double` | [SnapAngle](ACadSharp.Entities.Viewport.SnapAngle) | Snap angle | 
 | `XY` | [SnapBase](ACadSharp.Entities.Viewport.SnapBase) | Snap base point | 
@@ -72,6 +74,6 @@ public class Viewport
 | :-: | :- | :- | 
 | `CadObject` | [Clone](ACadSharp.Entities.Viewport.Clone) |  | 
 | `BoundingBox` | [GetBoundingBox](ACadSharp.Entities.Viewport.GetBoundingBox) | Gets the bounding box aligned with the axis XYZ that occupies this entity. | 
-| `BoundingBox` | [GetModelBoundingBox](ACadSharp.Entities.Viewport.GetModelBoundingBox) |  | 
+| `BoundingBox` | [GetModelBoundingBox](ACadSharp.Entities.Viewport.GetModelBoundingBox) | Gets the bounding box of this viewport in the model space. | 
 | `List<Entity>` | [SelectEntities(System.Boolean)](ACadSharp.Entities.Viewport.SelectEntities(System.Boolean)) | Gets all the entities from the model that are in the view of the viewport. | 
 
