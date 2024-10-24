@@ -18,8 +18,10 @@ public sealedstruct BoundingBox
 | :-: | :- | :- | 
 | `XYZ` | [Center](CSMath.BoundingBox.Center) | Center of the box. | 
 | `BoundingBoxExtent` | [Extent](CSMath.BoundingBox.Extent) |  | 
+| `Double` | [Height](CSMath.BoundingBox.Height) |  | 
 | `XYZ` | [Max](CSMath.BoundingBox.Max) | Get the max corner of the bounding box. | 
 | `XYZ` | [Min](CSMath.BoundingBox.Min) | Get the min corner of the bounding box. | 
+| `Double` | [Width](CSMath.BoundingBox.Width) |  | 
 
 ## Methods
 
