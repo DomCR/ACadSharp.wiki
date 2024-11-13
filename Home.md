@@ -439,6 +439,6 @@ object, that are embedded into the MultiLeader entity. |
 
 | Name | Summary | 
 | :- | :- | 
-| [IDictionaryExtension](CSUtilities.Extensions.IDictionaryExtension) | Estensions for <see cref="T:System.Collections.Generic.IDictionary`2" /> | 
+| [IDictionaryExtension](CSUtilities.Extensions.IDictionaryExtension) | Extensions for <see cref="T:System.Collections.Generic.IDictionary`2" /> | 
 
 
