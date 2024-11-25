@@ -19,12 +19,13 @@ public class CadDocument
 | `AppIdsTable` | [AppIds](ACadSharp.CadDocument.AppIds) | The collection of all registered applications in the drawing | 
 | `BlockRecordsTable` | [BlockRecords](ACadSharp.CadDocument.BlockRecords) | The collection of all block records in the drawing | 
 | `DxfClassCollection` | [Classes](ACadSharp.CadDocument.Classes) | Dxf classes defined in this document | 
+| `ColorCollection` | [Colors](ACadSharp.CadDocument.Colors) | The collection of all book colors in the drawing. | 
 | `DimensionStylesTable` | [DimensionStyles](ACadSharp.CadDocument.DimensionStyles) | The collection of all dimension styles in the drawing | 
 | `CadObjectCollection<Entity>` | [Entities](ACadSharp.CadDocument.Entities) | Collection with all the entities in the drawing | 
 | `GroupCollection` | [Groups](ACadSharp.CadDocument.Groups) | The collection of all groups in the drawing.  | 
 | `UInt64` | [Handle](ACadSharp.CadDocument.Handle) | The document handle is always 0, this field makes sure that no object overrides this value | 
 | `CadHeader` | [Header](ACadSharp.CadDocument.Header) | Contains all the header variables for this document. | 
-| `ImageDefinitionCollection` | [ImageDefinitions](ACadSharp.CadDocument.ImageDefinitions) |  | 
+| `ImageDefinitionCollection` | [ImageDefinitions](ACadSharp.CadDocument.ImageDefinitions) | The collection of all images in the drawing.  | 
 | `LayersTable` | [Layers](ACadSharp.CadDocument.Layers) | The collection of all layers in the drawing | 
 | `LayoutCollection` | [Layouts](ACadSharp.CadDocument.Layouts) | The collection of all layouts in the drawing. | 
 | `LineTypesTable` | [LineTypes](ACadSharp.CadDocument.LineTypes) | The collection of all linetypes in the drawing | 

@@ -4,6 +4,7 @@
 
 | Name | Summary | 
 | :- | :- | 
+| [ColorCollection](ACadSharp.Objects.Collections.ColorCollection) |  | 
 | [GroupCollection](ACadSharp.Objects.Collections.GroupCollection) |  | 
 | [ImageDefinitionCollection](ACadSharp.Objects.Collections.ImageDefinitionCollection) |  | 
 | [LayoutCollection](ACadSharp.Objects.Collections.LayoutCollection) |  | 

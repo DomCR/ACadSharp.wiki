@@ -261,6 +261,7 @@ relative to the landing point. |
 | [AcdbPlaceHolder](ACadSharp.Objects.AcdbPlaceHolder) | Represents a <see cref="T:ACadSharp.Objects.AcdbPlaceHolder" /> object. | 
 | [BlockVisibilityParameter](ACadSharp.Objects.BlockVisibilityParameter) | Represents a BLOCKVISIBILITYPARAMETER object, in AutoCAD used to
 control the visibility state of entities in a dynamic block. | 
+| [BookColor](ACadSharp.Objects.BookColor) | Represents a <see cref="T:ACadSharp.Objects.BookColor" /> object. | 
 | [CadDictionary](ACadSharp.Objects.CadDictionary) | Represents a <see cref="T:ACadSharp.Objects.CadDictionary" /> object. | 
 | [CadDictionaryWithDefault](ACadSharp.Objects.CadDictionaryWithDefault) | Represents a <see cref="T:ACadSharp.Objects.CadDictionaryWithDefault" /> object. | 
 | [DictionaryCloningFlags](ACadSharp.Objects.DictionaryCloningFlags) | Duplicate record cloning flag (determines how to merge duplicate entries). | 
@@ -315,6 +316,7 @@ object, that are embedded into the MultiLeader entity. |
 
 | Name | Summary | 
 | :- | :- | 
+| [ColorCollection](ACadSharp.Objects.Collections.ColorCollection) |  | 
 | [GroupCollection](ACadSharp.Objects.Collections.GroupCollection) |  | 
 | [ImageDefinitionCollection](ACadSharp.Objects.Collections.ImageDefinitionCollection) |  | 
 | [LayoutCollection](ACadSharp.Objects.Collections.LayoutCollection) |  | 

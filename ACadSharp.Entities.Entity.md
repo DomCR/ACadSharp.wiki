@@ -17,6 +17,7 @@ public abstractclass Entity
 
 | Returns | Name | Summary | 
 | :-: | :- | :- | 
+| `BookColor` | [BookColor](ACadSharp.Entities.Entity.BookColor) | Book color for this entity. | 
 | `Color` | [Color](ACadSharp.Entities.Entity.Color) | The True Color object of the object. | 
 | `Boolean` | [IsInvisible](ACadSharp.Entities.Entity.IsInvisible) | Specifies the visibility of an object or the application. | 
 | `Layer` | [Layer](ACadSharp.Entities.Entity.Layer) | Specifies the layer for an object. | 
