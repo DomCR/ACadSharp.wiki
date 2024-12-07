@@ -80,6 +80,7 @@
 | [Spline](ACadSharp.Entities.Spline) | Represents a <see cref="T:ACadSharp.Entities.Spline" /> entity. | 
 | [SplineFlags](ACadSharp.Entities.SplineFlags) | Defines the spline flags | 
 | [SplineFlags1](ACadSharp.Entities.SplineFlags1) | Defines the spline flags 1  | 
+| [TableEntity](ACadSharp.Entities.TableEntity) | Represents a <see cref="T:ACadSharp.Entities.TableEntity" /> entity. | 
 | [TextEntity](ACadSharp.Entities.TextEntity) | Represents a <see cref="T:ACadSharp.Entities.TextEntity" /> | 
 | [TextHorizontalAlignment](ACadSharp.Entities.TextHorizontalAlignment) |  | 
 | [TextMirrorFlag](ACadSharp.Entities.TextMirrorFlag) |  | 

@@ -176,6 +176,7 @@ relative to the landing point. |
 | [Spline](ACadSharp.Entities.Spline) | Represents a <see cref="T:ACadSharp.Entities.Spline" /> entity. | 
 | [SplineFlags](ACadSharp.Entities.SplineFlags) | Defines the spline flags | 
 | [SplineFlags1](ACadSharp.Entities.SplineFlags1) | Defines the spline flags 1  | 
+| [TableEntity](ACadSharp.Entities.TableEntity) | Represents a <see cref="T:ACadSharp.Entities.TableEntity" /> entity. | 
 | [TextEntity](ACadSharp.Entities.TextEntity) | Represents a <see cref="T:ACadSharp.Entities.TextEntity" /> | 
 | [TextHorizontalAlignment](ACadSharp.Entities.TextHorizontalAlignment) |  | 
 | [TextMirrorFlag](ACadSharp.Entities.TextMirrorFlag) |  | 
@@ -304,6 +305,8 @@ object, that are embedded into the MultiLeader entity. |
 | [ShadePlotMode](ACadSharp.Objects.ShadePlotMode) | Defines the shade plot mode | 
 | [ShadePlotResolutionMode](ACadSharp.Objects.ShadePlotResolutionMode) | Defines the shade plot resolution mode. | 
 | [SortEntitiesTable](ACadSharp.Objects.SortEntitiesTable) | Represents a <see cref="T:ACadSharp.Objects.SortEntitiesTable" /> object | 
+| [TableContent](ACadSharp.Objects.TableContent) | Represents a <see cref="T:ACadSharp.Objects.TableContent" /> object. | 
+| [TableStyle](ACadSharp.Objects.TableStyle) |  | 
 | [UnderlayDefinition](ACadSharp.Objects.UnderlayDefinition) | Common base class for all underlay definitions, like <see cref="T:ACadSharp.Objects.PdfUnderlayDefinition" />. | 
 | [UnknownNonGraphicalObject](ACadSharp.Objects.UnknownNonGraphicalObject) | Class that holds the basic information for an unknown <see cref="T:ACadSharp.Objects.NonGraphicalObject" />. | 
 | [VisualStyle](ACadSharp.Objects.VisualStyle) | Represents a <see cref="T:ACadSharp.Objects.VisualStyle" /> object | 

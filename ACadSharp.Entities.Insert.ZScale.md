@@ -1,6 +1,6 @@
 # ZScale Property
 
-Z scale factor 
+Z scale factor.
 
 ## Definition
 

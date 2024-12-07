@@ -1,6 +1,6 @@
 # Block Property
 
-Gets the insert block definition
+Gets the insert block definition.
 
 ## Definition
 

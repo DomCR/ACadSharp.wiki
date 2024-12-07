@@ -24,7 +24,7 @@ public class Insert
 | Returns | Name | Summary | 
 | :-: | :- | :- | 
 | `SeqendCollection<AttributeEntity>` | [Attributes](ACadSharp.Entities.Insert.Attributes) | Attributes from the block reference | 
-| `BlockRecord` | [Block](ACadSharp.Entities.Insert.Block) | Gets the insert block definition | 
+| `BlockRecord` | [Block](ACadSharp.Entities.Insert.Block) | Gets the insert block definition. | 
 | `UInt16` | [ColumnCount](ACadSharp.Entities.Insert.ColumnCount) | Column count | 
 | `Double` | [ColumnSpacing](ACadSharp.Entities.Insert.ColumnSpacing) | Column spacing | 
 | `Boolean` | [HasAttributes](ACadSharp.Entities.Insert.HasAttributes) | True if the insert has attribute entities in it | 
@@ -36,9 +36,9 @@ public class Insert
 | `UInt16` | [RowCount](ACadSharp.Entities.Insert.RowCount) | Row count | 
 | `Double` | [RowSpacing](ACadSharp.Entities.Insert.RowSpacing) | Row spacing | 
 | `String` | [SubclassMarker](ACadSharp.Entities.Insert.SubclassMarker) |  | 
-| `Double` | [XScale](ACadSharp.Entities.Insert.XScale) | X scale factor  | 
-| `Double` | [YScale](ACadSharp.Entities.Insert.YScale) | Y scale factor  | 
-| `Double` | [ZScale](ACadSharp.Entities.Insert.ZScale) | Z scale factor  | 
+| `Double` | [XScale](ACadSharp.Entities.Insert.XScale) | X scale factor. | 
+| `Double` | [YScale](ACadSharp.Entities.Insert.YScale) | Y scale factor. | 
+| `Double` | [ZScale](ACadSharp.Entities.Insert.ZScale) | Z scale factor. | 
 
 ## Methods
 
