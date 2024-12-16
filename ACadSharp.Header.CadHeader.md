@@ -310,5 +310,5 @@ System variable WORLDVIEW |
 | :-: | :- | :- | 
 | `Object` | [GetValue(System.String)](ACadSharp.Header.CadHeader.GetValue(System.String)) |  | 
 | `Dictionary<DxfCode, Object>` | [GetValues(System.String)](ACadSharp.Header.CadHeader.GetValues(System.String)) | Get the primitive values in each dxf code | 
-| `Void` | [SetValue(System.String, System.Object[])](ACadSharp.Header.CadHeader.SetValue(System.String,_System.Object[])) | Set a valueo of a system variable by name | 
+| `Void` | [SetValue(System.String, System.Object[])](ACadSharp.Header.CadHeader.SetValue(System.String,_System.Object[])) | Set a value of a system variable by name | 
 

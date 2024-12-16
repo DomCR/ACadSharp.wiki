@@ -1,6 +1,6 @@
 # SetValue(System.String, System.Object[]) Method
 
-Set a valueo of a system variable by name
+Set a value of a system variable by name
 
 ## Definition
 
