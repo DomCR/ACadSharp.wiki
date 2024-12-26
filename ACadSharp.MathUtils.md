@@ -9,6 +9,8 @@
 **C#**
 
 ```C#
+ObsoleteAttribute
+[Obsolete(Use CSMath.MathHelper instead.)]
 public staticclass MathUtils
 ```
 
