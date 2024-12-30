@@ -23,9 +23,6 @@
 | [DxfPropertyBase\<T\>](ACadSharp.DxfPropertyBase_T_) |  | 
 | [DxfReferenceType](ACadSharp.DxfReferenceType) | Type of dxf reference | 
 | [DxfSubclassMarker](ACadSharp.DxfSubclassMarker) |  | 
-| [ExtendedData](ACadSharp.ExtendedData) |  | 
-| [ExtendedDataDictionary](ACadSharp.ExtendedDataDictionary) |  | 
-| [ExtendedDataRecord](ACadSharp.ExtendedDataRecord) |  | 
 | [FlowDirectionType](ACadSharp.FlowDirectionType) |  | 
 | [GroupCodeValue](ACadSharp.GroupCodeValue) |  | 
 | [GroupCodeValueType](ACadSharp.GroupCodeValueType) | Group codes define the type of the associated value as an integer, a floating-point number, or a string, according to the following table of group code ranges. | 

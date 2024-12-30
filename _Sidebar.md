@@ -11,6 +11,7 @@
 - [ACadSharp.Tables](ACadSharp.Tables)
 - [ACadSharp.Tables.Collections](ACadSharp.Tables.Collections)
 - [ACadSharp.Types.Units](ACadSharp.Types.Units)
+- [ACadSharp.XData](ACadSharp.XData)
 - [CSMath](CSMath)
 - [CSMath.Geometry](CSMath.Geometry)
 - [CSUtilities.Attributes](CSUtilities.Attributes)

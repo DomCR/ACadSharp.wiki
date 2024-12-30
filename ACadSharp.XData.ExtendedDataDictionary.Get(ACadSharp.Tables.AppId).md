@@ -4,7 +4,7 @@ Get ExtendedData for a specific AppId from the Dictionary.
 
 ## Definition
 
-**Namespace:** [ACadSharp.ExtendedDataDictionary](ACadSharp.ExtendedDataDictionary)
+**Namespace:** [ACadSharp.XData.ExtendedDataDictionary](ACadSharp.XData.ExtendedDataDictionary)
 
 **C#**
 
