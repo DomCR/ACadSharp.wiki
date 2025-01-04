@@ -64,6 +64,7 @@ relative to the landing point. |
 | :- | :- | 
 | [CadSystemVariableAttribute](ACadSharp.Attributes.CadSystemVariableAttribute) |  | 
 | [DxfCodeValueAttribute](ACadSharp.Attributes.DxfCodeValueAttribute) |  | 
+| [DxfCollectionCodeValueAttribute](ACadSharp.Attributes.DxfCollectionCodeValueAttribute) |  | 
 | [DxfNameAttribute](ACadSharp.Attributes.DxfNameAttribute) | Mark the class as a dxf class equivalent | 
 | [DxfSubClassAttribute](ACadSharp.Attributes.DxfSubClassAttribute) | Mark the class as a dxf class equivalent | 
 | [ICodeValueAttribute](ACadSharp.Attributes.ICodeValueAttribute) |  | 
@@ -257,15 +258,11 @@ relative to the landing point. |
 | Name | Summary | 
 | :- | :- | 
 | [AcdbPlaceHolder](ACadSharp.Objects.AcdbPlaceHolder) | Represents a <see cref="T:ACadSharp.Objects.AcdbPlaceHolder" /> object. | 
-| [BlockVisibilityParameter](ACadSharp.Objects.BlockVisibilityParameter) | Represents a BLOCKVISIBILITYPARAMETER object, in AutoCAD used to
-control the visibility state of entities in a dynamic block. | 
 | [BookColor](ACadSharp.Objects.BookColor) | Represents a <see cref="T:ACadSharp.Objects.BookColor" /> object. | 
 | [CadDictionary](ACadSharp.Objects.CadDictionary) | Represents a <see cref="T:ACadSharp.Objects.CadDictionary" /> object. | 
 | [CadDictionaryWithDefault](ACadSharp.Objects.CadDictionaryWithDefault) | Represents a <see cref="T:ACadSharp.Objects.CadDictionaryWithDefault" /> object. | 
 | [DictionaryCloningFlags](ACadSharp.Objects.DictionaryCloningFlags) | Duplicate record cloning flag (determines how to merge duplicate entries). | 
 | [DictionaryVariable](ACadSharp.Objects.DictionaryVariable) | Represents a <see cref="T:ACadSharp.Objects.DictionaryVariable" /> object. | 
-| [EvaluationGraph](ACadSharp.Objects.EvaluationGraph) | Represents an evaluation graph containing a list of <see cref="T:ACadSharp.Objects.EvaluationGraph.GraphNode" />
-objects. | 
 | [FaceColorMode](ACadSharp.Objects.FaceColorMode) |  | 
 | [FaceLightingModelType](ACadSharp.Objects.FaceLightingModelType) |  | 
 | [FaceLightingQualityType](ACadSharp.Objects.FaceLightingQualityType) |  | 
@@ -324,6 +321,24 @@ object, that are embedded into the MultiLeader entity. |
 | [MLineStyleCollection](ACadSharp.Objects.Collections.MLineStyleCollection) |  | 
 | [ObjectDictionaryCollection\<T\>](ACadSharp.Objects.Collections.ObjectDictionaryCollection_T_) | Object collection linked to a dictionary | 
 | [ScaleCollection](ACadSharp.Objects.Collections.ScaleCollection) |  | 
+
+
+## [ACadSharp.Objects.Evaluations Namespace](ACadSharp.Objects.Evaluations)
+
+### Classes
+
+| Name | Summary | 
+| :- | :- | 
+| [Block1PtParameter](ACadSharp.Objects.Evaluations.Block1PtParameter) |  | 
+| [Block2PtParameter](ACadSharp.Objects.Evaluations.Block2PtParameter) |  | 
+| [BlockElement](ACadSharp.Objects.Evaluations.BlockElement) |  | 
+| [BlockLinearParameter](ACadSharp.Objects.Evaluations.BlockLinearParameter) |  | 
+| [BlockParameter](ACadSharp.Objects.Evaluations.BlockParameter) |  | 
+| [BlockVisibilityParameter](ACadSharp.Objects.Evaluations.BlockVisibilityParameter) | Represents a BLOCKVISIBILITYPARAMETER object, in AutoCAD used to
+control the visibility state of entities in a dynamic block. | 
+| [EvaluationExpression](ACadSharp.Objects.Evaluations.EvaluationExpression) |  | 
+| [EvaluationGraph](ACadSharp.Objects.Evaluations.EvaluationGraph) | Represents an evaluation graph containing a list of <see cref="T:ACadSharp.Objects.Evaluations.EvaluationGraph.Node" />
+objects. | 
 
 
 ## [ACadSharp.Tables Namespace](ACadSharp.Tables)

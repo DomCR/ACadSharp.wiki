@@ -8,6 +8,7 @@
 - [ACadSharp.IO](ACadSharp.IO)
 - [ACadSharp.Objects](ACadSharp.Objects)
 - [ACadSharp.Objects.Collections](ACadSharp.Objects.Collections)
+- [ACadSharp.Objects.Evaluations](ACadSharp.Objects.Evaluations)
 - [ACadSharp.Tables](ACadSharp.Tables)
 - [ACadSharp.Tables.Collections](ACadSharp.Tables.Collections)
 - [ACadSharp.Types.Units](ACadSharp.Types.Units)

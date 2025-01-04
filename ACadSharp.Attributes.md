@@ -6,6 +6,7 @@
 | :- | :- | 
 | [CadSystemVariableAttribute](ACadSharp.Attributes.CadSystemVariableAttribute) |  | 
 | [DxfCodeValueAttribute](ACadSharp.Attributes.DxfCodeValueAttribute) |  | 
+| [DxfCollectionCodeValueAttribute](ACadSharp.Attributes.DxfCollectionCodeValueAttribute) |  | 
 | [DxfNameAttribute](ACadSharp.Attributes.DxfNameAttribute) | Mark the class as a dxf class equivalent | 
 | [DxfSubClassAttribute](ACadSharp.Attributes.DxfSubClassAttribute) | Mark the class as a dxf class equivalent | 
 | [ICodeValueAttribute](ACadSharp.Attributes.ICodeValueAttribute) |  | 

@@ -4,7 +4,7 @@
 
 ## Definition
 
-**Namespace:** [ACadSharp.Objects.BlockVisibilityParameter](ACadSharp.Objects.BlockVisibilityParameter)
+**Namespace:** [ACadSharp.Objects.Evaluations.EvaluationExpression](ACadSharp.Objects.Evaluations.EvaluationExpression)
 
 **C#**
 

@@ -28,8 +28,10 @@ public class BlockRecord
 | `Block` | [BlockEntity](ACadSharp.Tables.BlockRecord.BlockEntity) | Block entity for this record | 
 | `Boolean` | [CanScale](ACadSharp.Tables.BlockRecord.CanScale) | Specifies the scaling allowed for the block. | 
 | `CadObjectCollection<Entity>` | [Entities](ACadSharp.Tables.BlockRecord.Entities) | Entities owned by this block. | 
+| `EvaluationGraph` | [EvaluationGraph](ACadSharp.Tables.BlockRecord.EvaluationGraph) | Gets the evaluation graph for this block if it has dynamic properties attached to it. | 
 | `BlockTypeFlags` | [Flags](ACadSharp.Tables.BlockRecord.Flags) |  | 
 | `Boolean` | [HasAttributes](ACadSharp.Tables.BlockRecord.HasAttributes) | Flag indicating if the Block has Attributes attached | 
+| `Boolean` | [IsDynamic](ACadSharp.Tables.BlockRecord.IsDynamic) | Active flag if it has an <see cref="T:ACadSharp.Objects.Evaluations.EvaluationGraph" /> attached to it with dynamic expressions. | 
 | `Boolean` | [IsExplodable](ACadSharp.Tables.BlockRecord.IsExplodable) | Specifies whether the block can be exploded. | 
 | `Layout` | [Layout](ACadSharp.Tables.BlockRecord.Layout) | Associated Layout. | 
 | `String` | [ObjectName](ACadSharp.Tables.BlockRecord.ObjectName) |  | 

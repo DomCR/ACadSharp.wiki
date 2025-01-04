@@ -18,6 +18,7 @@ public abstractclass NonGraphicalObject
 | Returns | Name | Summary | 
 | :-: | :- | :- | 
 | `String` | [Name](ACadSharp.Objects.NonGraphicalObject.Name) | Name identifier for this object. | 
+| `ObjectType` | [ObjectType](ACadSharp.Objects.NonGraphicalObject.ObjectType) |  | 
 
 ## Methods
 

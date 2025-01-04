@@ -5,15 +5,11 @@
 | Name | Summary | 
 | :- | :- | 
 | [AcdbPlaceHolder](ACadSharp.Objects.AcdbPlaceHolder) | Represents a <see cref="T:ACadSharp.Objects.AcdbPlaceHolder" /> object. | 
-| [BlockVisibilityParameter](ACadSharp.Objects.BlockVisibilityParameter) | Represents a BLOCKVISIBILITYPARAMETER object, in AutoCAD used to
-control the visibility state of entities in a dynamic block. | 
 | [BookColor](ACadSharp.Objects.BookColor) | Represents a <see cref="T:ACadSharp.Objects.BookColor" /> object. | 
 | [CadDictionary](ACadSharp.Objects.CadDictionary) | Represents a <see cref="T:ACadSharp.Objects.CadDictionary" /> object. | 
 | [CadDictionaryWithDefault](ACadSharp.Objects.CadDictionaryWithDefault) | Represents a <see cref="T:ACadSharp.Objects.CadDictionaryWithDefault" /> object. | 
 | [DictionaryCloningFlags](ACadSharp.Objects.DictionaryCloningFlags) | Duplicate record cloning flag (determines how to merge duplicate entries). | 
 | [DictionaryVariable](ACadSharp.Objects.DictionaryVariable) | Represents a <see cref="T:ACadSharp.Objects.DictionaryVariable" /> object. | 
-| [EvaluationGraph](ACadSharp.Objects.EvaluationGraph) | Represents an evaluation graph containing a list of <see cref="T:ACadSharp.Objects.EvaluationGraph.GraphNode" />
-objects. | 
 | [FaceColorMode](ACadSharp.Objects.FaceColorMode) |  | 
 | [FaceLightingModelType](ACadSharp.Objects.FaceLightingModelType) |  | 
 | [FaceLightingQualityType](ACadSharp.Objects.FaceLightingQualityType) |  | 
