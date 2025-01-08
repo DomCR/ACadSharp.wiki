@@ -1,10 +1,10 @@
 # PointDisplayMode Property
 
-Point display mode
+Controls how point objects are displayed.
 
 ## Remarks
 
-System variable PDMODE
+System variable PDMODE.
 
 ## Definition
 

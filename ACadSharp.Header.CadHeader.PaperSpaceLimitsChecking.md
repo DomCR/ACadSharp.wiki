@@ -1,7 +1,10 @@
 # PaperSpaceLimitsChecking Property
 
-Limits checking in paper space when nonzero <br />
-System variable PLIMCHECK
+Limits checking in paper space when nonzero.
+
+## Remarks
+
+System variable PLIMCHECK.
 
 ## Definition
 

@@ -3,7 +3,10 @@
 Controls the properties of xref-dependent layers: <br />
 0 = Don't retain xref-dependent visibility settings <br />
 1 = Retain xref-dependent visibility settings <br />
-System variable VISRETAIN
+
+## Remarks
+
+System variable VISRETAIN.
 
 ## Definition
 

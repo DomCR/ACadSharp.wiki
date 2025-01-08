@@ -1,6 +1,6 @@
 # CurrentEntityLineWeight Property
 
-Lineweight of new objects
+Line weight of new objects
 
 ## Remarks
 

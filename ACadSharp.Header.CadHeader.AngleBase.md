@@ -1,6 +1,6 @@
 # AngleBase Property
 
-Angle 0 direction
+Sets the zero (0) base angle with respect to the current UCS.
 
 ## Remarks
 

@@ -1,6 +1,6 @@
 # FillMode Property
 
-Fill mode on if nonzero
+Specifies whether hatches and fills, 2D solids, and wide polylines are filled in.
 
 ## Remarks
 

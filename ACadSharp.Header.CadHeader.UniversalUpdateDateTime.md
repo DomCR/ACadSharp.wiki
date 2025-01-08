@@ -1,10 +1,10 @@
 # UniversalUpdateDateTime Property
 
-Universal date/time of the last update/save(see Special Handling of Date/Time Variables)
+Universal date/time of the last update/save(see Special Handling of Date/Time Variables).
 
 ## Remarks
 
-System variable TDUUPDATE
+System variable TDUUPDATE.
 
 ## Definition
 

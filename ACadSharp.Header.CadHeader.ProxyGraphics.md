@@ -1,10 +1,10 @@
 # ProxyGraphics Property
 
-Controls the saving of proxy object images
+Specifies whether images of proxy objects are saved in the drawing.
 
 ## Remarks
 
-System variable PROXYGRAPHICS
+System variable PROXYGRAPHICS.
 
 ## Definition
 

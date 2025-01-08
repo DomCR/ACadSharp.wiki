@@ -1,10 +1,10 @@
 # UserShort5 Property
 
-Integer variable intended for use by third-party developers
+Integer variable intended for use by third-party developers.
 
 ## Remarks
 
-System variable USERI5
+System variable USERI5.
 
 ## Definition
 

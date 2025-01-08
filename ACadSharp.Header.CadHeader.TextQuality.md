@@ -1,10 +1,10 @@
 # TextQuality Property
 
-
+Sets the resolution of TrueType text for plotting and rendering.
 
 ## Remarks
 
-System variable TEXTQLTY
+System variable TEXTQLTY.
 
 ## Definition
 

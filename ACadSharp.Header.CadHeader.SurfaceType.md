@@ -1,10 +1,10 @@
 # SurfaceType Property
 
-Surface type for PEDIT Smooth
+Surface type for PEDIT Smooth.
 
 ## Remarks
 
-System variable SURFTYPE
+System variable SURFTYPE.
 
 ## Definition
 

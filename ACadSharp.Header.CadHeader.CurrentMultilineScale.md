@@ -1,10 +1,10 @@
 # CurrentMultilineScale Property
 
-Current multiline scale
+Current multiline scale.
 
 ## Remarks
 
-System variable CMLSCALE
+System variable CMLSCALE.
 
 ## Definition
 

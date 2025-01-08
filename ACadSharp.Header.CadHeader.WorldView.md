@@ -1,7 +1,10 @@
 # WorldView Property
 
-Determines whether input for the DVIEW and VPOINT command evaluated as relative to the WCS or current UCS <br />
-System variable WORLDVIEW
+Determines whether input to the DVIEW and VPOINT commands is relative to the WCS (default) or the current UCS.
+
+## Remarks
+
+System variable WORLDVIEW.
 
 ## Definition
 

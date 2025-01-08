@@ -1,10 +1,10 @@
 # UnitMode Property
 
-Low bit set = Display fractions, feet-and-inches, and surveyor's angles in input format
+Controls the display format for units.
 
 ## Remarks
 
-System variable UNITMODE
+System variable UNITMODE.
 
 ## Definition
 

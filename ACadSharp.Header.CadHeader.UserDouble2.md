@@ -1,10 +1,10 @@
 # UserDouble2 Property
 
-Real variable intended for use by third-party developers
+Real variable intended for use by third-party developers.
 
 ## Remarks
 
-System variable $USERR2
+System variable USERR2.
 
 ## Definition
 

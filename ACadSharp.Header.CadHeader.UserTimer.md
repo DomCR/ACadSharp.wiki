@@ -1,7 +1,10 @@
 # UserTimer Property
 
-Controls the user timer for the drawing
-System variable USRTIMER
+Controls the user timer for the drawing.
+
+## Remarks
+
+System variable USRTIMER.
 
 ## Definition
 

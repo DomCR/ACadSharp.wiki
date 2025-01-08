@@ -1,10 +1,10 @@
 # UpdateDateTime Property
 
-Local date/time of last drawing update(see Special Handling of Date/Time Variables)
+Local date/time of last drawing update(see Special Handling of Date/Time Variables).
 
 ## Remarks
 
-System variable TDUPDATE
+System variable TDUPDATE.
 
 ## Definition
 

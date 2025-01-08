@@ -1,7 +1,10 @@
 # ShowModelSpace Property
 
-1 for previous release compatibility mode; 0 otherwise <br />
-System variable TILEMODE
+Determines whether the Model tab or the most-recently accessed named layout tab is active.
+
+## Remarks
+
+System variable TILEMODE.
 
 ## Definition
 

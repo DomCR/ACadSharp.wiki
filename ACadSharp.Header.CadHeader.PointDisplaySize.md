@@ -1,10 +1,10 @@
 # PointDisplaySize Property
 
-Point display size
+Sets the display size for point objects.
 
 ## Remarks
 
-System variable PDSIZE
+System variable PDSIZE.
 
 ## Definition
 

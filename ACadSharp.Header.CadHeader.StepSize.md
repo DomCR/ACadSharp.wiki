@@ -1,6 +1,10 @@
 # StepSize Property
 
+Specifies the size of each step when in walk or fly mode, in drawing units.
 
+## Remarks
+
+System variable STEPSIZE
 
 ## Definition
 
@@ -9,6 +13,7 @@
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public Double StepSize { get; set; }
 ```
 

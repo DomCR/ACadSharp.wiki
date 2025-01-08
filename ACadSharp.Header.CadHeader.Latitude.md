@@ -1,6 +1,6 @@
 # Latitude Property
 
-Specifies the latitude of the drawing model in decimal format
+Specifies the latitude of the drawing model in decimal format.
 
 ## Remarks
 

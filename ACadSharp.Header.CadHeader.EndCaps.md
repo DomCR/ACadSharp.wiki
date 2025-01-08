@@ -1,6 +1,6 @@
 # EndCaps Property
 
-Lineweight endcaps setting for new objects
+Line weight end-caps setting for new objects
 
 ## Remarks
 

@@ -1,10 +1,10 @@
 # ChamferDistance2 Property
 
-Second  chamfer distance
+Sets the second chamfer distance when CHAMMODE is set to 0.
 
 ## Remarks
 
-System variable CHAMFERB
+System variable CHAMFERB.
 
 ## Definition
 

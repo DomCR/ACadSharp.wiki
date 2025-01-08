@@ -1,10 +1,10 @@
 # UserDouble5 Property
 
-Real variable intended for use by third-party developers
+Real variable intended for use by third-party developers.
 
 ## Remarks
 
-System variable $USERR5
+System variable USERR5.
 
 ## Definition
 

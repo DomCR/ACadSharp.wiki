@@ -1,10 +1,10 @@
 # TextHeightDefault Property
 
-Default text height
+Sets the default text height when creating new text objects.
 
 ## Remarks
 
-System variable TEXTSIZE
+System variable TEXTSIZE.
 
 ## Definition
 

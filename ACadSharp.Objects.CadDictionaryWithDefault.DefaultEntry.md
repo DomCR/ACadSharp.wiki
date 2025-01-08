@@ -1,10 +1,10 @@
 # DefaultEntry Property
 
-Default object
+Default entry.
 
 ## Remarks
 
-Currently only used for plot style dictionary's default entry, named “Normal”
+Currently only used for plot style dictionary's default entry, named “Normal”.
 
 ## Definition
 

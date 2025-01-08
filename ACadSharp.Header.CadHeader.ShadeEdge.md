@@ -1,10 +1,10 @@
 # ShadeEdge Property
 
-Controls the shading of edges
+Controls the shading of edges.
 
 ## Remarks
 
-System variable SHADEDGE
+System variable SHADEDGE.
 
 ## Definition
 

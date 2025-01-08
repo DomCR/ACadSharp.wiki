@@ -1,10 +1,10 @@
 # CurrentEntityLinetypeScale Property
 
-Current entity linetype scale
+Current entity linetype scale.
 
 ## Remarks
 
-System variable CHAMFERD
+System variable CELTSCALE.
 
 ## Definition
 

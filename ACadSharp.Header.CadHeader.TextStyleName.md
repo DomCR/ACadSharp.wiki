@@ -1,10 +1,10 @@
 # TextStyleName Property
 
-Current text style name
+Sets the name of the current text style.
 
 ## Remarks
 
-System variable TEXTSTYLE
+System variable TEXTSTYLE.
 
 ## Definition
 

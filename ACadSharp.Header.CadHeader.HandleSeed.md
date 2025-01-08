@@ -1,10 +1,10 @@
 # HandleSeed Property
 
-Next available handle
+Next available handle.
 
 ## Remarks
 
-System variable HANDSEED
+System variable HANDSEED.
 
 ## Definition
 

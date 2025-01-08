@@ -1,6 +1,9 @@
 # LimitCheckingOn Property
 
-Nonzero if limits checking is on
+Controls whether you can create objects outside the grid limits.
+
+## Remarks
+
 System variable LIMCHECK.
 
 ## Definition

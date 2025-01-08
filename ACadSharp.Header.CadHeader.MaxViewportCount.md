@@ -1,10 +1,10 @@
 # MaxViewportCount Property
 
-Sets maximum number of viewports to be regenerated
+Sets the maximum number of viewports that can be active at one time in a layout.
 
 ## Remarks
 
-System variable MAXACTVP
+System variable MAXACTVP.
 
 ## Definition
 

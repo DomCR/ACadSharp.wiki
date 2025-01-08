@@ -1,10 +1,10 @@
 # ThicknessDefault Property
 
-Current thickness set by ELEV command
+Sets the default 3D thickness property when creating 2D geometric objects.
 
 ## Remarks
 
-System variable THICKNESS
+System variable THICKNESS.
 
 ## Definition
 

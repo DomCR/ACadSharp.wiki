@@ -1,7 +1,10 @@
 # RegenerationMode Property
 
+Obsolete. Controls automatic regeneration of the drawing.
+
+## Remarks
+
 System variable REGENMODE.
-REGENAUTO mode on if nonzero
 
 ## Definition
 

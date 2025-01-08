@@ -1,7 +1,10 @@
 # ShowSplineControlPoints Property
 
 Controls the display of helixes and smoothed mesh objects.
-System variable SPLFRAME
+
+## Remarks
+
+System variable SPLFRAME.
 
 ## Definition
 

@@ -1,7 +1,10 @@
 # MirrorText Property
 
-Mirror text if nonzero <br />
-System variable MIRRTEXT
+Controls how MIRROR reflects text.
+
+## Remarks
+
+System variable MIRRTEXT.
 
 ## Definition
 

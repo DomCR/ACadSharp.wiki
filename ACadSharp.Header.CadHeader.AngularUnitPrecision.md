@@ -1,10 +1,10 @@
 # AngularUnitPrecision Property
 
-Units precision for angles
+Sets the display precision for angular units and coordinates.
 
 ## Remarks
 
-System variable AUPREC
+System variable AUPREC.
 
 ## Definition
 

@@ -1,10 +1,10 @@
 # ObjectSnapMode Property
 
-Sets running object snaps, only for R13 - R14
+Sets running object snaps.
 
 ## Remarks
 
-System variable OSMODE
+System variable OSMODE.
 
 ## Definition
 
@@ -13,6 +13,7 @@ System variable OSMODE
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public ObjectSnapMode ObjectSnapMode { get; set; }
 ```
 

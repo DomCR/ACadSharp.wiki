@@ -1,10 +1,10 @@
 # SketchIncrement Property
 
-Sketch record increment
+Sketch record increment.
 
 ## Remarks
 
-System variable SKETCHINC
+System variable SKETCHINC.
 
 ## Definition
 

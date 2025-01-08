@@ -1,10 +1,10 @@
 # SurfaceIsolineCount Property
 
-
+Specifies the number of contour lines displayed on the curved surfaces of 3D solids.
 
 ## Remarks
 
-System variable ISOLINES
+System variable ISOLINES.
 
 ## Definition
 

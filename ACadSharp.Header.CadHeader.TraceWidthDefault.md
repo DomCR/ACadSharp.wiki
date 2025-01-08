@@ -1,10 +1,10 @@
 # TraceWidthDefault Property
 
-Default trace width
+Default trace width.
 
 ## Remarks
 
-System variable TRACEWID
+System variable TRACEWID.
 
 ## Definition
 

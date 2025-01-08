@@ -1,10 +1,10 @@
 # ChamferDistance1 Property
 
-First chamfer distance
+Sets the first chamfer distance when CHAMMODE is set to 0.
 
 ## Remarks
 
-System variable CHAMFERA
+System variable CHAMFERA.
 
 ## Definition
 

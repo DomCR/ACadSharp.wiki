@@ -1,7 +1,10 @@
 # AngularDirection Property
 
-Represents angular direction.
-System variable ANGDIR
+Sets the direction of positive angles.
+
+## Remarks
+
+System variable ANGDIR.
 
 ## Definition
 

@@ -1,6 +1,6 @@
 # DisplayLineWeight Property
 
-Controls the display of lineweights on the Model or Layout tab<br />
+Controls whether the lineweights of objects are displayed.<br />
 0 = Lineweight is not displayed<br />
 1 = Lineweight is displayed
 

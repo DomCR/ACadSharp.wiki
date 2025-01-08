@@ -1,10 +1,10 @@
 # PaperSpaceInsertionBase Property
 
-Insertion base set by BASE command(in WCS)
+Paper space insertion base point.
 
 ## Remarks
 
-System variable PINSBASE
+System variable PINSBASE.
 
 ## Definition
 

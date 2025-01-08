@@ -1,10 +1,10 @@
 # CurrentLineTypeName Property
 
-Entity linetype name, or BYBLOCK or BYLAYER
+Sets the linetype of new objects.
 
 ## Remarks
 
-System variable CELTYPE
+System variable CELTYPE.
 
 ## Definition
 

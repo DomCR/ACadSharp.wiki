@@ -1,10 +1,10 @@
 # UserShort1 Property
 
-Integer variable intended for use by third-party developers
+Integer variable intended for use by third-party developers.
 
 ## Remarks
 
-System variable USERI1
+System variable USERI1.
 
 ## Definition
 

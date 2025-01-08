@@ -1,6 +1,6 @@
 # JoinStyle Property
 
-Lineweight joint setting for new objects
+Line weight joint setting for new objects
 
 ## Remarks
 

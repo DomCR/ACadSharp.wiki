@@ -1,10 +1,10 @@
-# MultiLineStyleName Property
+# CurrentMultiLineStyleName Property
 
-Current multiline style name
+Current multiline style name.
 
 ## Remarks
 
-System variable CMLSTYLE
+System variable CMLSTYLE.
 
 ## Definition
 
@@ -14,7 +14,7 @@ System variable CMLSTYLE
 
 ```C#
 CadSystemVariableAttribute
-public String MultiLineStyleName { get; internal set; }
+public String CurrentMultiLineStyleName { get; set; }
 ```
 
 ### Property Value

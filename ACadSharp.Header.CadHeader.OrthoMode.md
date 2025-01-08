@@ -1,7 +1,10 @@
 # OrthoMode Property
 
+Constrains cursor movement to the perpendicular.
+
+## Remarks
+
 System variable ORTHOMODE.
-Ortho mode on if nonzero.
 
 ## Definition
 

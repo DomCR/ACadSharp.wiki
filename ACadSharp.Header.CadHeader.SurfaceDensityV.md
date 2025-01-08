@@ -1,10 +1,10 @@
 # SurfaceDensityV Property
 
-Surface density(for PEDIT Smooth) in N direction
+Surface density(for PEDIT Smooth) in N direction.
 
 ## Remarks
 
-System variable SURFV
+System variable SURFV.
 
 ## Definition
 

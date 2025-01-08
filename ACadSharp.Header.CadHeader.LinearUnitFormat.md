@@ -1,10 +1,10 @@
 # LinearUnitFormat Property
 
-Units format for coordinates and distances
+Sets the linear units format for creating objects.
 
 ## Remarks
 
-System variable LUNITS
+System variable LUNITS.
 
 ## Definition
 

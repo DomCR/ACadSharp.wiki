@@ -1,10 +1,10 @@
 # PaperSpaceLimitsMax Property
 
-XY drawing limits upper-right corner (in WCS)
+XY drawing limits upper-right corner (in WCS).
 
 ## Remarks
 
-System variable PLIMMAX
+System variable PLIMMAX.
 
 ## Definition
 

@@ -1,10 +1,10 @@
 # SurfaceMeshTabulationCount2 Property
 
-Number of mesh tabulations in second direction
+Number of mesh tabulations in second direction.
 
 ## Remarks
 
-System variable SURFTAB2
+System variable SURFTAB2.
 
 ## Definition
 

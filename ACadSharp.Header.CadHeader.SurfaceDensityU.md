@@ -1,10 +1,10 @@
 # SurfaceDensityU Property
 
-Surface density (for PEDIT Smooth) in M direction
+Surface density (for PEDIT Smooth) in M direction.
 
 ## Remarks
 
-System variable SURFU
+System variable SURFU.
 
 ## Definition
 

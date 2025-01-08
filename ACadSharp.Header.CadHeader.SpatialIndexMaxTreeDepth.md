@@ -1,10 +1,10 @@
 # SpatialIndexMaxTreeDepth Property
 
-Specifies the maximum depth of the spatial index
+Specifies the maximum depth, that is, the number of times the tree-structured spatial index can divide into branches.
 
 ## Remarks
 
-System variable TREEDEPTH
+System variable TREEDEPTH.
 
 ## Definition
 

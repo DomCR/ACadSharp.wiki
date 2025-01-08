@@ -1,6 +1,6 @@
 # MeasurementUnits Property
 
-Sets drawing units
+Controls whether the current drawing uses imperial or metric hatch pattern and linetype files.
 
 ## Remarks
 

@@ -1,10 +1,10 @@
 # CurrentEntityColor Property
 
-Current entity color number
+Current entity color number.
 
 ## Remarks
 
-System variable CECOLOR
+System variable CECOLOR.
 
 ## Definition
 

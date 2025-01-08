@@ -1,10 +1,10 @@
 # UserDouble4 Property
 
-Real variable intended for use by third-party developers
+Real variable intended for use by third-party developers.
 
 ## Remarks
 
-System variable $USERR4
+System variable USERR4.
 
 ## Definition
 

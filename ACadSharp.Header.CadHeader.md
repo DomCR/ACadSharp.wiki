@@ -16,34 +16,35 @@ public class CadHeader
 
 | Returns | Name | Summary | 
 | :-: | :- | :- | 
-| `Double` | [AngleBase](ACadSharp.Header.CadHeader.AngleBase) | Angle 0 direction | 
-| `AngularDirection` | [AngularDirection](ACadSharp.Header.CadHeader.AngularDirection) | Represents angular direction.
-System variable ANGDIR | 
-| `AngularUnitFormat` | [AngularUnit](ACadSharp.Header.CadHeader.AngularUnit) | Entity linetype name, or BYBLOCK or BYLAYER | 
-| `Int16` | [AngularUnitPrecision](ACadSharp.Header.CadHeader.AngularUnitPrecision) | Units precision for angles | 
+| `Double` | [AngleBase](ACadSharp.Header.CadHeader.AngleBase) | Sets the zero (0) base angle with respect to the current UCS. | 
+| `AngularDirection` | [AngularDirection](ACadSharp.Header.CadHeader.AngularDirection) | Sets the direction of positive angles. | 
+| `AngularUnitFormat` | [AngularUnit](ACadSharp.Header.CadHeader.AngularUnit) | Sets units for angles. | 
+| `Int16` | [AngularUnitPrecision](ACadSharp.Header.CadHeader.AngularUnitPrecision) | Sets the display precision for angular units and coordinates. | 
 | `String` | [ArrowBlockName](ACadSharp.Header.CadHeader.ArrowBlockName) | Arrow block name for leaders | 
 | `Boolean` | [AssociatedDimensions](ACadSharp.Header.CadHeader.AssociatedDimensions) |  | 
-| `AttributeVisibilityMode` | [AttributeVisibility](ACadSharp.Header.CadHeader.AttributeVisibility) | Attribute visibility | 
+| `AttributeVisibilityMode` | [AttributeVisibility](ACadSharp.Header.CadHeader.AttributeVisibility) | Controls display of attributes. | 
 | `Boolean` | [BlipMode](ACadSharp.Header.CadHeader.BlipMode) | System variable BLIPMODE	?? | 
 | `Boolean` | [CameraDisplayObjects](ACadSharp.Header.CadHeader.CameraDisplayObjects) |  | 
 | `Double` | [CameraHeight](ACadSharp.Header.CadHeader.CameraHeight) |  | 
-| `Double` | [ChamferAngle](ACadSharp.Header.CadHeader.ChamferAngle) | Chamfer angle | 
-| `Double` | [ChamferDistance1](ACadSharp.Header.CadHeader.ChamferDistance1) | First chamfer distance | 
-| `Double` | [ChamferDistance2](ACadSharp.Header.CadHeader.ChamferDistance2) | Second  chamfer distance | 
-| `Double` | [ChamferLength](ACadSharp.Header.CadHeader.ChamferLength) | Chamfer length | 
+| `Double` | [ChamferAngle](ACadSharp.Header.CadHeader.ChamferAngle) | Sets the chamfer angle when CHAMMODE is set to 1. | 
+| `Double` | [ChamferDistance1](ACadSharp.Header.CadHeader.ChamferDistance1) | Sets the first chamfer distance when CHAMMODE is set to 0. | 
+| `Double` | [ChamferDistance2](ACadSharp.Header.CadHeader.ChamferDistance2) | Sets the second chamfer distance when CHAMMODE is set to 0. | 
+| `Double` | [ChamferLength](ACadSharp.Header.CadHeader.ChamferLength) | Sets the chamfer length when CHAMMODE is set to 1. | 
 | `String` | [CodePage](ACadSharp.Header.CadHeader.CodePage) | Drawing code page. | 
-| `DateTime` | [CreateDateTime](ACadSharp.Header.CadHeader.CreateDateTime) | Local date/time of drawing creation (see Special Handling of Date/Time Variables) | 
-| `Boolean` | [CreateEllipseAsPolyline](ACadSharp.Header.CadHeader.CreateEllipseAsPolyline) |  | 
-| `Color` | [CurrentEntityColor](ACadSharp.Header.CadHeader.CurrentEntityColor) | Current entity color number | 
-| `Double` | [CurrentEntityLinetypeScale](ACadSharp.Header.CadHeader.CurrentEntityLinetypeScale) | Current entity linetype scale | 
-| `LineweightType` | [CurrentEntityLineWeight](ACadSharp.Header.CadHeader.CurrentEntityLineWeight) | Lineweight of new objects | 
+| `DateTime` | [CreateDateTime](ACadSharp.Header.CadHeader.CreateDateTime) | Local date/time of drawing creation (see Special Handling of Date/Time Variables). | 
+| `Boolean` | [CreateEllipseAsPolyline](ACadSharp.Header.CadHeader.CreateEllipseAsPolyline) | Controls the ellipse type created with ELLIPSE. | 
+| `Color` | [CurrentEntityColor](ACadSharp.Header.CadHeader.CurrentEntityColor) | Current entity color number. | 
+| `Double` | [CurrentEntityLinetypeScale](ACadSharp.Header.CadHeader.CurrentEntityLinetypeScale) | Current entity linetype scale. | 
+| `LineweightType` | [CurrentEntityLineWeight](ACadSharp.Header.CadHeader.CurrentEntityLineWeight) | Line weight of new objects | 
 | `EntityPlotStyleType` | [CurrentEntityPlotStyle](ACadSharp.Header.CadHeader.CurrentEntityPlotStyle) | Plot style type of new objects | 
 | `Layer` | [CurrentLayer](ACadSharp.Header.CadHeader.CurrentLayer) |  | 
-| `String` | [CurrentLayerName](ACadSharp.Header.CadHeader.CurrentLayerName) | Current layer name | 
+| `String` | [CurrentLayerName](ACadSharp.Header.CadHeader.CurrentLayerName) | Sets the current layer. | 
 | `LineType` | [CurrentLineType](ACadSharp.Header.CadHeader.CurrentLineType) |  | 
-| `String` | [CurrentLineTypeName](ACadSharp.Header.CadHeader.CurrentLineTypeName) | Entity linetype name, or BYBLOCK or BYLAYER | 
-| `VerticalAlignmentType` | [CurrentMultilineJustification](ACadSharp.Header.CadHeader.CurrentMultilineJustification) | Current multiline justification | 
-| `Double` | [CurrentMultilineScale](ACadSharp.Header.CadHeader.CurrentMultilineScale) | Current multiline scale | 
+| `String` | [CurrentLineTypeName](ACadSharp.Header.CadHeader.CurrentLineTypeName) | Sets the linetype of new objects. | 
+| `MLineStyle` | [CurrentMLineStyle](ACadSharp.Header.CadHeader.CurrentMLineStyle) |  | 
+| `VerticalAlignmentType` | [CurrentMultilineJustification](ACadSharp.Header.CadHeader.CurrentMultilineJustification) | Current multiline justification. | 
+| `Double` | [CurrentMultilineScale](ACadSharp.Header.CadHeader.CurrentMultilineScale) | Current multiline scale. | 
+| `String` | [CurrentMultiLineStyleName](ACadSharp.Header.CadHeader.CurrentMultiLineStyleName) | Current multiline style name. | 
 | `TextStyle` | [CurrentTextStyle](ACadSharp.Header.CadHeader.CurrentTextStyle) |  | 
 | `Char` | [DgnUnderlayFramesVisibility](ACadSharp.Header.CadHeader.DgnUnderlayFramesVisibility) |  | 
 | `String` | [DimensionAlternateDimensioningSuffix](ACadSharp.Header.CadHeader.DimensionAlternateDimensioningSuffix) | Alternate dimensioning suffix | 
@@ -129,10 +130,10 @@ System variable ANGDIR |
 | `Int16` | [DimensionUnit](ACadSharp.Header.CadHeader.DimensionUnit) | Controls suppression of zeros for alternate unit dimension values | 
 | `ZeroHandling` | [DimensionZeroHandling](ACadSharp.Header.CadHeader.DimensionZeroHandling) | Controls suppression of zeros for primary unit values | 
 | `Char` | [DisplayLightGlyphs](ACadSharp.Header.CadHeader.DisplayLightGlyphs) |  | 
-| `Boolean` | [DisplayLineWeight](ACadSharp.Header.CadHeader.DisplayLineWeight) | Controls the display of lineweights on the Model or Layout tab<br />
+| `Boolean` | [DisplayLineWeight](ACadSharp.Header.CadHeader.DisplayLineWeight) | Controls whether the lineweights of objects are displayed.<br />
 0 = Lineweight is not displayed<br />
 1 = Lineweight is displayed | 
-| `Boolean` | [DisplaySilhouetteCurves](ACadSharp.Header.CadHeader.DisplaySilhouetteCurves) | Controls the display of silhouette curves of body objects in Wireframe mode | 
+| `Boolean` | [DisplaySilhouetteCurves](ACadSharp.Header.CadHeader.DisplaySilhouetteCurves) | Controls display of silhouette edges of 3D solid and surface objects in the Wireframe or 2D Wireframe visual styles. | 
 | `CadDocument` | [Document](ACadSharp.Header.CadHeader.Document) | Document where this header resides | 
 | `Double` | [DraftAngleFirstCrossSection](ACadSharp.Header.CadHeader.DraftAngleFirstCrossSection) |  | 
 | `Double` | [DraftAngleSecondCrossSection](ACadSharp.Header.CadHeader.DraftAngleSecondCrossSection) |  | 
@@ -141,41 +142,39 @@ System variable ANGDIR |
 | `Double` | [Dw3DPrecision](ACadSharp.Header.CadHeader.Dw3DPrecision) |  | 
 | `Char` | [DwgUnderlayFramesVisibility](ACadSharp.Header.CadHeader.DwgUnderlayFramesVisibility) |  | 
 | `Double` | [Elevation](ACadSharp.Header.CadHeader.Elevation) | Current elevation set by ELEV command | 
-| `Int16` | [EndCaps](ACadSharp.Header.CadHeader.EndCaps) | Lineweight endcaps setting for new objects | 
+| `Int16` | [EndCaps](ACadSharp.Header.CadHeader.EndCaps) | Line weight end-caps setting for new objects | 
 | `ObjectSortingFlags` | [EntitySortingFlags](ACadSharp.Header.CadHeader.EntitySortingFlags) | Controls the object sorting methods | 
 | `Boolean` | [ExtendedNames](ACadSharp.Header.CadHeader.ExtendedNames) | Controls symbol table naming | 
 | `LineweightType` | [ExtensionLineWeight](ACadSharp.Header.CadHeader.ExtensionLineWeight) | Extension line lineweight | 
 | `Byte` | [ExternalReferenceClippingBoundaryType](ACadSharp.Header.CadHeader.ExternalReferenceClippingBoundaryType) | Controls the visibility of xref clipping boundaries | 
-| `Double` | [FacetResolution](ACadSharp.Header.CadHeader.FacetResolution) |  | 
-| `Double` | [FilletRadius](ACadSharp.Header.CadHeader.FilletRadius) | Sketch record increment | 
-| `Boolean` | [FillMode](ACadSharp.Header.CadHeader.FillMode) | Fill mode on if nonzero | 
+| `Double` | [FacetResolution](ACadSharp.Header.CadHeader.FacetResolution) | Adjusts the smoothness of shaded and rendered objects, rendered shadows, and objects with hidden lines removed. | 
+| `Double` | [FilletRadius](ACadSharp.Header.CadHeader.FilletRadius) | Stores the current fillet radius for 2D objects. | 
+| `Boolean` | [FillMode](ACadSharp.Header.CadHeader.FillMode) | Specifies whether hatches and fills, 2D solids, and wide polylines are filled in. | 
 | `String` | [FingerPrintGuid](ACadSharp.Header.CadHeader.FingerPrintGuid) | Set at creation time, uniquely identifies a particular drawing | 
 | `Byte` | [HaloGapPercentage](ACadSharp.Header.CadHeader.HaloGapPercentage) | Specifies a gap to be displayed where an object is hidden by another object; the value is specified as a percent of one unit and is independent of the zoom level.A haloed line is shortened at the point where it is hidden when HIDE or the Hidden option of SHADEMODE is used | 
-| `UInt64` | [HandleSeed](ACadSharp.Header.CadHeader.HandleSeed) | Next available handle | 
+| `UInt64` | [HandleSeed](ACadSharp.Header.CadHeader.HandleSeed) | Next available handle. | 
 | `Byte` | [HideText](ACadSharp.Header.CadHeader.HideText) | Specifies HIDETEXT system variable | 
 | `String` | [HyperLinkBase](ACadSharp.Header.CadHeader.HyperLinkBase) | Path for all relative hyperlinks in the drawing. If null, the drawing path is used | 
 | `IndexCreationFlags` | [IndexCreationFlags](ACadSharp.Header.CadHeader.IndexCreationFlags) | Controls whether layer and spatial indexes are created and saved in drawing files | 
 | `UnitsType` | [InsUnits](ACadSharp.Header.CadHeader.InsUnits) | Default drawing units for blocks | 
 | `Color` | [InterfereColor](ACadSharp.Header.CadHeader.InterfereColor) | Represents the ACI color index of the "interference objects" created during the INTERFERE command. Default value is 1 | 
 | `Byte` | [IntersectionDisplay](ACadSharp.Header.CadHeader.IntersectionDisplay) |  | 
-| `Int16` | [JoinStyle](ACadSharp.Header.CadHeader.JoinStyle) | Lineweight joint setting for new objects | 
+| `Int16` | [JoinStyle](ACadSharp.Header.CadHeader.JoinStyle) | Line weight joint setting for new objects | 
 | `String` | [LastSavedBy](ACadSharp.Header.CadHeader.LastSavedBy) | Displays the name of the last person who modified the file | 
-| `Double` | [Latitude](ACadSharp.Header.CadHeader.Latitude) | Specifies the latitude of the drawing model in decimal format | 
+| `Double` | [Latitude](ACadSharp.Header.CadHeader.Latitude) | Specifies the latitude of the drawing model in decimal format. | 
 | `Double` | [LensLength](ACadSharp.Header.CadHeader.LensLength) |  | 
-| `Boolean` | [LimitCheckingOn](ACadSharp.Header.CadHeader.LimitCheckingOn) | Nonzero if limits checking is on
-System variable LIMCHECK. | 
-| `LinearUnitFormat` | [LinearUnitFormat](ACadSharp.Header.CadHeader.LinearUnitFormat) | Units format for coordinates and distances | 
-| `Int16` | [LinearUnitPrecision](ACadSharp.Header.CadHeader.LinearUnitPrecision) | Units precision for coordinates and distances | 
-| `Double` | [LineTypeScale](ACadSharp.Header.CadHeader.LineTypeScale) | Global linetype scale | 
+| `Boolean` | [LimitCheckingOn](ACadSharp.Header.CadHeader.LimitCheckingOn) | Controls whether you can create objects outside the grid limits. | 
+| `LinearUnitFormat` | [LinearUnitFormat](ACadSharp.Header.CadHeader.LinearUnitFormat) | Sets the linear units format for creating objects. | 
+| `Int16` | [LinearUnitPrecision](ACadSharp.Header.CadHeader.LinearUnitPrecision) | Sets the display precision for linear units and coordinates. | 
+| `Double` | [LineTypeScale](ACadSharp.Header.CadHeader.LineTypeScale) | Sets the global linetype scale factor. | 
 | `Boolean` | [LoadOLEObject](ACadSharp.Header.CadHeader.LoadOLEObject) |  | 
 | `Char` | [LoftedObjectNormals](ACadSharp.Header.CadHeader.LoftedObjectNormals) |  | 
-| `Double` | [Longitude](ACadSharp.Header.CadHeader.Longitude) | Specifies the longitude of the drawing model in decimal format | 
+| `Double` | [Longitude](ACadSharp.Header.CadHeader.Longitude) | Specifies the longitude of the drawing model in decimal format. | 
 | `Int16` | [MaintenanceVersion](ACadSharp.Header.CadHeader.MaintenanceVersion) | Maintenance version number(should be ignored) | 
-| `Int16` | [MaxViewportCount](ACadSharp.Header.CadHeader.MaxViewportCount) | Sets maximum number of viewports to be regenerated | 
-| `MeasurementUnits` | [MeasurementUnits](ACadSharp.Header.CadHeader.MeasurementUnits) | Sets drawing units | 
-| `String` | [MenuFileName](ACadSharp.Header.CadHeader.MenuFileName) | Name of menu file | 
-| `Boolean` | [MirrorText](ACadSharp.Header.CadHeader.MirrorText) | Mirror text if nonzero <br />
-System variable MIRRTEXT | 
+| `Int16` | [MaxViewportCount](ACadSharp.Header.CadHeader.MaxViewportCount) | Sets the maximum number of viewports that can be active at one time in a layout. | 
+| `MeasurementUnits` | [MeasurementUnits](ACadSharp.Header.CadHeader.MeasurementUnits) | Controls whether the current drawing uses imperial or metric hatch pattern and linetype files. | 
+| `String` | [MenuFileName](ACadSharp.Header.CadHeader.MenuFileName) | Name of menu file. | 
+| `Boolean` | [MirrorText](ACadSharp.Header.CadHeader.MirrorText) | Controls how MIRROR reflects text. | 
 | `XYZ` | [ModelSpaceExtMax](ACadSharp.Header.CadHeader.ModelSpaceExtMax) | X, Y, and Z drawing extents upper-right corner(in WCS) | 
 | `XYZ` | [ModelSpaceExtMin](ACadSharp.Header.CadHeader.ModelSpaceExtMin) | X, Y, and Z drawing extents lower-left corner (in WCS) | 
 | `XYZ` | [ModelSpaceInsertionBase](ACadSharp.Header.CadHeader.ModelSpaceInsertionBase) | Insertion base set by BASE command(in WCS) | 
@@ -192,23 +191,20 @@ System variable MIRRTEXT |
 | `UCS` | [ModelSpaceUcsBase](ACadSharp.Header.CadHeader.ModelSpaceUcsBase) |  | 
 | `XYZ` | [ModelSpaceXAxis](ACadSharp.Header.CadHeader.ModelSpaceXAxis) | Direction of the current UCS X axis (in WCS) | 
 | `XYZ` | [ModelSpaceYAxis](ACadSharp.Header.CadHeader.ModelSpaceYAxis) | Direction of the current UCS Y axis (in WCS) | 
-| `String` | [MultiLineStyleName](ACadSharp.Header.CadHeader.MultiLineStyleName) | Current multiline style name | 
 | `Double` | [NorthDirection](ACadSharp.Header.CadHeader.NorthDirection) |  | 
-| `Int16` | [NumberOfSplineSegments](ACadSharp.Header.CadHeader.NumberOfSplineSegments) | Undocumented | 
-| `ObjectSnapMode` | [ObjectSnapMode](ACadSharp.Header.CadHeader.ObjectSnapMode) | Sets running object snaps, only for R13 - R14 | 
+| `Int16` | [NumberOfSplineSegments](ACadSharp.Header.CadHeader.NumberOfSplineSegments) | Sets the number of line segments to be generated for each spline-fit polyline generated by the Spline option of the PEDIT command. | 
+| `ObjectSnapMode` | [ObjectSnapMode](ACadSharp.Header.CadHeader.ObjectSnapMode) | Sets running object snaps. | 
 | `Color` | [ObscuredColor](ACadSharp.Header.CadHeader.ObscuredColor) |  | 
 | `Byte` | [ObscuredType](ACadSharp.Header.CadHeader.ObscuredType) |  | 
-| `Boolean` | [OrthoMode](ACadSharp.Header.CadHeader.OrthoMode) | System variable ORTHOMODE.
-Ortho mode on if nonzero. | 
+| `Boolean` | [OrthoMode](ACadSharp.Header.CadHeader.OrthoMode) | Constrains cursor movement to the perpendicular. | 
 | `String` | [PaperSpaceBaseName](ACadSharp.Header.CadHeader.PaperSpaceBaseName) | Name of the UCS that defines the origin and orientation of orthographic UCS settings (paper space only) | 
 | `Double` | [PaperSpaceElevation](ACadSharp.Header.CadHeader.PaperSpaceElevation) | Current elevation set by ELEV command | 
-| `XYZ` | [PaperSpaceExtMax](ACadSharp.Header.CadHeader.PaperSpaceExtMax) | X, Y, and Z drawing extents upper-right corner(in WCS) | 
-| `XYZ` | [PaperSpaceExtMin](ACadSharp.Header.CadHeader.PaperSpaceExtMin) | X, Y, and Z drawing extents lower-left corner (in WCS) | 
-| `XYZ` | [PaperSpaceInsertionBase](ACadSharp.Header.CadHeader.PaperSpaceInsertionBase) | Insertion base set by BASE command(in WCS) | 
-| `Boolean` | [PaperSpaceLimitsChecking](ACadSharp.Header.CadHeader.PaperSpaceLimitsChecking) | Limits checking in paper space when nonzero <br />
-System variable PLIMCHECK | 
-| `XY` | [PaperSpaceLimitsMax](ACadSharp.Header.CadHeader.PaperSpaceLimitsMax) | XY drawing limits upper-right corner (in WCS) | 
-| `XY` | [PaperSpaceLimitsMin](ACadSharp.Header.CadHeader.PaperSpaceLimitsMin) | XY drawing limits lower-left corner(in WCS) | 
+| `XYZ` | [PaperSpaceExtMax](ACadSharp.Header.CadHeader.PaperSpaceExtMax) | X, Y, and Z drawing extents upper-right corner(in WCS). | 
+| `XYZ` | [PaperSpaceExtMin](ACadSharp.Header.CadHeader.PaperSpaceExtMin) | X, Y, and Z drawing extents lower-left corner (in WCS). | 
+| `XYZ` | [PaperSpaceInsertionBase](ACadSharp.Header.CadHeader.PaperSpaceInsertionBase) | Paper space insertion base point. | 
+| `Boolean` | [PaperSpaceLimitsChecking](ACadSharp.Header.CadHeader.PaperSpaceLimitsChecking) | Limits checking in paper space when nonzero. | 
+| `XY` | [PaperSpaceLimitsMax](ACadSharp.Header.CadHeader.PaperSpaceLimitsMax) | XY drawing limits upper-right corner (in WCS). | 
+| `XY` | [PaperSpaceLimitsMin](ACadSharp.Header.CadHeader.PaperSpaceLimitsMin) | XY drawing limits lower-left corner(in WCS). | 
 | `SpaceLineTypeScaling` | [PaperSpaceLineTypeScaling](ACadSharp.Header.CadHeader.PaperSpaceLineTypeScaling) | Controls paper space linetype scaling. | 
 | `String` | [PaperSpaceName](ACadSharp.Header.CadHeader.PaperSpaceName) | Current paper space UCS name | 
 | `XYZ` | [PaperSpaceOrthographicBackDOrigin](ACadSharp.Header.CadHeader.PaperSpaceOrthographicBackDOrigin) | Point which becomes the new UCS origin after changing paper space UCS to BACK when PUCSBASE is set to WORLD | 
@@ -223,85 +219,78 @@ System variable PLIMCHECK |
 | `XYZ` | [PaperSpaceUcsXAxis](ACadSharp.Header.CadHeader.PaperSpaceUcsXAxis) | Direction of the current UCS X axis (in WCS) | 
 | `XYZ` | [PaperSpaceUcsYAxis](ACadSharp.Header.CadHeader.PaperSpaceUcsYAxis) | Direction of the current UCS Y aYis (in WCS) | 
 | `Int16` | [PlotStyleMode](ACadSharp.Header.CadHeader.PlotStyleMode) | Indicates whether the current drawing is in a Color-Dependent or Named Plot Style mode | 
-| `Int16` | [PointDisplayMode](ACadSharp.Header.CadHeader.PointDisplayMode) | Point display mode | 
-| `Double` | [PointDisplaySize](ACadSharp.Header.CadHeader.PointDisplaySize) | Point display size | 
+| `Int16` | [PointDisplayMode](ACadSharp.Header.CadHeader.PointDisplayMode) | Controls how point objects are displayed. | 
+| `Double` | [PointDisplaySize](ACadSharp.Header.CadHeader.PointDisplaySize) | Sets the display size for point objects. | 
 | `Boolean` | [PolylineLineTypeGeneration](ACadSharp.Header.CadHeader.PolylineLineTypeGeneration) | Governs the generation of linetype patterns around the vertices of a 2D polyline:<br />
 1 = Linetype is generated in a continuous pattern around vertices of the polyline<br />
 0 = Each segment of the polyline starts and ends with a dash | 
-| `Double` | [PolylineWidthDefault](ACadSharp.Header.CadHeader.PolylineWidthDefault) | Default polyline width | 
+| `Double` | [PolylineWidthDefault](ACadSharp.Header.CadHeader.PolylineWidthDefault) | Stores the default polyline width. | 
 | `String` | [ProjectName](ACadSharp.Header.CadHeader.ProjectName) | Assigns a project name to the current drawing. Used when an external reference or image is not found on its original path. The project name points to a section in the registry that can contain one or more search paths for each project name defined. Project names and their search directories are created from the Files tab of the Options dialog box | 
-| `Boolean` | [ProxyGraphics](ACadSharp.Header.CadHeader.ProxyGraphics) | Controls the saving of proxy object images | 
+| `Boolean` | [ProxyGraphics](ACadSharp.Header.CadHeader.ProxyGraphics) | Specifies whether images of proxy objects are saved in the drawing. | 
 | `Boolean` | [QuickTextMode](ACadSharp.Header.CadHeader.QuickTextMode) | Quick Text mode on if nonzero | 
-| `Boolean` | [RegenerationMode](ACadSharp.Header.CadHeader.RegenerationMode) | System variable REGENMODE.
-REGENAUTO mode on if nonzero | 
+| `Boolean` | [RegenerationMode](ACadSharp.Header.CadHeader.RegenerationMode) | Obsolete. Controls automatic regeneration of the drawing. | 
 | `Int64` | [RequiredVersions](ACadSharp.Header.CadHeader.RequiredVersions) | The default value is 0.
 Read only. | 
 | `Boolean` | [RetainXRefDependentVisibilitySettings](ACadSharp.Header.CadHeader.RetainXRefDependentVisibilitySettings) | Controls the properties of xref-dependent layers: <br />
 0 = Don't retain xref-dependent visibility settings <br />
-1 = Retain xref-dependent visibility settings <br />
-System variable VISRETAIN | 
-| `Int16` | [ShadeDiffuseToAmbientPercentage](ACadSharp.Header.CadHeader.ShadeDiffuseToAmbientPercentage) | Percent ambient/diffuse light | 
-| `ShadeEdgeType` | [ShadeEdge](ACadSharp.Header.CadHeader.ShadeEdge) | Controls the shading of edges | 
+1 = Retain xref-dependent visibility settings <br /> | 
+| `Int16` | [ShadeDiffuseToAmbientPercentage](ACadSharp.Header.CadHeader.ShadeDiffuseToAmbientPercentage) | Sets the ratio of diffuse reflective light to ambient light. | 
+| `ShadeEdgeType` | [ShadeEdge](ACadSharp.Header.CadHeader.ShadeEdge) | Controls the shading of edges. | 
 | `ShadowMode` | [ShadowMode](ACadSharp.Header.CadHeader.ShadowMode) | Shadow mode for a 3D object | 
 | `Double` | [ShadowPlaneLocation](ACadSharp.Header.CadHeader.ShadowPlaneLocation) | Location of the ground shadow plane. This is a Z axis ordinate | 
-| `Boolean` | [ShowModelSpace](ACadSharp.Header.CadHeader.ShowModelSpace) | 1 for previous release compatibility mode; 0 otherwise <br />
-System variable TILEMODE | 
+| `Boolean` | [ShowModelSpace](ACadSharp.Header.CadHeader.ShowModelSpace) | Determines whether the Model tab or the most-recently accessed named layout tab is active. | 
 | `Char` | [ShowSolidsHistory](ACadSharp.Header.CadHeader.ShowSolidsHistory) |  | 
-| `Boolean` | [ShowSplineControlPoints](ACadSharp.Header.CadHeader.ShowSplineControlPoints) | Controls the display of helixes and smoothed mesh objects.
-System variable SPLFRAME | 
-| `Double` | [SketchIncrement](ACadSharp.Header.CadHeader.SketchIncrement) | Sketch record increment | 
-| `Boolean` | [SketchPolylines](ACadSharp.Header.CadHeader.SketchPolylines) | Determines the object type created by the SKETCH command
-System variable SKPOLY | 
+| `Boolean` | [ShowSplineControlPoints](ACadSharp.Header.CadHeader.ShowSplineControlPoints) | Controls the display of helixes and smoothed mesh objects. | 
+| `Double` | [SketchIncrement](ACadSharp.Header.CadHeader.SketchIncrement) | Sketch record increment. | 
+| `Boolean` | [SketchPolylines](ACadSharp.Header.CadHeader.SketchPolylines) | Determines the object type created by the SKETCH command. | 
 | `Int16` | [SolidLoftedShape](ACadSharp.Header.CadHeader.SolidLoftedShape) |  | 
 | `Char` | [SolidsRetainHistory](ACadSharp.Header.CadHeader.SolidsRetainHistory) |  | 
-| `Int16` | [SpatialIndexMaxTreeDepth](ACadSharp.Header.CadHeader.SpatialIndexMaxTreeDepth) | Specifies the maximum depth of the spatial index | 
-| `SplineType` | [SplineType](ACadSharp.Header.CadHeader.SplineType) | Spline curve type for PEDIT Spline | 
+| `Int16` | [SpatialIndexMaxTreeDepth](ACadSharp.Header.CadHeader.SpatialIndexMaxTreeDepth) | Specifies the maximum depth, that is, the number of times the tree-structured spatial index can divide into branches. | 
+| `SplineType` | [SplineType](ACadSharp.Header.CadHeader.SplineType) | Sets the type of curve generated by the Spline option of the PEDIT command. | 
 | `Int16` | [StackedTextAlignment](ACadSharp.Header.CadHeader.StackedTextAlignment) |  | 
 | `Int16` | [StackedTextSizePercentage](ACadSharp.Header.CadHeader.StackedTextSizePercentage) |  | 
-| `Double` | [StepSize](ACadSharp.Header.CadHeader.StepSize) |  | 
-| `Double` | [StepsPerSecond](ACadSharp.Header.CadHeader.StepsPerSecond) |  | 
+| `Double` | [StepSize](ACadSharp.Header.CadHeader.StepSize) | Specifies the size of each step when in walk or fly mode, in drawing units. | 
+| `Double` | [StepsPerSecond](ACadSharp.Header.CadHeader.StepsPerSecond) | Specifies the number of steps taken per second when you are in walk or fly mode. | 
 | `String` | [StyleSheetName](ACadSharp.Header.CadHeader.StyleSheetName) |  | 
-| `Int16` | [SurfaceDensityU](ACadSharp.Header.CadHeader.SurfaceDensityU) | Surface density (for PEDIT Smooth) in M direction | 
-| `Int16` | [SurfaceDensityV](ACadSharp.Header.CadHeader.SurfaceDensityV) | Surface density(for PEDIT Smooth) in N direction | 
-| `Int16` | [SurfaceIsolineCount](ACadSharp.Header.CadHeader.SurfaceIsolineCount) |  | 
-| `Int16` | [SurfaceMeshTabulationCount1](ACadSharp.Header.CadHeader.SurfaceMeshTabulationCount1) | Number of mesh tabulations in first direction | 
-| `Int16` | [SurfaceMeshTabulationCount2](ACadSharp.Header.CadHeader.SurfaceMeshTabulationCount2) | Number of mesh tabulations in second direction | 
-| `Int16` | [SurfaceType](ACadSharp.Header.CadHeader.SurfaceType) | Surface type for PEDIT Smooth | 
+| `Int16` | [SurfaceDensityU](ACadSharp.Header.CadHeader.SurfaceDensityU) | Surface density (for PEDIT Smooth) in M direction. | 
+| `Int16` | [SurfaceDensityV](ACadSharp.Header.CadHeader.SurfaceDensityV) | Surface density(for PEDIT Smooth) in N direction. | 
+| `Int16` | [SurfaceIsolineCount](ACadSharp.Header.CadHeader.SurfaceIsolineCount) | Specifies the number of contour lines displayed on the curved surfaces of 3D solids. | 
+| `Int16` | [SurfaceMeshTabulationCount1](ACadSharp.Header.CadHeader.SurfaceMeshTabulationCount1) | Number of mesh tabulations in first direction. | 
+| `Int16` | [SurfaceMeshTabulationCount2](ACadSharp.Header.CadHeader.SurfaceMeshTabulationCount2) | Number of mesh tabulations in second direction. | 
+| `Int16` | [SurfaceType](ACadSharp.Header.CadHeader.SurfaceType) | Surface type for PEDIT Smooth. | 
 | `Double` | [SweptSolidHeight](ACadSharp.Header.CadHeader.SweptSolidHeight) |  | 
 | `Double` | [SweptSolidWidth](ACadSharp.Header.CadHeader.SweptSolidWidth) |  | 
-| `Double` | [TextHeightDefault](ACadSharp.Header.CadHeader.TextHeightDefault) | Default text height | 
-| `Int16` | [TextQuality](ACadSharp.Header.CadHeader.TextQuality) |  | 
-| `String` | [TextStyleName](ACadSharp.Header.CadHeader.TextStyleName) | Current text style name | 
-| `Double` | [ThicknessDefault](ACadSharp.Header.CadHeader.ThicknessDefault) | Current thickness set by ELEV command | 
-| `Int32` | [TimeZone](ACadSharp.Header.CadHeader.TimeZone) |  | 
+| `Double` | [TextHeightDefault](ACadSharp.Header.CadHeader.TextHeightDefault) | Sets the default text height when creating new text objects. | 
+| `Int16` | [TextQuality](ACadSharp.Header.CadHeader.TextQuality) | Sets the resolution of TrueType text for plotting and rendering. | 
+| `String` | [TextStyleName](ACadSharp.Header.CadHeader.TextStyleName) | Sets the name of the current text style. | 
+| `Double` | [ThicknessDefault](ACadSharp.Header.CadHeader.ThicknessDefault) | Sets the default 3D thickness property when creating 2D geometric objects. | 
+| `Int32` | [TimeZone](ACadSharp.Header.CadHeader.TimeZone) | Sets the time zone for the sun in the drawing. | 
 | `TimeSpan` | [TotalEditingTime](ACadSharp.Header.CadHeader.TotalEditingTime) | Cumulative editing time for this drawing(see Special Handling of Date/Time Variables) | 
-| `Double` | [TraceWidthDefault](ACadSharp.Header.CadHeader.TraceWidthDefault) | Default trace width | 
+| `Double` | [TraceWidthDefault](ACadSharp.Header.CadHeader.TraceWidthDefault) | Default trace width. | 
 | `String` | [UcsBaseName](ACadSharp.Header.CadHeader.UcsBaseName) | Name of the UCS that defines the origin and orientation of orthographic UCS settings | 
 | `String` | [UcsName](ACadSharp.Header.CadHeader.UcsName) | Name of current UCS | 
-| `Int16` | [UnitMode](ACadSharp.Header.CadHeader.UnitMode) | Low bit set = Display fractions, feet-and-inches, and surveyor's angles in input format | 
-| `DateTime` | [UniversalCreateDateTime](ACadSharp.Header.CadHeader.UniversalCreateDateTime) | Universal date/time the drawing was created(see Special Handling of Date/Time Variables) | 
-| `DateTime` | [UniversalUpdateDateTime](ACadSharp.Header.CadHeader.UniversalUpdateDateTime) | Universal date/time of the last update/save(see Special Handling of Date/Time Variables) | 
-| `DateTime` | [UpdateDateTime](ACadSharp.Header.CadHeader.UpdateDateTime) | Local date/time of last drawing update(see Special Handling of Date/Time Variables) | 
+| `Int16` | [UnitMode](ACadSharp.Header.CadHeader.UnitMode) | Controls the display format for units. | 
+| `DateTime` | [UniversalCreateDateTime](ACadSharp.Header.CadHeader.UniversalCreateDateTime) | Universal date/time the drawing was created(see Special Handling of Date/Time Variables). | 
+| `DateTime` | [UniversalUpdateDateTime](ACadSharp.Header.CadHeader.UniversalUpdateDateTime) | Universal date/time of the last update/save(see Special Handling of Date/Time Variables). | 
+| `DateTime` | [UpdateDateTime](ACadSharp.Header.CadHeader.UpdateDateTime) | Local date/time of last drawing update(see Special Handling of Date/Time Variables). | 
 | `Boolean` | [UpdateDimensionsWhileDragging](ACadSharp.Header.CadHeader.UpdateDimensionsWhileDragging) | System variable DIMSHO | 
-| `Double` | [UserDouble1](ACadSharp.Header.CadHeader.UserDouble1) | Real variable intended for use by third-party developers | 
-| `Double` | [UserDouble2](ACadSharp.Header.CadHeader.UserDouble2) | Real variable intended for use by third-party developers | 
-| `Double` | [UserDouble3](ACadSharp.Header.CadHeader.UserDouble3) | Real variable intended for use by third-party developers | 
-| `Double` | [UserDouble4](ACadSharp.Header.CadHeader.UserDouble4) | Real variable intended for use by third-party developers | 
-| `Double` | [UserDouble5](ACadSharp.Header.CadHeader.UserDouble5) | Real variable intended for use by third-party developers | 
+| `Double` | [UserDouble1](ACadSharp.Header.CadHeader.UserDouble1) | Real variable intended for use by third-party developers. | 
+| `Double` | [UserDouble2](ACadSharp.Header.CadHeader.UserDouble2) | Real variable intended for use by third-party developers. | 
+| `Double` | [UserDouble3](ACadSharp.Header.CadHeader.UserDouble3) | Real variable intended for use by third-party developers. | 
+| `Double` | [UserDouble4](ACadSharp.Header.CadHeader.UserDouble4) | Real variable intended for use by third-party developers. | 
+| `Double` | [UserDouble5](ACadSharp.Header.CadHeader.UserDouble5) | Real variable intended for use by third-party developers. | 
 | `TimeSpan` | [UserElapsedTimeSpan](ACadSharp.Header.CadHeader.UserElapsedTimeSpan) | User-elapsed timer | 
-| `Int16` | [UserShort1](ACadSharp.Header.CadHeader.UserShort1) | Integer variable intended for use by third-party developers | 
-| `Int16` | [UserShort2](ACadSharp.Header.CadHeader.UserShort2) | Integer variable intended for use by third-party developers | 
-| `Int16` | [UserShort3](ACadSharp.Header.CadHeader.UserShort3) | Integer variable intended for use by third-party developers | 
-| `Int16` | [UserShort4](ACadSharp.Header.CadHeader.UserShort4) | Integer variable intended for use by third-party developers | 
-| `Int16` | [UserShort5](ACadSharp.Header.CadHeader.UserShort5) | Integer variable intended for use by third-party developers | 
-| `Boolean` | [UserTimer](ACadSharp.Header.CadHeader.UserTimer) | Controls the user timer for the drawing
-System variable USRTIMER | 
+| `Int16` | [UserShort1](ACadSharp.Header.CadHeader.UserShort1) | Integer variable intended for use by third-party developers. | 
+| `Int16` | [UserShort2](ACadSharp.Header.CadHeader.UserShort2) | Integer variable intended for use by third-party developers. | 
+| `Int16` | [UserShort3](ACadSharp.Header.CadHeader.UserShort3) | Integer variable intended for use by third-party developers. | 
+| `Int16` | [UserShort4](ACadSharp.Header.CadHeader.UserShort4) | Integer variable intended for use by third-party developers. | 
+| `Int16` | [UserShort5](ACadSharp.Header.CadHeader.UserShort5) | Integer variable intended for use by third-party developers. | 
+| `Boolean` | [UserTimer](ACadSharp.Header.CadHeader.UserTimer) | Controls the user timer for the drawing. | 
 | `ACadVersion` | [Version](ACadSharp.Header.CadHeader.Version) |  | 
 | `String` | [VersionGuid](ACadSharp.Header.CadHeader.VersionGuid) | Uniquely identifies a particular version of a drawing. Updated when the drawing is modified | 
 | `String` | [VersionString](ACadSharp.Header.CadHeader.VersionString) | The Drawing database version number. | 
-| `Double` | [ViewportDefaultViewScaleFactor](ACadSharp.Header.CadHeader.ViewportDefaultViewScaleFactor) | View scale factor for new viewports | 
-| `Boolean` | [WorldView](ACadSharp.Header.CadHeader.WorldView) | Determines whether input for the DVIEW and VPOINT command evaluated as relative to the WCS or current UCS <br />
-System variable WORLDVIEW | 
+| `Double` | [ViewportDefaultViewScaleFactor](ACadSharp.Header.CadHeader.ViewportDefaultViewScaleFactor) | View scale factor for new viewports. | 
+| `Boolean` | [WorldView](ACadSharp.Header.CadHeader.WorldView) | Determines whether input to the DVIEW and VPOINT commands is relative to the WCS (default) or the current UCS. | 
 | `Boolean` | [XEdit](ACadSharp.Header.CadHeader.XEdit) | Controls whether the current drawing can be edited in-place when being referenced by another drawing | 
 
 ## Methods

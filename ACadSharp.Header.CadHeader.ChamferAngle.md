@@ -1,10 +1,10 @@
 # ChamferAngle Property
 
-Chamfer angle
+Sets the chamfer angle when CHAMMODE is set to 1.
 
 ## Remarks
 
-System variable CHAMFERD
+System variable CHAMFERD.
 
 ## Definition
 

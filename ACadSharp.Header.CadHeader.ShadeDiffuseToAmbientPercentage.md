@@ -1,10 +1,10 @@
 # ShadeDiffuseToAmbientPercentage Property
 
-Percent ambient/diffuse light
+Sets the ratio of diffuse reflective light to ambient light.
 
 ## Remarks
 
-System variable SHADEDIF
+System variable SHADEDIF.
 
 ## Definition
 

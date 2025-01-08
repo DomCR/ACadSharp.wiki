@@ -1,10 +1,10 @@
 # PaperSpaceLimitsMin Property
 
-XY drawing limits lower-left corner(in WCS)
+XY drawing limits lower-left corner(in WCS).
 
 ## Remarks
 
-System variable PLIMMIN
+System variable PLIMMIN.
 
 ## Definition
 

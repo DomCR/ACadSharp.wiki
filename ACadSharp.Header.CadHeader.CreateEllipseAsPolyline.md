@@ -1,10 +1,10 @@
 # CreateEllipseAsPolyline Property
 
-
+Controls the ellipse type created with ELLIPSE.
 
 ## Remarks
 
-System variable PELLIPSE (not present in DXF)
+System variable PELLIPSE.
 
 ## Definition
 
@@ -13,6 +13,7 @@ System variable PELLIPSE (not present in DXF)
 **C#**
 
 ```C#
+CadSystemVariableAttribute
 public Boolean CreateEllipseAsPolyline { get; set; }
 ```
 

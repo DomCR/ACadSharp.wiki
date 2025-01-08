@@ -1,10 +1,10 @@
 # LineTypeScale Property
 
-Global linetype scale
+Sets the global linetype scale factor.
 
 ## Remarks
 
-System variable LTSCALE
+System variable LTSCALE.
 
 ## Definition
 

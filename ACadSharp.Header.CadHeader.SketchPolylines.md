@@ -1,7 +1,10 @@
 # SketchPolylines Property
 
-Determines the object type created by the SKETCH command
-System variable SKPOLY
+Determines the object type created by the SKETCH command.
+
+## Remarks
+
+System variable SKPOLY.
 
 ## Definition
 

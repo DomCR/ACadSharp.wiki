@@ -1,10 +1,10 @@
 # FilletRadius Property
 
-Sketch record increment
+Stores the current fillet radius for 2D objects.
 
 ## Remarks
 
-System variable FILLETRAD
+System variable FILLETRAD.
 
 ## Definition
 

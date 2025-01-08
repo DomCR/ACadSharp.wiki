@@ -1,10 +1,10 @@
 # ChamferLength Property
 
-Chamfer length
+Sets the chamfer length when CHAMMODE is set to 1.
 
 ## Remarks
 
-System variable CHAMFERC
+System variable CHAMFERC.
 
 ## Definition
 

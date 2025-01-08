@@ -1,6 +1,6 @@
 # Longitude Property
 
-Specifies the longitude of the drawing model in decimal format
+Specifies the longitude of the drawing model in decimal format.
 
 ## Remarks
 

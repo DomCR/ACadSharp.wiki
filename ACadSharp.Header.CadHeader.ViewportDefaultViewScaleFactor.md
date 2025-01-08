@@ -1,10 +1,10 @@
 # ViewportDefaultViewScaleFactor Property
 
-View scale factor for new viewports
+View scale factor for new viewports.
 
 ## Remarks
 
-System variable PSVPSCALE
+System variable PSVPSCALE.
 
 ## Definition
 

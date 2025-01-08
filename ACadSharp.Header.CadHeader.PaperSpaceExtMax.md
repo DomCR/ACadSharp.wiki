@@ -1,10 +1,10 @@
 # PaperSpaceExtMax Property
 
-X, Y, and Z drawing extents upper-right corner(in WCS)
+X, Y, and Z drawing extents upper-right corner(in WCS).
 
 ## Remarks
 
-System variable PEXTMAX
+System variable PEXTMAX.
 
 ## Definition
 

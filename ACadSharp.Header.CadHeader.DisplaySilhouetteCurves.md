@@ -1,10 +1,10 @@
 # DisplaySilhouetteCurves Property
 
-Controls the display of silhouette curves of body objects in Wireframe mode
+Controls display of silhouette edges of 3D solid and surface objects in the Wireframe or 2D Wireframe visual styles.
 
 ## Remarks
 
-System variable DISPSILH
+System variable DISPSILH.
 
 ## Definition
 

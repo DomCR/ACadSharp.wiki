@@ -1,10 +1,10 @@
 # UniversalCreateDateTime Property
 
-Universal date/time the drawing was created(see Special Handling of Date/Time Variables)
+Universal date/time the drawing was created(see Special Handling of Date/Time Variables).
 
 ## Remarks
 
-System variable TDUCREATE
+System variable TDUCREATE.
 
 ## Definition
 

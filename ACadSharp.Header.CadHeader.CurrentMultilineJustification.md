@@ -1,10 +1,10 @@
 # CurrentMultilineJustification Property
 
-Current multiline justification
+Current multiline justification.
 
 ## Remarks
 
-System variable CMLJUST
+System variable CMLJUST.
 
 ## Definition
 

@@ -1,10 +1,10 @@
 # AttributeVisibility Property
 
-Attribute visibility
+Controls display of attributes.
 
 ## Remarks
 
-System variable ATTMODE
+System variable ATTMODE.
 
 ## Definition
 

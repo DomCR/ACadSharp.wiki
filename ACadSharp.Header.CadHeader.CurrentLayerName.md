@@ -1,6 +1,6 @@
 # CurrentLayerName Property
 
-Current layer name
+Sets the current layer.
 
 ## Remarks
 

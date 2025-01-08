@@ -1,10 +1,10 @@
 # MenuFileName Property
 
-Name of menu file
+Name of menu file.
 
 ## Remarks
 
-System variable MENU
+System variable MENU.
 
 ## Definition
 

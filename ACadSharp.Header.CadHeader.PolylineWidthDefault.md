@@ -1,10 +1,10 @@
 # PolylineWidthDefault Property
 
-Default polyline width
+Stores the default polyline width.
 
 ## Remarks
 
-System variable PLINEWID
+System variable PLINEWID.
 
 ## Definition
 

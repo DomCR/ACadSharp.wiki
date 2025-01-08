@@ -1,10 +1,10 @@
 # LinearUnitPrecision Property
 
-Units precision for coordinates and distances
+Sets the display precision for linear units and coordinates.
 
 ## Remarks
 
-System variable LUPREC
+System variable LUPREC.
 
 ## Definition
 

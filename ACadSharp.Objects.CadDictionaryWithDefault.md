@@ -24,7 +24,7 @@ public class CadDictionaryWithDefault
 
 | Returns | Name | Summary | 
 | :-: | :- | :- | 
-| `CadObject` | [DefaultEntry](ACadSharp.Objects.CadDictionaryWithDefault.DefaultEntry) | Default object | 
+| `CadObject` | [DefaultEntry](ACadSharp.Objects.CadDictionaryWithDefault.DefaultEntry) | Default entry. | 
 | `String` | [ObjectName](ACadSharp.Objects.CadDictionaryWithDefault.ObjectName) |  | 
 | `ObjectType` | [ObjectType](ACadSharp.Objects.CadDictionaryWithDefault.ObjectType) |  | 
 | `String` | [SubclassMarker](ACadSharp.Objects.CadDictionaryWithDefault.SubclassMarker) |  | 

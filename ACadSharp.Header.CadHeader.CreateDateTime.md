@@ -1,10 +1,10 @@
 # CreateDateTime Property
 
-Local date/time of drawing creation (see Special Handling of Date/Time Variables)
+Local date/time of drawing creation (see Special Handling of Date/Time Variables).
 
 ## Remarks
 
-System variable TDCREATE
+System variable TDCREATE.
 
 ## Definition
 

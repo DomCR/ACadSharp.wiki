@@ -1,10 +1,10 @@
 # AngularUnit Property
 
-Entity linetype name, or BYBLOCK or BYLAYER
+Sets units for angles.
 
 ## Remarks
 
-System variable AUNITS
+System variable AUNITS.
 
 ## Definition
 
