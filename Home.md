@@ -251,6 +251,15 @@ relative to the landing point. |
 | [NotificationType](ACadSharp.IO.NotificationType) |  | 
 
 
+## [ACadSharp.IO.DWG Namespace](ACadSharp.IO.DWG)
+
+### Classes
+
+| Name | Summary | 
+| :- | :- | 
+| [DwgWriterConfiguration](ACadSharp.IO.DWG.DwgWriterConfiguration) |  | 
+
+
 ## [ACadSharp.Objects Namespace](ACadSharp.Objects)
 
 ### Classes
