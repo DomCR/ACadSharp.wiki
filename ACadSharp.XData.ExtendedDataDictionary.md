@@ -27,6 +27,8 @@ public class ExtendedDataDictionary
 | `Void` | [Add(ACadSharp.Tables.AppId)](ACadSharp.XData.ExtendedDataDictionary.Add(ACadSharp.Tables.AppId)) |  | 
 | `Void` | [Clear](ACadSharp.XData.ExtendedDataDictionary.Clear) | Clear all Dictionary entries. | 
 | `Boolean` | [ContainsKey(ACadSharp.Tables.AppId)](ACadSharp.XData.ExtendedDataDictionary.ContainsKey(ACadSharp.Tables.AppId)) | Check whether a AppId is given in the Dictionary. | 
+| `Boolean` | [ContainsKeyName(System.String)](ACadSharp.XData.ExtendedDataDictionary.ContainsKeyName(System.String)) |  | 
 | `ExtendedData` | [Get(ACadSharp.Tables.AppId)](ACadSharp.XData.ExtendedDataDictionary.Get(ACadSharp.Tables.AppId)) | Get ExtendedData for a specific AppId from the Dictionary. | 
 | `Boolean` | [TryGet(ACadSharp.Tables.AppId, ACadSharp.XData.ExtendedData@)](ACadSharp.XData.ExtendedDataDictionary.TryGet(ACadSharp.Tables.AppId,_ACadSharp.XData.ExtendedData@)) | Try to get ExtendedData for a specific AppId from the Dictionary. | 
+| `Boolean` | [TryGet(System.String, ACadSharp.XData.ExtendedData@)](ACadSharp.XData.ExtendedDataDictionary.TryGet(System.String,_ACadSharp.XData.ExtendedData@)) |  | 
 

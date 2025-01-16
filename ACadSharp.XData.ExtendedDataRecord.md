@@ -17,6 +17,7 @@ public abstractclass ExtendedDataRecord
 | Returns | Name | Summary | 
 | :-: | :- | :- | 
 | `DxfCode` | [Code](ACadSharp.XData.ExtendedDataRecord.Code) |  | 
+| `Object` | [RawValue](ACadSharp.XData.ExtendedDataRecord.RawValue) |  | 
 
 ## Methods
 
