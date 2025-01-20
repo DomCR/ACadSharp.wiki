@@ -1,4 +1,4 @@
-# AppId Property
+# AddControlStrings Method
 
 
 
@@ -9,10 +9,10 @@
 **C#**
 
 ```C#
-public AppId AppId { get; }
+public Void AddControlStrings
 ```
 
-### Property Value
+### Return Value
 
-AppId
+Void
 

@@ -16,6 +16,11 @@ public class ExtendedData
 
 | Returns | Name | Summary | 
 | :-: | :- | :- | 
-| `AppId` | [AppId](ACadSharp.XData.ExtendedData.AppId) |  | 
 | `List<ExtendedDataRecord>` | [Records](ACadSharp.XData.ExtendedData.Records) |  | 
+
+## Methods
+
+| Returns | Name | Summary | 
+| :-: | :- | :- | 
+| `Void` | [AddControlStrings](ACadSharp.XData.ExtendedData.AddControlStrings) |  | 
 
