@@ -1,6 +1,6 @@
 # ACadSharp
 
-ACadSharp 1.0.5 Library
+ACadSharp 1.0.6 Library
 
 C# library to read/write cad files like dxf/dwg.
 
