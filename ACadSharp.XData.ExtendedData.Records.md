@@ -1,6 +1,6 @@
 # Records Property
 
-
+Records contained in this Extended Data instance.
 
 ## Definition
 

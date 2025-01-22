@@ -1,6 +1,6 @@
 # ExtendedDataRecord Class
 
-
+Defines an <see cref="T:ACadSharp.XData.ExtendedData" /> record.
 
 ## Definition
 
@@ -16,8 +16,8 @@ public abstractclass ExtendedDataRecord
 
 | Returns | Name | Summary | 
 | :-: | :- | :- | 
-| `DxfCode` | [Code](ACadSharp.XData.ExtendedDataRecord.Code) |  | 
-| `Object` | [RawValue](ACadSharp.XData.ExtendedDataRecord.RawValue) |  | 
+| `DxfCode` | [Code](ACadSharp.XData.ExtendedDataRecord.Code) | Dxf code which defines the value type. | 
+| `Object` | [RawValue](ACadSharp.XData.ExtendedDataRecord.RawValue) | Raw value as an object. | 
 
 ## Methods
 

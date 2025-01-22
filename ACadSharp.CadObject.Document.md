@@ -1,6 +1,6 @@
 # Document Property
 
-Document where this element belongs
+Document where this element belongs.
 
 ## Definition
 

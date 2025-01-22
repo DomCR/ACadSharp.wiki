@@ -1,6 +1,6 @@
 # Code Property
 
-
+Dxf code which defines the value type.
 
 ## Definition
 

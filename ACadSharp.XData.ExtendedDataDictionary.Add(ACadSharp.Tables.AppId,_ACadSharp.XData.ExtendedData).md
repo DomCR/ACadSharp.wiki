@@ -1,6 +1,6 @@
 # Add(ACadSharp.Tables.AppId, ACadSharp.XData.ExtendedData) Method
 
-
+Add ExtendedData for a specific <see cref="T:ACadSharp.Tables.AppId" /> to the Dictionary.
 
 ## Definition
 

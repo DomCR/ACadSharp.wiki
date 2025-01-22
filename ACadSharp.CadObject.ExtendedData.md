@@ -1,6 +1,6 @@
 # ExtendedData Property
 
-Extended data attached to this object
+Extended data attached to this object.
 
 ## Definition
 

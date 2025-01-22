@@ -1,6 +1,6 @@
 # Value Property
 
-
+Value for this record.
 
 ## Definition
 

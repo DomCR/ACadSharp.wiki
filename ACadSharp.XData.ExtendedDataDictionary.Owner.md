@@ -1,6 +1,6 @@
 # Owner Property
 
-
+Owner of the Extended Data dictionary.
 
 ## Definition
 

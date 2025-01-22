@@ -1,6 +1,6 @@
 # Add(ACadSharp.Tables.AppId) Method
 
-
+Add an empty entry of ExtendedData for a given <see cref="T:ACadSharp.Tables.AppId" />.
 
 ## Definition
 

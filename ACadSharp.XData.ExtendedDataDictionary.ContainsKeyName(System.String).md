@@ -1,6 +1,6 @@
 # ContainsKeyName(System.String) Method
 
-
+Check whether a given AppId is in the Dictionary.
 
 ## Definition
 

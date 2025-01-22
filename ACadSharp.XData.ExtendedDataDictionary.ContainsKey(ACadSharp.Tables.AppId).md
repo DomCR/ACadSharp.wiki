@@ -1,6 +1,6 @@
 # ContainsKey(ACadSharp.Tables.AppId) Method
 
-Check whether a AppId is given in the Dictionary.
+Check whether a given AppId is in the Dictionary.
 
 ## Definition
 

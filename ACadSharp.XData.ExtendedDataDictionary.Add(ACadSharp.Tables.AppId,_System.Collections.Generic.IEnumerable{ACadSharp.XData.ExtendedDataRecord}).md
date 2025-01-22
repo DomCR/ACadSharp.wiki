@@ -1,6 +1,6 @@
 # Add(ACadSharp.Tables.AppId, System.Collections.Generic.IEnumerable{ACadSharp.XData.ExtendedDataRecord}) Method
 
-Add ExtendedData for a specific AppId to the Dictionary.
+Add ExtendedData for a specific <see cref="T:ACadSharp.Tables.AppId" /> to the Dictionary.
 
 ## Definition
 

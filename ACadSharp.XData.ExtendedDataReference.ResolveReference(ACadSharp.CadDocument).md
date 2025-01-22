@@ -1,6 +1,6 @@
 # ResolveReference(ACadSharp.CadDocument) Method
 
-
+Resolve the reference of for an specific <see cref="T:ACadSharp.CadDocument" />.
 
 ## Definition
 

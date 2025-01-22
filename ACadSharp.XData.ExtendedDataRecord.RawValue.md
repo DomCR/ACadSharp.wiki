@@ -1,6 +1,6 @@
 # RawValue Property
 
-
+Raw value as an object.
 
 ## Definition
 

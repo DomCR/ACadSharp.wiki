@@ -1,6 +1,10 @@
 # Reactors Property
 
-Objects that are attached to this object
+Objects that are attached to this object.
+
+## Remarks
+
+This collection is not managed by ACadSharp, any changes may cause a corruption in the file.
 
 ## Definition
 

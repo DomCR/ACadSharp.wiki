@@ -1,6 +1,6 @@
 # Get(ACadSharp.Tables.AppId) Method
 
-Get ExtendedData for a specific AppId from the Dictionary.
+Get ExtendedData for a specific <see cref="T:ACadSharp.Tables.AppId" /> from the Dictionary.
 
 ## Definition
 

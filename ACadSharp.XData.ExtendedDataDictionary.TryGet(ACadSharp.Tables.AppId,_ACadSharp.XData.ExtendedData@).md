@@ -1,6 +1,6 @@
 # TryGet(ACadSharp.Tables.AppId, ACadSharp.XData.ExtendedData@) Method
 
-Try to get ExtendedData for a specific AppId from the Dictionary.
+Try to get ExtendedData for a specific <see cref="T:ACadSharp.Tables.AppId" /> from the Dictionary.
 
 ## Definition
 

@@ -16,13 +16,13 @@ public abstractclass CadObject
 
 | Returns | Name | Summary | 
 | :-: | :- | :- | 
-| `CadDocument` | [Document](ACadSharp.CadObject.Document) | Document where this element belongs | 
-| `ExtendedDataDictionary` | [ExtendedData](ACadSharp.CadObject.ExtendedData) | Extended data attached to this object | 
+| `CadDocument` | [Document](ACadSharp.CadObject.Document) | Document where this element belongs. | 
+| `ExtendedDataDictionary` | [ExtendedData](ACadSharp.CadObject.ExtendedData) | Extended data attached to this object. | 
 | `UInt64` | [Handle](ACadSharp.CadObject.Handle) | Unique handle for this object | 
 | `String` | [ObjectName](ACadSharp.CadObject.ObjectName) | The CAD class name of an object | 
 | `ObjectType` | [ObjectType](ACadSharp.CadObject.ObjectType) | Get the object type | 
 | `IHandledCadObject` | [Owner](ACadSharp.CadObject.Owner) | Soft-pointer ID/handle to owner object | 
-| `Dictionary<UInt64, CadObject>` | [Reactors](ACadSharp.CadObject.Reactors) | Objects that are attached to this object | 
+| `Dictionary<UInt64, CadObject>` | [Reactors](ACadSharp.CadObject.Reactors) | Objects that are attached to this object. | 
 | `String` | [SubclassMarker](ACadSharp.CadObject.SubclassMarker) | Object Subclass marker | 
 | `CadDictionary` | [XDictionary](ACadSharp.CadObject.XDictionary) | Extended Dictionary object. | 
 
