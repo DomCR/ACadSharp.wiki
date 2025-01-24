@@ -9,6 +9,7 @@
 **C#**
 
 ```C#
+DxfCodeValueAttribute
 public List<Line> Lines { get; set; }
 ```
 

@@ -1,4 +1,4 @@
-# Scale Property
+# ToString Method
 
 
 
@@ -9,10 +9,10 @@
 **C#**
 
 ```C#
-public Double Scale { get; set; }
+public overrideString ToString
 ```
 
-### Property Value
+### Return Value
 
-Double
+String
 

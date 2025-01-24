@@ -32,4 +32,6 @@ public sealedstruct XYZ
 | `Boolean` | [Equals(System.Object)](CSMath.XYZ.Equals(System.Object)) |  | 
 | `Int32` | [GetHashCode](CSMath.XYZ.GetHashCode) |  | 
 | `String` | [ToString](CSMath.XYZ.ToString) |  | 
+| `String` | [ToString(System.IFormatProvider)](CSMath.XYZ.ToString(System.IFormatProvider)) | Converts the numeric value of this instance to its equivalent string representation
+using the specified culture-specific format information. | 
 

@@ -16,14 +16,14 @@ public class HatchPattern
 
 | Returns | Name | Summary | 
 | :-: | :- | :- | 
-| `Double` | [Angle](ACadSharp.Entities.HatchPattern.Angle) |  | 
+| `String` | [Description](ACadSharp.Entities.HatchPattern.Description) | Description for this pattern. | 
 | `List<Line>` | [Lines](ACadSharp.Entities.HatchPattern.Lines) |  | 
 | `String` | [Name](ACadSharp.Entities.HatchPattern.Name) |  | 
-| `Double` | [Scale](ACadSharp.Entities.HatchPattern.Scale) |  | 
 
 ## Methods
 
 | Returns | Name | Summary | 
 | :-: | :- | :- | 
 | `HatchPattern` | [Clone](ACadSharp.Entities.HatchPattern.Clone) |  | 
+| `String` | [ToString](ACadSharp.Entities.HatchPattern.ToString) |  | 
 

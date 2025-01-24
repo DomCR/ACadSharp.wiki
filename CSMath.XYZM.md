@@ -33,4 +33,6 @@ public sealedstruct XYZM
 | `Boolean` | [Equals(System.Object)](CSMath.XYZM.Equals(System.Object)) |  | 
 | `Int32` | [GetHashCode](CSMath.XYZM.GetHashCode) |  | 
 | `String` | [ToString](CSMath.XYZM.ToString) |  | 
+| `String` | [ToString(System.IFormatProvider)](CSMath.XYZM.ToString(System.IFormatProvider)) | Converts the numeric value of this instance to its equivalent string representation
+using the specified culture-specific format information. | 
 

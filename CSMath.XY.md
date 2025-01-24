@@ -32,4 +32,6 @@ public sealedstruct XY
 | `Double` | [GetAngle](CSMath.XY.GetAngle) | Get the angle | 
 | `Int32` | [GetHashCode](CSMath.XY.GetHashCode) |  | 
 | `String` | [ToString](CSMath.XY.ToString) |  | 
+| `String` | [ToString(System.IFormatProvider)](CSMath.XY.ToString(System.IFormatProvider)) | Converts the numeric value of this instance to its equivalent string representation
+using the specified culture-specific format information. | 
 

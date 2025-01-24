@@ -1,6 +1,6 @@
 # PatternAngle Property
 
-Hatch pattern angle (pattern fill only)
+Hatch pattern angle (pattern fill only).
 
 ## Definition
 

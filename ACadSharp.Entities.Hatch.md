@@ -33,7 +33,7 @@ public class Hatch
 | `ObjectType` | [ObjectType](ACadSharp.Entities.Hatch.ObjectType) |  | 
 | `List<BoundaryPath>` | [Paths](ACadSharp.Entities.Hatch.Paths) | Boundary paths (loops). | 
 | `HatchPattern` | [Pattern](ACadSharp.Entities.Hatch.Pattern) | Pattern of this hatch. | 
-| `Double` | [PatternAngle](ACadSharp.Entities.Hatch.PatternAngle) | Hatch pattern angle (pattern fill only) | 
+| `Double` | [PatternAngle](ACadSharp.Entities.Hatch.PatternAngle) | Hatch pattern angle (pattern fill only). | 
 | `Double` | [PatternScale](ACadSharp.Entities.Hatch.PatternScale) | Hatch pattern scale or spacing(pattern fill only) | 
 | `HatchPatternType` | [PatternType](ACadSharp.Entities.Hatch.PatternType) | Hatch pattern type | 
 | `Double` | [PixelSize](ACadSharp.Entities.Hatch.PixelSize) | Pixel size used to determine the density to perform various intersection and ray casting operations in hatch pattern computation for associative hatches and hatches created with the Flood method of hatching | 
