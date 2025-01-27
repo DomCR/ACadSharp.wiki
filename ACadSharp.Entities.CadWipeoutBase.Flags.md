@@ -1,10 +1,10 @@
 # Flags Property
 
-Image display properties
+Image display properties.
 
 ## Definition
 
-**Namespace:** [ACadSharp.Entities.CadImageBase](ACadSharp.Entities.CadImageBase)
+**Namespace:** [ACadSharp.Entities.CadWipeoutBase](ACadSharp.Entities.CadWipeoutBase)
 
 **C#**
 

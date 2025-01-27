@@ -4,7 +4,7 @@ U-vector of a single pixel(points along the visual bottom of the image, starting
 
 ## Definition
 
-**Namespace:** [ACadSharp.Entities.CadImageBase](ACadSharp.Entities.CadImageBase)
+**Namespace:** [ACadSharp.Entities.CadWipeoutBase](ACadSharp.Entities.CadWipeoutBase)
 
 **C#**
 

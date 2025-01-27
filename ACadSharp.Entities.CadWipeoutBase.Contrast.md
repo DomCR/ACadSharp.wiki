@@ -8,7 +8,7 @@ Contrast
 
 ## Definition
 
-**Namespace:** [ACadSharp.Entities.CadImageBase](ACadSharp.Entities.CadImageBase)
+**Namespace:** [ACadSharp.Entities.CadWipeoutBase](ACadSharp.Entities.CadWipeoutBase)
 
 **C#**
 

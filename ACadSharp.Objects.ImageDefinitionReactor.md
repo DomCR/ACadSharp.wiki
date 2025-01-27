@@ -16,6 +16,8 @@ Dxf class name <see cref="F:ACadSharp.DxfSubclassMarker.RasterImageDefReactor" /
 ```C#
 DxfNameAttribute
 DxfSubClassAttribute
+ObsoleteAttribute
+[Obsolete(This object doesn't seem to be needed for any kind of app.)]
 public class ImageDefinitionReactor
 ```
 

@@ -4,7 +4,7 @@ V-vector of a single pixel(points along the visual left side of the image, start
 
 ## Definition
 
-**Namespace:** [ACadSharp.Entities.CadImageBase](ACadSharp.Entities.CadImageBase)
+**Namespace:** [ACadSharp.Entities.CadWipeoutBase](ACadSharp.Entities.CadWipeoutBase)
 
 **C#**
 

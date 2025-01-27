@@ -10,7 +10,7 @@ Class version
 
 ```C#
 DxfCodeValueAttribute
-public Int32 ClassVersion { get; set; }
+public Int32 ClassVersion { get; internal set; }
 ```
 
 ### Property Value

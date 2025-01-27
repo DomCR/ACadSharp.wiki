@@ -1,14 +1,14 @@
 # Size Property
 
-Image size in pixels
+Image size in pixels.
 
 ## Remarks
 
-2D point(U and V values)
+2D point(U and V values).
 
 ## Definition
 
-**Namespace:** [ACadSharp.Entities.CadImageBase](ACadSharp.Entities.CadImageBase)
+**Namespace:** [ACadSharp.Entities.CadWipeoutBase](ACadSharp.Entities.CadWipeoutBase)
 
 **C#**
 

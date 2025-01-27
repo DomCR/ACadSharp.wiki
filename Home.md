@@ -108,7 +108,7 @@ relative to the landing point. |
 | [BackgroundFillFlags](ACadSharp.Entities.BackgroundFillFlags) | Represents a background fill flags | 
 | [BlockContentConnectionType](ACadSharp.Entities.BlockContentConnectionType) | The values of this enum indicate how the multileader connects to the content block. | 
 | [BoundaryPathFlags](ACadSharp.Entities.BoundaryPathFlags) | Defines the boundary path type of the hatch. | 
-| [CadImageBase](ACadSharp.Entities.CadImageBase) | Common base class for <see cref="T:ACadSharp.Entities.RasterImage" /> and <see cref="T:ACadSharp.Entities.Wipeout" />. | 
+| [CadWipeoutBase](ACadSharp.Entities.CadWipeoutBase) | Common base class for <see cref="T:ACadSharp.Entities.RasterImage" /> and <see cref="T:ACadSharp.Entities.Wipeout" />. | 
 | [Circle](ACadSharp.Entities.Circle) | Represents a <see cref="T:ACadSharp.Entities.Circle" /> entity. | 
 | [ClipMode](ACadSharp.Entities.ClipMode) | Represents the clip mode. | 
 | [ClipType](ACadSharp.Entities.ClipType) | Clipping boundary type | 
