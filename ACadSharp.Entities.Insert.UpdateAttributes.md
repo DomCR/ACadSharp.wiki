@@ -1,6 +1,6 @@
 # UpdateAttributes Method
 
-Updates all attribute definitions contained in the block reference as Attribute entitites in the insert
+Updates all attribute definitions contained in the block reference as <see cref="T:ACadSharp.Entities.AttributeDefinition" /> entitites in the insert
 
 ## Definition
 
