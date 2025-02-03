@@ -8,12 +8,15 @@
 | [BookColor](ACadSharp.Objects.BookColor) | Represents a <see cref="T:ACadSharp.Objects.BookColor" /> object. | 
 | [CadDictionary](ACadSharp.Objects.CadDictionary) | Represents a <see cref="T:ACadSharp.Objects.CadDictionary" /> object. | 
 | [CadDictionaryWithDefault](ACadSharp.Objects.CadDictionaryWithDefault) | Represents a <see cref="T:ACadSharp.Objects.CadDictionaryWithDefault" /> object. | 
+| [DesignCoordinatesType](ACadSharp.Objects.DesignCoordinatesType) |  | 
 | [DictionaryCloningFlags](ACadSharp.Objects.DictionaryCloningFlags) | Duplicate record cloning flag (determines how to merge duplicate entries). | 
 | [DictionaryVariable](ACadSharp.Objects.DictionaryVariable) | Represents a <see cref="T:ACadSharp.Objects.DictionaryVariable" /> object. | 
 | [FaceColorMode](ACadSharp.Objects.FaceColorMode) |  | 
 | [FaceLightingModelType](ACadSharp.Objects.FaceLightingModelType) |  | 
 | [FaceLightingQualityType](ACadSharp.Objects.FaceLightingQualityType) |  | 
 | [FaceModifierType](ACadSharp.Objects.FaceModifierType) |  | 
+| [GeoData](ACadSharp.Objects.GeoData) | Represents a <see cref="T:ACadSharp.Objects.GeoData" /> object | 
+| [GeoDataVersion](ACadSharp.Objects.GeoDataVersion) |  | 
 | [Group](ACadSharp.Objects.Group) | Represents a <see cref="T:ACadSharp.Objects.Group" /> object. | 
 | [ImageDefinition](ACadSharp.Objects.ImageDefinition) | Represents a <see cref="T:ACadSharp.Objects.ImageDefinition" /> object. | 
 | [ImageDefinitionReactor](ACadSharp.Objects.ImageDefinitionReactor) | Represents a <see cref="T:ACadSharp.Objects.ImageDefinitionReactor" /> object. | 
@@ -43,6 +46,7 @@ object, that are embedded into the MultiLeader entity. |
 | [ResolutionUnit](ACadSharp.Objects.ResolutionUnit) | Resolution units for images. | 
 | [Scale](ACadSharp.Objects.Scale) | Represents a <see cref="T:ACadSharp.Objects.Scale" /> object | 
 | [ScaledType](ACadSharp.Objects.ScaledType) |  | 
+| [ScaleEstimationType](ACadSharp.Objects.ScaleEstimationType) |  | 
 | [ShadePlotMode](ACadSharp.Objects.ShadePlotMode) | Defines the shade plot mode | 
 | [ShadePlotResolutionMode](ACadSharp.Objects.ShadePlotResolutionMode) | Defines the shade plot resolution mode. | 
 | [SortEntitiesTable](ACadSharp.Objects.SortEntitiesTable) | Represents a <see cref="T:ACadSharp.Objects.SortEntitiesTable" /> object | 
