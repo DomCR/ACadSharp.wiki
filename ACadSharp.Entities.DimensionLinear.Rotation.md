@@ -1,6 +1,6 @@
 # Rotation Property
 
-Angle of rotated, horizontal, or vertical dimensions
+Angle of rotated, horizontal, or vertical dimensions.
 
 ## Definition
 
@@ -19,5 +19,5 @@ Double
 
 ## Value
 
-Value in radians
+Value in radians.
 
