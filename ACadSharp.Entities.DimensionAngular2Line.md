@@ -23,13 +23,13 @@ public class DimensionAngular2Line
 
 | Returns | Name | Summary | 
 | :-: | :- | :- | 
-| `XYZ` | [AngleVertex](ACadSharp.Entities.DimensionAngular2Line.AngleVertex) | Definition point for diameter, radius, and angular dimensions (in WCS) | 
-| `XYZ` | [DimensionArc](ACadSharp.Entities.DimensionAngular2Line.DimensionArc) | Point defining dimension arc for angular dimensions (in OCS) | 
-| `XYZ` | [FirstPoint](ACadSharp.Entities.DimensionAngular2Line.FirstPoint) | Definition point for linear and angular dimensions (in WCS) | 
+| `XYZ` | [AngleVertex](ACadSharp.Entities.DimensionAngular2Line.AngleVertex) | Definition point for diameter, radius, and angular dimensions (in WCS). | 
+| `XYZ` | [DimensionArc](ACadSharp.Entities.DimensionAngular2Line.DimensionArc) | Point defining dimension arc for angular dimensions (in OCS). | 
+| `XYZ` | [FirstPoint](ACadSharp.Entities.DimensionAngular2Line.FirstPoint) | Definition point for linear and angular dimensions (in WCS). | 
 | `Double` | [Measurement](ACadSharp.Entities.DimensionAngular2Line.Measurement) |  | 
 | `String` | [ObjectName](ACadSharp.Entities.DimensionAngular2Line.ObjectName) |  | 
 | `ObjectType` | [ObjectType](ACadSharp.Entities.DimensionAngular2Line.ObjectType) |  | 
-| `XYZ` | [SecondPoint](ACadSharp.Entities.DimensionAngular2Line.SecondPoint) | Definition point for linear and angular dimensions (in WCS) | 
+| `XYZ` | [SecondPoint](ACadSharp.Entities.DimensionAngular2Line.SecondPoint) | Definition point for linear and angular dimensions (in WCS). | 
 | `String` | [SubclassMarker](ACadSharp.Entities.DimensionAngular2Line.SubclassMarker) |  | 
 
 ## Methods

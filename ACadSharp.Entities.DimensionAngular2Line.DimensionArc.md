@@ -1,6 +1,6 @@
 # DimensionArc Property
 
-Point defining dimension arc for angular dimensions (in OCS)
+Point defining dimension arc for angular dimensions (in OCS).
 
 ## Definition
 

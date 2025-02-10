@@ -10,7 +10,7 @@ Dimension type
 
 ```C#
 DxfCodeValueAttribute
-public DimensionType Flags { get; }
+public DimensionType Flags { get; internal set; }
 ```
 
 ### Property Value
