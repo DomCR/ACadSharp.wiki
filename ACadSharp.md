@@ -32,7 +32,6 @@
 | [ISeqendCollection](ACadSharp.ISeqendCollection) |  | 
 | [LineSpacingStyle](ACadSharp.LineSpacingStyle) |  | 
 | [LineweightType](ACadSharp.LineweightType) |  | 
-| [MathUtils](ACadSharp.MathUtils) |  | 
 | [MultiLeaderPathType](ACadSharp.MultiLeaderPathType) | Controls the way the leader is drawn. | 
 | [ObjectType](ACadSharp.ObjectType) | Some object types have fixed values, this enum contains the values for these objects. | 
 | [OnNameChangedArgs](ACadSharp.OnNameChangedArgs) |  | 

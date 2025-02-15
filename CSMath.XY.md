@@ -31,6 +31,8 @@ public sealedstruct XY
 | `Boolean` | [Equals(System.Object)](CSMath.XY.Equals(System.Object)) |  | 
 | `Double` | [GetAngle](CSMath.XY.GetAngle) | Get the angle | 
 | `Int32` | [GetHashCode](CSMath.XY.GetHashCode) |  | 
+| `XY` | [Perpendicular](CSMath.XY.Perpendicular) | Get the perpendicular vector. | 
+| `XY` | [Polar(System.Double, System.Double)](CSMath.XY.Polar(System.Double,_System.Double)) | Obtains the polar point of another point.  | 
 | `String` | [ToString](CSMath.XY.ToString) |  | 
 | `String` | [ToString(System.IFormatProvider)](CSMath.XY.ToString(System.IFormatProvider)) | Converts the numeric value of this instance to its equivalent string representation
 using the specified culture-specific format information. | 

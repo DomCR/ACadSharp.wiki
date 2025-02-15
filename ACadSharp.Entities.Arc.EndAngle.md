@@ -1,6 +1,6 @@
 # EndAngle Property
 
-The end angle in radians. 
+The end angle in radians.
 
 ## Remarks
 

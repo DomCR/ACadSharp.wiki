@@ -23,7 +23,7 @@ public class Arc
 
 | Returns | Name | Summary | 
 | :-: | :- | :- | 
-| `Double` | [EndAngle](ACadSharp.Entities.Arc.EndAngle) | The end angle in radians.  | 
+| `Double` | [EndAngle](ACadSharp.Entities.Arc.EndAngle) | The end angle in radians. | 
 | `String` | [ObjectName](ACadSharp.Entities.Arc.ObjectName) |  | 
 | `ObjectType` | [ObjectType](ACadSharp.Entities.Arc.ObjectType) |  | 
 | `Double` | [StartAngle](ACadSharp.Entities.Arc.StartAngle) | The start angle in radians. | 
