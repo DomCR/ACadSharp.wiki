@@ -28,7 +28,9 @@ public class Insert
 | `UInt16` | [ColumnCount](ACadSharp.Entities.Insert.ColumnCount) | Column count | 
 | `Double` | [ColumnSpacing](ACadSharp.Entities.Insert.ColumnSpacing) | Column spacing | 
 | `Boolean` | [HasAttributes](ACadSharp.Entities.Insert.HasAttributes) | True if the insert has attribute entities in it | 
+| `Boolean` | [HasDynamicSubclass](ACadSharp.Entities.Insert.HasDynamicSubclass) |  | 
 | `XYZ` | [InsertPoint](ACadSharp.Entities.Insert.InsertPoint) | A 3D WCS coordinate representing the insertion or origin point. | 
+| `Boolean` | [IsMultiple](ACadSharp.Entities.Insert.IsMultiple) | Flag is true for multiple insertion of the same block. | 
 | `XYZ` | [Normal](ACadSharp.Entities.Insert.Normal) | Specifies the three-dimensional normal unit vector for the object. | 
 | `String` | [ObjectName](ACadSharp.Entities.Insert.ObjectName) |  | 
 | `ObjectType` | [ObjectType](ACadSharp.Entities.Insert.ObjectType) |  | 

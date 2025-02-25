@@ -19,6 +19,7 @@ public abstractclass CadObject
 | `CadDocument` | [Document](ACadSharp.CadObject.Document) | Document where this element belongs. | 
 | `ExtendedDataDictionary` | [ExtendedData](ACadSharp.CadObject.ExtendedData) | Extended data attached to this object. | 
 | `UInt64` | [Handle](ACadSharp.CadObject.Handle) | Unique handle for this object | 
+| `Boolean` | [HasDynamicSubclass](ACadSharp.CadObject.HasDynamicSubclass) | Flag that indicates if this object has a dynamic dxf sublcass. | 
 | `String` | [ObjectName](ACadSharp.CadObject.ObjectName) | The CAD class name of an object | 
 | `ObjectType` | [ObjectType](ACadSharp.CadObject.ObjectType) | Get the object type | 
 | `IHandledCadObject` | [Owner](ACadSharp.CadObject.Owner) | Soft-pointer ID/handle to owner object | 
