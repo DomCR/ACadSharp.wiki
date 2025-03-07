@@ -1,6 +1,6 @@
 # Description Property
 
-Group description
+Group description.
 
 ## Definition
 
