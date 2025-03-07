@@ -1,6 +1,6 @@
 # Selectable Property
 
-If the group is selectable.
+If the group is selectable
 
 ## Definition
 

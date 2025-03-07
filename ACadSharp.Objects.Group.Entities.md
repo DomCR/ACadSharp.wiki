@@ -1,6 +1,6 @@
 # Entities Property
 
-Entities in this group.
+Entities in this group
 
 ## Definition
 
@@ -9,10 +9,10 @@ Entities in this group.
 **C#**
 
 ```C#
-public IEnumerable<Entity> Entities { get; }
+public Dictionary<UInt64, Entity> Entities { get; set; }
 ```
 
 ### Property Value
 
-IEnumerable<Entity>
+Dictionary<UInt64, Entity>
 

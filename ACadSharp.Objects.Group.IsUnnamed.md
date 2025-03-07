@@ -1,6 +1,6 @@
 # IsUnnamed Property
 
-If the group has an automatic generated name.
+If the group has an automatic generated name
 
 ## Definition
 
