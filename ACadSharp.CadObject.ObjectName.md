@@ -1,6 +1,6 @@
 # ObjectName Property
 
-The CAD class name of an object
+The CAD class name of an object.
 
 ## Definition
 

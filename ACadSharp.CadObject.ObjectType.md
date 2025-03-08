@@ -1,6 +1,6 @@
 # ObjectType Property
 
-Get the object type
+Get the object type.
 
 ## Definition
 

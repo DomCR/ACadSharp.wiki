@@ -9,7 +9,7 @@ Extended data attached to this object.
 **C#**
 
 ```C#
-public ExtendedDataDictionary ExtendedData { get; }
+public ExtendedDataDictionary ExtendedData { get; private set; }
 ```
 
 ### Property Value

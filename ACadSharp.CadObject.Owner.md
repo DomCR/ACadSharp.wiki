@@ -1,6 +1,6 @@
 # Owner Property
 
-Soft-pointer ID/handle to owner object
+Soft-pointer ID/handle to owner object.
 
 ## Definition
 

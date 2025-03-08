@@ -6,7 +6,7 @@
 | :- | :- | 
 | [ACadVersion](ACadSharp.ACadVersion) | Drawing format version. | 
 | [CadDocument](ACadSharp.CadDocument) | A CAD drawing | 
-| [CadObject](ACadSharp.CadObject) | Represents an element in a CadDocument | 
+| [CadObject](ACadSharp.CadObject) | Represents an element in a CadDocument. | 
 | [CadObjectCollection\<T\>](ACadSharp.CadObjectCollection_T_) | Collection formed by <see cref="T:ACadSharp.CadObject" /> managed by an owner. | 
 | [CadSummaryInfo](ACadSharp.CadSummaryInfo) |  | 
 | [CadSystemVariable](ACadSharp.CadSystemVariable) |  | 

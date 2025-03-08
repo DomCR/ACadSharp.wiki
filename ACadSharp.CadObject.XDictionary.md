@@ -4,7 +4,7 @@ Extended Dictionary object.
 
 ## Remarks
 
-An extended dictionary can be created using <see cref="M:ACadSharp.CadObject.CreateExtendedDictionary" />
+An extended dictionary can be created using <see cref="M:ACadSharp.CadObject.CreateExtendedDictionary" />.
 
 ## Definition
 

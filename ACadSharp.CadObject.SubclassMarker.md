@@ -1,6 +1,6 @@
 # SubclassMarker Property
 
-Object Subclass marker
+Object Subclass marker.
 
 ## Definition
 

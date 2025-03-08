@@ -4,7 +4,7 @@ Unique handle for this object
 
 ## Remarks
 
-If the value is 0 the object is not assigned to a document or a parent
+If the value is 0 the object is not assigned to a document or a parent.
 
 ## Definition
 
