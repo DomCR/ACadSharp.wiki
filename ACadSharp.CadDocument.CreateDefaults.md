@@ -1,6 +1,6 @@
 # CreateDefaults Method
 
-
+Create the default entries and objects for the <see cref="T:ACadSharp.CadDocument" />.
 
 ## Definition
 

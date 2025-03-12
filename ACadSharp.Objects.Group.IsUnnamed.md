@@ -1,6 +1,10 @@
 # IsUnnamed Property
 
-If the group has an automatic generated name
+If the group has an automatic generated name.
+
+## Remarks
+
+The name for an unnamed group will be managed by the <see cref="T:ACadSharp.Objects.Collections.GroupCollection" />.
 
 ## Definition
 
@@ -10,7 +14,7 @@ If the group has an automatic generated name
 
 ```C#
 DxfCodeValueAttribute
-public Boolean IsUnnamed { get; set; }
+public Boolean IsUnnamed { get; }
 ```
 
 ### Property Value

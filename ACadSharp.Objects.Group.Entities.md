@@ -1,6 +1,10 @@
 # Entities Property
 
-Entities in this group
+Entities in this group.
+
+## Remarks
+
+Hard-pointer handle to entity in group.
 
 ## Definition
 
@@ -9,10 +13,11 @@ Entities in this group
 **C#**
 
 ```C#
-public Dictionary<UInt64, Entity> Entities { get; set; }
+DxfCollectionCodeValueAttribute
+public IEnumerable<Entity> Entities { get; }
 ```
 
 ### Property Value
 
-Dictionary<UInt64, Entity>
+IEnumerable<Entity>
 

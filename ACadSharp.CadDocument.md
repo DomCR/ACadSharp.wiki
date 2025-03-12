@@ -45,7 +45,7 @@ public class CadDocument
 
 | Returns | Name | Summary | 
 | :-: | :- | :- | 
-| `Void` | [CreateDefaults](ACadSharp.CadDocument.CreateDefaults) |  | 
+| `Void` | [CreateDefaults](ACadSharp.CadDocument.CreateDefaults) | Create the default entries and objects for the <see cref="T:ACadSharp.CadDocument" />. | 
 | `CadObject` | [GetCadObject(System.UInt64)](ACadSharp.CadDocument.GetCadObject(System.UInt64)) | Gets an object in the document by it's handle | 
 | `T` | [GetCadObject\<T\>(System.UInt64)](ACadSharp.CadDocument.GetCadObject_T_(System.UInt64)) | Gets an object in the document by it's handle | 
 | `Boolean` | [TryGetCadObject\<T\>(System.UInt64, T@)](ACadSharp.CadDocument.TryGetCadObject_T_(System.UInt64,_T@)) | Gets an object in the document by it's handle | 

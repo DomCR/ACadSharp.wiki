@@ -35,5 +35,6 @@ public abstractclass CadObject
 | `Void` | [CleanReactors](ACadSharp.CadObject.CleanReactors) | Removes any reactor object that doesn't belong to the same <see cref="T:ACadSharp.CadDocument" /> as this <see cref="T:ACadSharp.CadObject" />. | 
 | `CadObject` | [Clone](ACadSharp.CadObject.Clone) | Creates a new object that is a copy of the current instance. | 
 | `CadDictionary` | [CreateExtendedDictionary](ACadSharp.CadObject.CreateExtendedDictionary) | Creates the extended dictionary if null. | 
+| `Boolean` | [RemoveReactor(ACadSharp.CadObject)](ACadSharp.CadObject.RemoveReactor(ACadSharp.CadObject)) | Remove a reactor linked to this object. | 
 | `String` | [ToString](ACadSharp.CadObject.ToString) |  | 
 
