@@ -23,7 +23,7 @@ public class MText
 
 | Returns | Name | Summary | 
 | :-: | :- | :- | 
-| `XYZ` | [AlignmentPoint](ACadSharp.Entities.MText.AlignmentPoint) | X-axis direction vector(in WCS) | 
+| `XYZ` | [AlignmentPoint](ACadSharp.Entities.MText.AlignmentPoint) | X-axis direction vector(in WCS). | 
 | `AttachmentPointType` | [AttachmentPoint](ACadSharp.Entities.MText.AttachmentPoint) | Attachment point | 
 | `Color` | [BackgroundColor](ACadSharp.Entities.MText.BackgroundColor) | Background fill color  | 
 | `BackgroundFillFlags` | [BackgroundFillFlags](ACadSharp.Entities.MText.BackgroundFillFlags) | Background fill setting | 
@@ -37,7 +37,7 @@ This value will always be equal to or less than the value of group code 41  |
 | `XYZ` | [InsertPoint](ACadSharp.Entities.MText.InsertPoint) | A 3D WCS coordinate representing the insertion or origin point. | 
 | `Boolean` | [IsAnnotative](ACadSharp.Entities.MText.IsAnnotative) |  | 
 | `Double` | [LineSpacing](ACadSharp.Entities.MText.LineSpacing) | Mtext line spacing factor. | 
-| `LineSpacingStyleType` | [LineSpacingStyle](ACadSharp.Entities.MText.LineSpacingStyle) | Mtext line spacing style  | 
+| `LineSpacingStyleType` | [LineSpacingStyle](ACadSharp.Entities.MText.LineSpacingStyle) | Mtext line spacing style. | 
 | `XYZ` | [Normal](ACadSharp.Entities.MText.Normal) | Specifies the three-dimensional normal unit vector for the object. | 
 | `String` | [ObjectName](ACadSharp.Entities.MText.ObjectName) |  | 
 | `ObjectType` | [ObjectType](ACadSharp.Entities.MText.ObjectType) |  | 
@@ -55,4 +55,5 @@ This value will always be equal to or less than the value of group code 41  |
 | :-: | :- | :- | 
 | `CadObject` | [Clone](ACadSharp.Entities.MText.Clone) |  | 
 | `BoundingBox` | [GetBoundingBox](ACadSharp.Entities.MText.GetBoundingBox) | Gets the bounding box aligned with the axis XYZ that occupies this entity. | 
+| `String[]` | [GetTextLines](ACadSharp.Entities.MText.GetTextLines) | Get the text value separated in lines. | 
 

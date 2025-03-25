@@ -1,6 +1,6 @@
 # LineSpacingStyle Property
 
-Mtext line spacing style 
+Mtext line spacing style.
 
 ## Definition
 

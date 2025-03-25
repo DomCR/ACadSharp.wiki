@@ -1,6 +1,6 @@
 # AlignmentPoint Property
 
-X-axis direction vector(in WCS)
+X-axis direction vector(in WCS).
 
 ## Remarks
 
