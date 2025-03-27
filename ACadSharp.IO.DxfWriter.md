@@ -23,5 +23,5 @@ public class DxfWriter
 | Returns | Name | Summary | 
 | :-: | :- | :- | 
 | `Void` | [Dispose](ACadSharp.IO.DxfWriter.Dispose) |  | 
-| `Void` | [Write](ACadSharp.IO.DxfWriter.Write) | Write the <see cref="T:ACadSharp.CadDocument" /> | 
+| `Void` | [Write](ACadSharp.IO.DxfWriter.Write) | Write the <see cref="T:ACadSharp.CadDocument" /> into the stream. | 
 

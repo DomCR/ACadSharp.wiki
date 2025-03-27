@@ -23,5 +23,5 @@ public abstractclass CadWriterBase<T>
 | Returns | Name | Summary | 
 | :-: | :- | :- | 
 | `Void` | [Dispose](ACadSharp.IO.CadWriterBase.Dispose) |  | 
-| `Void` | [Write](ACadSharp.IO.CadWriterBase.Write) | Write the <see cref="T:ACadSharp.CadDocument" /> | 
+| `Void` | [Write](ACadSharp.IO.CadWriterBase.Write) | Write the <see cref="T:ACadSharp.CadDocument" /> into the stream. | 
 

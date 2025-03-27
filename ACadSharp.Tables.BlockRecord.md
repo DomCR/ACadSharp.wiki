@@ -47,5 +47,7 @@ public class BlockRecord
 | Returns | Name | Summary | 
 | :-: | :- | :- | 
 | `CadObject` | [Clone](ACadSharp.Tables.BlockRecord.Clone) |  | 
-| `SortEntitiesTable` | [CreateSortEntitiesTable](ACadSharp.Tables.BlockRecord.CreateSortEntitiesTable) |  | 
+| `SortEntitiesTable` | [CreateSortEntitiesTable](ACadSharp.Tables.BlockRecord.CreateSortEntitiesTable) |              | 
+| `BoundingBox` | [GetBoundingBox](ACadSharp.Tables.BlockRecord.GetBoundingBox) | Get the bounding box for all the entities in the block. | 
+| `BoundingBox` | [GetBoundingBox(System.Boolean)](ACadSharp.Tables.BlockRecord.GetBoundingBox(System.Boolean)) | Get the bounding box for all the entities in the block. | 
 

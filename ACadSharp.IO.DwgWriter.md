@@ -17,5 +17,5 @@ public class DwgWriter
 | Returns | Name | Summary | 
 | :-: | :- | :- | 
 | `Void` | [Dispose](ACadSharp.IO.DwgWriter.Dispose) |  | 
-| `Void` | [Write](ACadSharp.IO.DwgWriter.Write) | Write the <see cref="T:ACadSharp.CadDocument" /> | 
+| `Void` | [Write](ACadSharp.IO.DwgWriter.Write) | Write the <see cref="T:ACadSharp.CadDocument" /> into the stream. | 
 

@@ -1,6 +1,6 @@
 # ACadSharp
 
-ACadSharp 1.0.13 Library
+ACadSharp 1.1.0 Library
 
 C# library to read/write cad files like dxf/dwg.
 
@@ -132,7 +132,7 @@ relative to the landing point. |
 | [HatchPatternType](ACadSharp.Entities.HatchPatternType) | Hatch pattern fill type. | 
 | [HatchStyleType](ACadSharp.Entities.HatchStyleType) | Hatch pattern style. | 
 | [IEntity](ACadSharp.Entities.IEntity) |  | 
-| [IGeometricEntity](ACadSharp.Entities.IGeometricEntity) | Objects with geometric qualities in the drawing. | 
+| [IGeometricEntity](ACadSharp.Entities.IGeometricEntity) | Objects with geometric properties that can be processed in a drawing. | 
 | [ImageDisplayFlags](ACadSharp.Entities.ImageDisplayFlags) |  | 
 | [Insert](ACadSharp.Entities.Insert) | Represents a <see cref="T:ACadSharp.Entities.Insert" /> entity. | 
 | [InvisibleEdgeFlags](ACadSharp.Entities.InvisibleEdgeFlags) | Defines which edges are hidden. | 
@@ -248,6 +248,8 @@ relative to the landing point. |
 | [NotificationEventArgs](ACadSharp.IO.NotificationEventArgs) |  | 
 | [NotificationEventHandler](ACadSharp.IO.NotificationEventHandler) |  | 
 | [NotificationType](ACadSharp.IO.NotificationType) |  | 
+| [SvgConfiguration](ACadSharp.IO.SvgConfiguration) | Configuration for writing SVG files. | 
+| [SvgWriter](ACadSharp.IO.SvgWriter) | Writer to support the creation of SVG from <see cref="T:ACadSharp.Tables.BlockRecord" /> and <see cref="T:ACadSharp.Objects.Layout" />. | 
 
 
 ## [ACadSharp.IO.DWG Namespace](ACadSharp.IO.DWG)

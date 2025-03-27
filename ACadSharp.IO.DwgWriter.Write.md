@@ -1,6 +1,6 @@
 # Write Method
 
-Write the <see cref="T:ACadSharp.CadDocument" />
+Write the <see cref="T:ACadSharp.CadDocument" /> into the stream.
 
 ## Definition
 

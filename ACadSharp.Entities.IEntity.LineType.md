@@ -1,6 +1,6 @@
 # LineType Property
 
-Linetype name (present if not BYLAYER). 
+Linetype name (present if not BYLAYER).
 The special name BYBLOCK indicates a floating linetype (optional)
 
 ## Definition

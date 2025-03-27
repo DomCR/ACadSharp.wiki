@@ -20,4 +20,6 @@
 | [NotificationEventArgs](ACadSharp.IO.NotificationEventArgs) |  | 
 | [NotificationEventHandler](ACadSharp.IO.NotificationEventHandler) |  | 
 | [NotificationType](ACadSharp.IO.NotificationType) |  | 
+| [SvgConfiguration](ACadSharp.IO.SvgConfiguration) | Configuration for writing SVG files. | 
+| [SvgWriter](ACadSharp.IO.SvgWriter) | Writer to support the creation of SVG from <see cref="T:ACadSharp.Tables.BlockRecord" /> and <see cref="T:ACadSharp.Objects.Layout" />. | 
 

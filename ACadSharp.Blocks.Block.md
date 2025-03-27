@@ -38,5 +38,5 @@ public class Block
 | Returns | Name | Summary | 
 | :-: | :- | :- | 
 | `CadObject` | [Clone](ACadSharp.Blocks.Block.Clone) |  | 
-| `BoundingBox` | [GetBoundingBox](ACadSharp.Blocks.Block.GetBoundingBox) |  | 
+| `BoundingBox` | [GetBoundingBox](ACadSharp.Blocks.Block.GetBoundingBox) | Gets the bounding box aligned with the axis XYZ that occupies this entity. | 
 

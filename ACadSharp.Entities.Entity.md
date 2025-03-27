@@ -21,7 +21,7 @@ public abstractclass Entity
 | `Color` | [Color](ACadSharp.Entities.Entity.Color) | The True Color object of the object. | 
 | `Boolean` | [IsInvisible](ACadSharp.Entities.Entity.IsInvisible) | Specifies the visibility of an object or the application. | 
 | `Layer` | [Layer](ACadSharp.Entities.Entity.Layer) | Specifies the layer for an object. | 
-| `LineType` | [LineType](ACadSharp.Entities.Entity.LineType) | Linetype name (present if not BYLAYER). 
+| `LineType` | [LineType](ACadSharp.Entities.Entity.LineType) | Linetype name (present if not BYLAYER).
 The special name BYBLOCK indicates a floating linetype (optional) | 
 | `Double` | [LinetypeScale](ACadSharp.Entities.Entity.LinetypeScale) | Linetype scale for this entity. | 
 | `LineweightType` | [LineWeight](ACadSharp.Entities.Entity.LineWeight) | Specifies the lineweight of an individual object or the default lineweight for the drawing. | 
@@ -34,6 +34,7 @@ The special name BYBLOCK indicates a floating linetype (optional) |
 | Returns | Name | Summary | 
 | :-: | :- | :- | 
 | `CadObject` | [Clone](ACadSharp.Entities.Entity.Clone) |  | 
+| `Color` | [GetActiveColor](ACadSharp.Entities.Entity.GetActiveColor) | Get the active color for the entity, process the colors like <see cref="P:ACadSharp.Color.ByBlock" /> and <see cref="P:ACadSharp.Color.ByLayer" />. | 
 | `BoundingBox` | [GetBoundingBox](ACadSharp.Entities.Entity.GetBoundingBox) | Gets the bounding box aligned with the axis XYZ that occupies this entity. | 
 | `Void` | [MatchProperties(ACadSharp.Entities.IEntity)](ACadSharp.Entities.Entity.MatchProperties(ACadSharp.Entities.IEntity)) |  | 
 

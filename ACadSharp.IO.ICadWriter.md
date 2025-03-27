@@ -16,5 +16,5 @@ public interface ICadWriter
 
 | Returns | Name | Summary | 
 | :-: | :- | :- | 
-| `Void` | [Write](ACadSharp.IO.ICadWriter.Write) | Write the <see cref="T:ACadSharp.CadDocument" /> | 
+| `Void` | [Write](ACadSharp.IO.ICadWriter.Write) | Write the <see cref="T:ACadSharp.CadDocument" /> into the stream. | 
 

@@ -1,6 +1,6 @@
 # IGeometricEntity Class
 
-Objects with geometric qualities in the drawing.
+Objects with geometric properties that can be processed in a drawing.
 
 ## Definition
 
