@@ -1,6 +1,6 @@
-# DimensionStyleOverridesName Property
+# CurrentDimensionStyleName Property
 
-Dimension style name
+Dimension style name.
 
 ## Remarks
 
@@ -14,7 +14,7 @@ System variable DIMSTYLE
 
 ```C#
 CadSystemVariableAttribute
-public String DimensionStyleOverridesName { get; set; }
+public String CurrentDimensionStyleName { get; set; }
 ```
 
 ### Property Value

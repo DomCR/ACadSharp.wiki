@@ -1,6 +1,6 @@
 # DimensionLinearScaleFactor Property
 
-Linear measurements scale factor
+Linear measurements scale factor override.
 
 ## Remarks
 

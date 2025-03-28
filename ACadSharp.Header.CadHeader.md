@@ -33,6 +33,8 @@ public class CadHeader
 | `String` | [CodePage](ACadSharp.Header.CadHeader.CodePage) | Drawing code page. | 
 | `DateTime` | [CreateDateTime](ACadSharp.Header.CadHeader.CreateDateTime) | Local date/time of drawing creation (see Special Handling of Date/Time Variables). | 
 | `Boolean` | [CreateEllipseAsPolyline](ACadSharp.Header.CadHeader.CreateEllipseAsPolyline) | Controls the ellipse type created with ELLIPSE. | 
+| `DimensionStyle` | [CurrentDimensionStyle](ACadSharp.Header.CadHeader.CurrentDimensionStyle) |  | 
+| `String` | [CurrentDimensionStyleName](ACadSharp.Header.CadHeader.CurrentDimensionStyleName) | Dimension style name. | 
 | `Color` | [CurrentEntityColor](ACadSharp.Header.CadHeader.CurrentEntityColor) | Current entity color number. | 
 | `Double` | [CurrentEntityLinetypeScale](ACadSharp.Header.CadHeader.CurrentEntityLinetypeScale) | Current entity linetype scale. | 
 | `LineweightType` | [CurrentEntityLineWeight](ACadSharp.Header.CadHeader.CurrentEntityLineWeight) | Line weight of new objects | 
@@ -72,17 +74,17 @@ public class CadHeader
 | `Int16` | [DimensionDecimalPlaces](ACadSharp.Header.CadHeader.DimensionDecimalPlaces) | Number of decimal places for the tolerance values of a primary units dimension | 
 | `Char` | [DimensionDecimalSeparator](ACadSharp.Header.CadHeader.DimensionDecimalSeparator) | Single-character decimal separator used when creating dimensions whose unit format is decimal | 
 | `TextArrowFitType` | [DimensionDimensionTextArrowFit](ACadSharp.Header.CadHeader.DimensionDimensionTextArrowFit) | Controls dimension text and arrow placement when space is not sufficient to place both within the extension lines | 
-| `Color` | [DimensionExtensionLineColor](ACadSharp.Header.CadHeader.DimensionExtensionLineColor) | Dimension extension line color | 
-| `Double` | [DimensionExtensionLineExtension](ACadSharp.Header.CadHeader.DimensionExtensionLineExtension) | Extension line extension | 
-| `Double` | [DimensionExtensionLineOffset](ACadSharp.Header.CadHeader.DimensionExtensionLineOffset) | Extension line offset | 
+| `Color` | [DimensionExtensionLineColor](ACadSharp.Header.CadHeader.DimensionExtensionLineColor) | Dimension extension line color override. | 
+| `Double` | [DimensionExtensionLineExtension](ACadSharp.Header.CadHeader.DimensionExtensionLineExtension) | Extension line extension override. | 
+| `Double` | [DimensionExtensionLineOffset](ACadSharp.Header.CadHeader.DimensionExtensionLineOffset) | Extension line offset override. | 
 | `Int16` | [DimensionFit](ACadSharp.Header.CadHeader.DimensionFit) |  | 
 | `Double` | [DimensionFixedExtensionLineLength](ACadSharp.Header.CadHeader.DimensionFixedExtensionLineLength) | Undocumented | 
 | `FractionFormat` | [DimensionFractionFormat](ACadSharp.Header.CadHeader.DimensionFractionFormat) | Undocumented | 
-| `Boolean` | [DimensionGenerateTolerances](ACadSharp.Header.CadHeader.DimensionGenerateTolerances) | Vertical justification for tolerance values | 
+| `Boolean` | [DimensionGenerateTolerances](ACadSharp.Header.CadHeader.DimensionGenerateTolerances) | Vertical justification for tolerance values override. | 
 | `Boolean` | [DimensionIsExtensionLineLengthFixed](ACadSharp.Header.CadHeader.DimensionIsExtensionLineLengthFixed) | Undocumented | 
 | `Double` | [DimensionJoggedRadiusDimensionTransverseSegmentAngle](ACadSharp.Header.CadHeader.DimensionJoggedRadiusDimensionTransverseSegmentAngle) | Undocumented | 
-| `Boolean` | [DimensionLimitsGeneration](ACadSharp.Header.CadHeader.DimensionLimitsGeneration) | Dimension limits generated if nonzero | 
-| `Double` | [DimensionLinearScaleFactor](ACadSharp.Header.CadHeader.DimensionLinearScaleFactor) | Linear measurements scale factor | 
+| `Boolean` | [DimensionLimitsGeneration](ACadSharp.Header.CadHeader.DimensionLimitsGeneration) | Dimension limits generated if nonzero override. | 
+| `Double` | [DimensionLinearScaleFactor](ACadSharp.Header.CadHeader.DimensionLinearScaleFactor) | Linear measurements scale factor override. | 
 | `LinearUnitFormat` | [DimensionLinearUnitFormat](ACadSharp.Header.CadHeader.DimensionLinearUnitFormat) | Sets units for all dimension types except Angular | 
 | `Color` | [DimensionLineColor](ACadSharp.Header.CadHeader.DimensionLineColor) | Dimension line color | 
 | `Double` | [DimensionLineExtension](ACadSharp.Header.CadHeader.DimensionLineExtension) | Dimension line extension | 
@@ -98,9 +100,8 @@ public class CadHeader
 | `Double` | [DimensionRounding](ACadSharp.Header.CadHeader.DimensionRounding) | Rounding value for dimension distances | 
 | `Double` | [DimensionScaleFactor](ACadSharp.Header.CadHeader.DimensionScaleFactor) | Overall dimensioning scale factor | 
 | `Boolean` | [DimensionSeparateArrowBlocks](ACadSharp.Header.CadHeader.DimensionSeparateArrowBlocks) | Use separate arrow blocks if nonzero | 
-| `DimensionStyle` | [DimensionStyleOverrides](ACadSharp.Header.CadHeader.DimensionStyleOverrides) |  | 
-| `String` | [DimensionStyleOverridesName](ACadSharp.Header.CadHeader.DimensionStyleOverridesName) | Dimension style name | 
-| `Boolean` | [DimensionSuppressFirstDimensionLine](ACadSharp.Header.CadHeader.DimensionSuppressFirstDimensionLine) | Suppression of first extension line | 
+| `DimensionStyle` | [DimensionstyleOverrides](ACadSharp.Header.CadHeader.DimensionstyleOverrides) | Get the <see cref="T:ACadSharp.Tables.DimensionStyle" /> override for this document. | 
+| `Boolean` | [DimensionSuppressFirstDimensionLine](ACadSharp.Header.CadHeader.DimensionSuppressFirstDimensionLine) | Suppression of first extension line. | 
 | `Boolean` | [DimensionSuppressFirstExtensionLine](ACadSharp.Header.CadHeader.DimensionSuppressFirstExtensionLine) | First extension line suppressed if nonzero | 
 | `Boolean` | [DimensionSuppressOutsideExtensions](ACadSharp.Header.CadHeader.DimensionSuppressOutsideExtensions) | Suppress outside-extensions dimension lines if nonzero | 
 | `Boolean` | [DimensionSuppressSecondDimensionLine](ACadSharp.Header.CadHeader.DimensionSuppressSecondDimensionLine) | Suppression of second extension line | 

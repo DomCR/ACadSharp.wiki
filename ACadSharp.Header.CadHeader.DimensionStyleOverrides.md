@@ -1,6 +1,6 @@
-# DimensionStyleOverrides Property
+# DimensionstyleOverrides Property
 
-
+Get the <see cref="T:ACadSharp.Tables.DimensionStyle" /> override for this document.
 
 ## Definition
 
@@ -9,7 +9,7 @@
 **C#**
 
 ```C#
-public DimensionStyle DimensionStyleOverrides { get; private set; }
+public DimensionStyle DimensionstyleOverrides { get; }
 ```
 
 ### Property Value

@@ -1,6 +1,6 @@
 # DimensionGenerateTolerances Property
 
-Vertical justification for tolerance values
+Vertical justification for tolerance values override.
 
 ## Remarks
 

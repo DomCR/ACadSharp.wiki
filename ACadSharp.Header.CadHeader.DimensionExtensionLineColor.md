@@ -1,6 +1,6 @@
 # DimensionExtensionLineColor Property
 
-Dimension extension line color
+Dimension extension line color override.
 
 ## Remarks
 

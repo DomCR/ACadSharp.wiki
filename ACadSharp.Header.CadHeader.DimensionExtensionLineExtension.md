@@ -1,6 +1,6 @@
 # DimensionExtensionLineExtension Property
 
-Extension line extension
+Extension line extension override.
 
 ## Remarks
 

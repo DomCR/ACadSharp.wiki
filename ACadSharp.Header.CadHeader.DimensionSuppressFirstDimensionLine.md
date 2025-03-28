@@ -1,6 +1,6 @@
 # DimensionSuppressFirstDimensionLine Property
 
-Suppression of first extension line
+Suppression of first extension line.
 
 ## Remarks
 

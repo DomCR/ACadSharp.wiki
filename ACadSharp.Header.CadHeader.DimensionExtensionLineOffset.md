@@ -1,6 +1,6 @@
 # DimensionExtensionLineOffset Property
 
-Extension line offset
+Extension line offset override.
 
 ## Remarks
 

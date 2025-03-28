@@ -1,6 +1,6 @@
 # DimensionLimitsGeneration Property
 
-Dimension limits generated if nonzero
+Dimension limits generated if nonzero override.
 
 ## Remarks
 
