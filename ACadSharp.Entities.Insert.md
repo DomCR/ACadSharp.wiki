@@ -49,5 +49,5 @@ public class Insert
 | `CadObject` | [Clone](ACadSharp.Entities.Insert.Clone) |  | 
 | `BoundingBox` | [GetBoundingBox](ACadSharp.Entities.Insert.GetBoundingBox) | Gets the bounding box aligned with the axis XYZ that occupies this entity. | 
 | `Transform` | [GetTransform](ACadSharp.Entities.Insert.GetTransform) | Get the transform that will be applied to the entities in the <see cref="T:ACadSharp.Tables.BlockRecord" /> when this entity is processed. | 
-| `Void` | [UpdateAttributes](ACadSharp.Entities.Insert.UpdateAttributes) | Updates all attribute definitions contained in the block reference as <see cref="T:ACadSharp.Entities.AttributeDefinition" /> entitites in the insert | 
+| `Void` | [UpdateAttributes](ACadSharp.Entities.Insert.UpdateAttributes) | Updates all attribute definitions contained in the block reference as <see cref="T:ACadSharp.Entities.AttributeDefinition" /> entities in the insert. | 
 
