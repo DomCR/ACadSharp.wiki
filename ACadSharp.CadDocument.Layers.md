@@ -1,6 +1,6 @@
 # Layers Property
 
-The collection of all layers in the drawing
+The collection of all layers in the drawing.
 
 ## Definition
 

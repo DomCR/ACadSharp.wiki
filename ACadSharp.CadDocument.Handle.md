@@ -1,6 +1,6 @@
 # Handle Property
 
-The document handle is always 0, this field makes sure that no object overrides this value
+The document handle is always 0, this field makes sure that no object overrides this value.
 
 ## Definition
 

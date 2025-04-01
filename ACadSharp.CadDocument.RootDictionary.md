@@ -1,6 +1,6 @@
 # RootDictionary Property
 
-Root dictionary of the document
+Root dictionary of the document.
 
 ## Definition
 

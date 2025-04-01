@@ -1,6 +1,6 @@
 # AppIds Property
 
-The collection of all registered applications in the drawing
+The collection of all registered applications in the drawing.
 
 ## Definition
 

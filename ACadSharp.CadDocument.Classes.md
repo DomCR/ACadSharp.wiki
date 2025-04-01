@@ -1,6 +1,6 @@
 # Classes Property
 
-Dxf classes defined in this document
+Dxf classes defined in this document.
 
 ## Definition
 

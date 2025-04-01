@@ -12,6 +12,12 @@ Class for writing a DWG from a <see cref="T:ACadSharp.CadDocument" />.
 public class DwgWriter
 ```
 
+## Properties
+
+| Returns | Name | Summary | 
+| :-: | :- | :- | 
+| `DwgPreview` | [Preview](ACadSharp.IO.DwgWriter.Preview) |  | 
+
 ## Methods
 
 | Returns | Name | Summary | 

@@ -1,6 +1,6 @@
 # SummaryInfo Property
 
-Accesses drawing properties such as the Title, Subject, Author, and Keywords properties
+Accesses drawing properties such as the Title, Subject, Author, and Keywords properties.
 
 ## Definition
 

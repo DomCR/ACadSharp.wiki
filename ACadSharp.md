@@ -5,14 +5,14 @@
 | Name | Summary | 
 | :- | :- | 
 | [ACadVersion](ACadSharp.ACadVersion) | Drawing format version. | 
-| [CadDocument](ACadSharp.CadDocument) | A CAD drawing | 
+| [CadDocument](ACadSharp.CadDocument) | A CAD drawing. | 
 | [CadObject](ACadSharp.CadObject) | Represents an element in a CadDocument. | 
 | [CadObjectCollection\<T\>](ACadSharp.CadObjectCollection_T_) | Collection formed by <see cref="T:ACadSharp.CadObject" /> managed by an owner. | 
 | [CadSummaryInfo](ACadSharp.CadSummaryInfo) |  | 
 | [CadSystemVariable](ACadSharp.CadSystemVariable) |  | 
 | [CollectionChangedEventArgs](ACadSharp.CollectionChangedEventArgs) |  | 
 | [Color](ACadSharp.Color) |  | 
-| [DwgPreview](ACadSharp.DwgPreview) |  | 
+| [DwgPreview](ACadSharp.DwgPreview) | Stores the thumbnail information to generate the preview for a CadDocument. | 
 | [DwgReferenceType](ACadSharp.DwgReferenceType) |  | 
 | [DxfClassMap](ACadSharp.DxfClassMap) |  | 
 | [DxfCode](ACadSharp.DxfCode) |  | 

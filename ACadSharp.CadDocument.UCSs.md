@@ -1,6 +1,6 @@
 # UCSs Property
 
-The collection of all user coordinate systems (UCSs) in the drawing
+The collection of all user coordinate systems (UCSs) in the drawing.
 
 ## Definition
 

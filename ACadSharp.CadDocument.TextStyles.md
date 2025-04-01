@@ -1,6 +1,6 @@
 # TextStyles Property
 
-The collection of all text styles in the drawing
+The collection of all text styles in the drawing.
 
 ## Definition
 

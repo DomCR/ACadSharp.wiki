@@ -1,6 +1,6 @@
 # BlockRecords Property
 
-The collection of all block records in the drawing
+The collection of all block records in the drawing.
 
 ## Definition
 

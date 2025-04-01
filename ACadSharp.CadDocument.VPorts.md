@@ -1,6 +1,6 @@
 # VPorts Property
 
-The collection of all vports in the drawing
+The collection of all vports in the drawing.
 
 ## Definition
 

@@ -1,6 +1,6 @@
 # Views Property
 
-The collection of all views in the drawing
+The collection of all views in the drawing.
 
 ## Definition
 

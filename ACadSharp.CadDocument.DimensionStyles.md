@@ -1,6 +1,6 @@
 # DimensionStyles Property
 
-The collection of all dimension styles in the drawing
+The collection of all dimension styles in the drawing.
 
 ## Definition
 
