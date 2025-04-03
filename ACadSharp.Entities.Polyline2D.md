@@ -30,5 +30,5 @@ public class Polyline2D
 
 | Returns | Name | Summary | 
 | :-: | :- | :- | 
-| `IEnumerable<Entity>` | [Explode](ACadSharp.Entities.Polyline2D.Explode) |  | 
+| `IEnumerable<Entity>` | [Explode](ACadSharp.Entities.Polyline2D.Explode) | Explodes the polyline into a collection of entities formed by <see cref="T:ACadSharp.Entities.Line" /> and <see cref="T:ACadSharp.Entities.Arc" />. | 
 

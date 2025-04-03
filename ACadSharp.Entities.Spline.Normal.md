@@ -4,7 +4,7 @@ Specifies the three-dimensional normal unit vector for the object.
 
 ## Remarks
 
-Omitted if the spline is nonplanar.
+Omitted if the spline is non-planar.
 
 ## Definition
 
