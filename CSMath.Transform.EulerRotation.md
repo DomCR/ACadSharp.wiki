@@ -1,6 +1,6 @@
 # EulerRotation Property
 
-Rotation in Euler angles, the value is in degrees.
+Rotation in Euler angles, the value is in radians.
 
 ## Definition
 

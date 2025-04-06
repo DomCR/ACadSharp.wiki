@@ -45,6 +45,7 @@ public class Hatch
 
 | Returns | Name | Summary | 
 | :-: | :- | :- | 
+| `Void` | [ApplyTransform(CSMath.Transform)](ACadSharp.Entities.Hatch.ApplyTransform(CSMath.Transform)) |  | 
 | `CadObject` | [Clone](ACadSharp.Entities.Hatch.Clone) |  | 
 | `IEnumerable<Entity>` | [Explode](ACadSharp.Entities.Hatch.Explode) | Explode the hatch edges into the equivalent entities. | 
 | `BoundingBox` | [GetBoundingBox](ACadSharp.Entities.Hatch.GetBoundingBox) | Gets the bounding box aligned with the axis XYZ that occupies this entity. | 

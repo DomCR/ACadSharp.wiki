@@ -1,6 +1,6 @@
 # Justification Property
 
-Justification
+Justification.
 
 ## Definition
 

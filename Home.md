@@ -1,6 +1,6 @@
 # ACadSharp
 
-ACadSharp 1.1.5 Library
+ACadSharp 1.1.6 Library
 
 C# library to read/write cad files like dxf/dwg.
 
@@ -464,6 +464,7 @@ has added the collection of Extended Data (XData) into the object. |
 | [BoundingBoxExtent](CSMath.BoundingBoxExtent) |  | 
 | [IVector](CSMath.IVector) |  | 
 | [MathHelper](CSMath.MathHelper) |  | 
+| [Matrix3](CSMath.Matrix3) |  | 
 | [Matrix4](CSMath.Matrix4) | 4x4 Matrix | 
 | [Quaternion](CSMath.Quaternion) | Four dimensional vector which is used to efficiently rotate an object about the (x,y,z) vector by the angle theta, where w = cos(theta/2). | 
 | [Transform](CSMath.Transform) | Contains the information for translate/scale/rotation or transform matrix to apply to a geometric shape. | 

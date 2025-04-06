@@ -1,6 +1,6 @@
 # InsertPoint Property
 
-First alignment point(in OCS).
+First alignment point(in OCS)
 
 ## Definition
 

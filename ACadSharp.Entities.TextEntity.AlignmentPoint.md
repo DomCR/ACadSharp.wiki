@@ -1,6 +1,6 @@
 # AlignmentPoint Property
 
-Second alignment point (in OCS).
+Second alignment point (in OCS)
 
 ## Remarks
 

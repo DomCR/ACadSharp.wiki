@@ -46,6 +46,7 @@ public class BlockRecord
 
 | Returns | Name | Summary | 
 | :-: | :- | :- | 
+| `Void` | [ApplyTransform(CSMath.Transform)](ACadSharp.Tables.BlockRecord.ApplyTransform(CSMath.Transform)) |  | 
 | `CadObject` | [Clone](ACadSharp.Tables.BlockRecord.Clone) |  | 
 | `SortEntitiesTable` | [CreateSortEntitiesTable](ACadSharp.Tables.BlockRecord.CreateSortEntitiesTable) |              | 
 | `BoundingBox` | [GetBoundingBox](ACadSharp.Tables.BlockRecord.GetBoundingBox) | Get the bounding box for all the entities in the block. | 

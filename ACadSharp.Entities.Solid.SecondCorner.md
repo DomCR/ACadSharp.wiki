@@ -1,6 +1,6 @@
 # SecondCorner Property
 
-
+Second corner.
 
 ## Definition
 

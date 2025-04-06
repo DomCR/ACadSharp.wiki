@@ -1,6 +1,6 @@
 # Vertices Property
 
-Vertices in the MLine
+Vertices in the MLine.
 
 ## Definition
 

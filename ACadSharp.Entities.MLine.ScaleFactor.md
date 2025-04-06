@@ -1,6 +1,6 @@
 # ScaleFactor Property
 
-Scale factor
+Scale factor.
 
 ## Definition
 

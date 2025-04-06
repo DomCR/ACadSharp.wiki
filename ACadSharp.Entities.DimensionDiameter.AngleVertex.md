@@ -1,6 +1,6 @@
 # AngleVertex Property
 
-Definition point for diameter, radius, and angular dimensions(in WCS)
+Definition point for diameter, radius, and angular dimensions(in WCS).
 
 ## Definition
 

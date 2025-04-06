@@ -29,5 +29,6 @@ public class UnknownEntity
 
 | Returns | Name | Summary | 
 | :-: | :- | :- | 
+| `Void` | [ApplyTransform(CSMath.Transform)](ACadSharp.Entities.UnknownEntity.ApplyTransform(CSMath.Transform)) |  | 
 | `BoundingBox` | [GetBoundingBox](ACadSharp.Entities.UnknownEntity.GetBoundingBox) | Gets the bounding box aligned with the axis XYZ that occupies this entity. | 
 

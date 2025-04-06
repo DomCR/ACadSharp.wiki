@@ -5,7 +5,7 @@ Default lighting type.
 ## Remarks
 
 0 = One distant light
-1 = Two distant lights 
+1 = Two distant lights
 
 ## Definition
 

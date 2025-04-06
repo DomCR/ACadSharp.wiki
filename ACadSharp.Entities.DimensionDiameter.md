@@ -23,8 +23,8 @@ public class DimensionDiameter
 
 | Returns | Name | Summary | 
 | :-: | :- | :- | 
-| `XYZ` | [AngleVertex](ACadSharp.Entities.DimensionDiameter.AngleVertex) | Definition point for diameter, radius, and angular dimensions(in WCS) | 
-| `Double` | [LeaderLength](ACadSharp.Entities.DimensionDiameter.LeaderLength) | Leader length for radius and diameter dimensions | 
+| `XYZ` | [AngleVertex](ACadSharp.Entities.DimensionDiameter.AngleVertex) | Definition point for diameter, radius, and angular dimensions(in WCS). | 
+| `Double` | [LeaderLength](ACadSharp.Entities.DimensionDiameter.LeaderLength) | Leader length for radius and diameter dimensions. | 
 | `Double` | [Measurement](ACadSharp.Entities.DimensionDiameter.Measurement) |  | 
 | `String` | [ObjectName](ACadSharp.Entities.DimensionDiameter.ObjectName) |  | 
 | `ObjectType` | [ObjectType](ACadSharp.Entities.DimensionDiameter.ObjectType) |  | 
@@ -34,5 +34,6 @@ public class DimensionDiameter
 
 | Returns | Name | Summary | 
 | :-: | :- | :- | 
+| `Void` | [ApplyTransform(CSMath.Transform)](ACadSharp.Entities.DimensionDiameter.ApplyTransform(CSMath.Transform)) |  | 
 | `BoundingBox` | [GetBoundingBox](ACadSharp.Entities.DimensionDiameter.GetBoundingBox) | Gets the bounding box aligned with the axis XYZ that occupies this entity. | 
 

@@ -1,6 +1,6 @@
 # IsMultiple Property
 
-Flag is true for multiple insertion of the same block.
+Specifies the rotation angle for the object.
 
 ## Definition
 

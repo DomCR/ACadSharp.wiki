@@ -33,5 +33,6 @@ public class XLine
 
 | Returns | Name | Summary | 
 | :-: | :- | :- | 
+| `Void` | [ApplyTransform(CSMath.Transform)](ACadSharp.Entities.XLine.ApplyTransform(CSMath.Transform)) |  | 
 | `BoundingBox` | [GetBoundingBox](ACadSharp.Entities.XLine.GetBoundingBox) | Gets the bounding box aligned with the axis XYZ that occupies this entity. | 
 

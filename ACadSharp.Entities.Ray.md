@@ -33,5 +33,6 @@ public class Ray
 
 | Returns | Name | Summary | 
 | :-: | :- | :- | 
+| `Void` | [ApplyTransform(CSMath.Transform)](ACadSharp.Entities.Ray.ApplyTransform(CSMath.Transform)) |  | 
 | `BoundingBox` | [GetBoundingBox](ACadSharp.Entities.Ray.GetBoundingBox) | Gets the bounding box aligned with the axis XYZ that occupies this entity. | 
 

@@ -1,6 +1,6 @@
 # YScale Property
 
-Y scale factor 
+Y scale factor.
 
 ## Definition
 

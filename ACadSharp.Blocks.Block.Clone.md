@@ -4,7 +4,7 @@
 
 ## Remarks
 
-Cloning a block will also unatach it from the record
+Cloning a block will also unattached it from the record.
 
 ## Definition
 

@@ -6,7 +6,7 @@ dimension-style properties.
 
 ## Remarks
 
-If null or empty, the dimension created from the measurement is to be displayed. 
+If null or empty, the dimension created from the measurement is to be displayed.
 If " " (one blank space), the text is to be suppressed. Anything else is drawn as the text.
 
 ## Definition

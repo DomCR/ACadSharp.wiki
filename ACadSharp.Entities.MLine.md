@@ -23,21 +23,22 @@ public class MLine
 
 | Returns | Name | Summary | 
 | :-: | :- | :- | 
-| `MLineFlags` | [Flags](ACadSharp.Entities.MLine.Flags) | Flags | 
-| `MLineJustification` | [Justification](ACadSharp.Entities.MLine.Justification) | Justification | 
-| `XYZ` | [Normal](ACadSharp.Entities.MLine.Normal) | Extrusion direction | 
+| `MLineFlags` | [Flags](ACadSharp.Entities.MLine.Flags) | Flags. | 
+| `MLineJustification` | [Justification](ACadSharp.Entities.MLine.Justification) | Justification. | 
+| `XYZ` | [Normal](ACadSharp.Entities.MLine.Normal) | Extrusion direction. | 
 | `String` | [ObjectName](ACadSharp.Entities.MLine.ObjectName) |  | 
 | `ObjectType` | [ObjectType](ACadSharp.Entities.MLine.ObjectType) |  | 
-| `Double` | [ScaleFactor](ACadSharp.Entities.MLine.ScaleFactor) | Scale factor | 
-| `XYZ` | [StartPoint](ACadSharp.Entities.MLine.StartPoint) | Start point(in WCS) | 
-| `MLineStyle` | [Style](ACadSharp.Entities.MLine.Style) | MLine Style | 
+| `Double` | [ScaleFactor](ACadSharp.Entities.MLine.ScaleFactor) | Scale factor. | 
+| `XYZ` | [StartPoint](ACadSharp.Entities.MLine.StartPoint) | Start point(in WCS). | 
+| `MLineStyle` | [Style](ACadSharp.Entities.MLine.Style) | MLine Style. | 
 | `String` | [SubclassMarker](ACadSharp.Entities.MLine.SubclassMarker) |  | 
-| `List<Vertex>` | [Vertices](ACadSharp.Entities.MLine.Vertices) | Vertices in the MLine | 
+| `List<Vertex>` | [Vertices](ACadSharp.Entities.MLine.Vertices) | Vertices in the MLine. | 
 
 ## Methods
 
 | Returns | Name | Summary | 
 | :-: | :- | :- | 
+| `Void` | [ApplyTransform(CSMath.Transform)](ACadSharp.Entities.MLine.ApplyTransform(CSMath.Transform)) |  | 
 | `CadObject` | [Clone](ACadSharp.Entities.MLine.Clone) |  | 
 | `BoundingBox` | [GetBoundingBox](ACadSharp.Entities.MLine.GetBoundingBox) | Gets the bounding box aligned with the axis XYZ that occupies this entity. | 
 

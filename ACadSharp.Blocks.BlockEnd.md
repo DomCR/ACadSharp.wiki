@@ -31,6 +31,7 @@ public class BlockEnd
 
 | Returns | Name | Summary | 
 | :-: | :- | :- | 
+| `Void` | [ApplyTransform(CSMath.Transform)](ACadSharp.Blocks.BlockEnd.ApplyTransform(CSMath.Transform)) |  | 
 | `CadObject` | [Clone](ACadSharp.Blocks.BlockEnd.Clone) |  | 
 | `BoundingBox` | [GetBoundingBox](ACadSharp.Blocks.BlockEnd.GetBoundingBox) | Gets the bounding box aligned with the axis XYZ that occupies this entity. | 
 

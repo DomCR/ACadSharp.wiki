@@ -17,11 +17,14 @@ public sealedstruct Line2D
 | Returns | Name | Summary | 
 | :-: | :- | :- | 
 | `XY` | [Direction](CSMath.Geometry.Line2D.Direction) |  | 
+| `Double` | [Offset](CSMath.Geometry.Line2D.Offset) |  | 
 | `XY` | [Origin](CSMath.Geometry.Line2D.Origin) |  | 
+| `Double` | [Slope](CSMath.Geometry.Line2D.Slope) |  | 
 
 ## Methods
 
 | Returns | Name | Summary | 
 | :-: | :- | :- | 
 | `Boolean` | [Equals(CSMath.Geometry.Line2D)](CSMath.Geometry.Line2D.Equals(CSMath.Geometry.Line2D)) |  | 
+| `XY` | [FindIntersection(CSMath.Geometry.Line2D)](CSMath.Geometry.Line2D.FindIntersection(CSMath.Geometry.Line2D)) |  | 
 

@@ -23,10 +23,10 @@ public class TextEntity
 
 | Returns | Name | Summary | 
 | :-: | :- | :- | 
-| `XYZ` | [AlignmentPoint](ACadSharp.Entities.TextEntity.AlignmentPoint) | Second alignment point (in OCS). | 
+| `XYZ` | [AlignmentPoint](ACadSharp.Entities.TextEntity.AlignmentPoint) | Second alignment point (in OCS) | 
 | `Double` | [Height](ACadSharp.Entities.TextEntity.Height) | Changes the height of the object. | 
 | `TextHorizontalAlignment` | [HorizontalAlignment](ACadSharp.Entities.TextEntity.HorizontalAlignment) | Horizontal text justification type. | 
-| `XYZ` | [InsertPoint](ACadSharp.Entities.TextEntity.InsertPoint) | First alignment point(in OCS). | 
+| `XYZ` | [InsertPoint](ACadSharp.Entities.TextEntity.InsertPoint) | First alignment point(in OCS) | 
 | `TextMirrorFlag` | [Mirror](ACadSharp.Entities.TextEntity.Mirror) | Mirror flags. | 
 | `XYZ` | [Normal](ACadSharp.Entities.TextEntity.Normal) | Specifies the three-dimensional normal unit vector for the object. | 
 | `String` | [ObjectName](ACadSharp.Entities.TextEntity.ObjectName) |  | 
@@ -44,6 +44,7 @@ public class TextEntity
 
 | Returns | Name | Summary | 
 | :-: | :- | :- | 
+| `Void` | [ApplyTransform(CSMath.Transform)](ACadSharp.Entities.TextEntity.ApplyTransform(CSMath.Transform)) |  | 
 | `CadObject` | [Clone](ACadSharp.Entities.TextEntity.Clone) |  | 
 | `BoundingBox` | [GetBoundingBox](ACadSharp.Entities.TextEntity.GetBoundingBox) | Gets the bounding box aligned with the axis XYZ that occupies this entity. | 
 

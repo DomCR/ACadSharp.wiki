@@ -72,6 +72,7 @@ public class Viewport
 
 | Returns | Name | Summary | 
 | :-: | :- | :- | 
+| `Void` | [ApplyTransform(CSMath.Transform)](ACadSharp.Entities.Viewport.ApplyTransform(CSMath.Transform)) |  | 
 | `CadObject` | [Clone](ACadSharp.Entities.Viewport.Clone) |  | 
 | `BoundingBox` | [GetBoundingBox](ACadSharp.Entities.Viewport.GetBoundingBox) | Gets the bounding box aligned with the axis XYZ that occupies this entity. | 
 | `BoundingBox` | [GetModelBoundingBox](ACadSharp.Entities.Viewport.GetModelBoundingBox) | Gets the bounding box of this viewport in the model space. | 

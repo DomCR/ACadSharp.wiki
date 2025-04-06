@@ -23,19 +23,20 @@ public class Solid
 
 | Returns | Name | Summary | 
 | :-: | :- | :- | 
-| `XYZ` | [FirstCorner](ACadSharp.Entities.Solid.FirstCorner) |  | 
-| `XYZ` | [FourthCorner](ACadSharp.Entities.Solid.FourthCorner) |  | 
+| `XYZ` | [FirstCorner](ACadSharp.Entities.Solid.FirstCorner) | First corner. | 
+| `XYZ` | [FourthCorner](ACadSharp.Entities.Solid.FourthCorner) | Fourth corner. | 
 | `XYZ` | [Normal](ACadSharp.Entities.Solid.Normal) | Specifies the three-dimensional normal unit vector for the object. | 
 | `String` | [ObjectName](ACadSharp.Entities.Solid.ObjectName) |  | 
 | `ObjectType` | [ObjectType](ACadSharp.Entities.Solid.ObjectType) |  | 
-| `XYZ` | [SecondCorner](ACadSharp.Entities.Solid.SecondCorner) |  | 
+| `XYZ` | [SecondCorner](ACadSharp.Entities.Solid.SecondCorner) | Second corner. | 
 | `String` | [SubclassMarker](ACadSharp.Entities.Solid.SubclassMarker) |  | 
 | `Double` | [Thickness](ACadSharp.Entities.Solid.Thickness) | Specifies the distance a 2D object is extruded above or below its elevation. | 
-| `XYZ` | [ThirdCorner](ACadSharp.Entities.Solid.ThirdCorner) |  | 
+| `XYZ` | [ThirdCorner](ACadSharp.Entities.Solid.ThirdCorner) | Third corner. | 
 
 ## Methods
 
 | Returns | Name | Summary | 
 | :-: | :- | :- | 
-| `BoundingBox` | [GetBoundingBox](ACadSharp.Entities.Solid.GetBoundingBox) |  | 
+| `Void` | [ApplyTransform(CSMath.Transform)](ACadSharp.Entities.Solid.ApplyTransform(CSMath.Transform)) |  | 
+| `BoundingBox` | [GetBoundingBox](ACadSharp.Entities.Solid.GetBoundingBox) | Gets the bounding box aligned with the axis XYZ that occupies this entity. | 
 

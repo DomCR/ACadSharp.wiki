@@ -1,6 +1,6 @@
 # Translation Property
 
-Translation applied in the transformation.
+Rotation in Euler angles, the value is in radians.
 
 ## Definition
 

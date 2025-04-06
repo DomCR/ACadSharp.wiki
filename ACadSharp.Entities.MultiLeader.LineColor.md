@@ -10,7 +10,7 @@ when the <see cref="F:ACadSharp.Entities.MultiLeaderPropertyOverrideFlags.LineCo
 
 The value for all leader lines can be overridden for each individual leader line by the
 <see cref="P:ACadSharp.Objects.MultiLeaderAnnotContext.LeaderLine.LineColor" /> property when the
-<see cref="F:ACadSharp.Objects.LeaderLinePropertOverrideFlags.LineColor" /> flag is set in the 
+<see cref="F:ACadSharp.Objects.LeaderLinePropertOverrideFlags.LineColor" /> flag is set in the
 <see cref="P:ACadSharp.Objects.MultiLeaderAnnotContext.LeaderLine.OverrideFlags" /> property.
 
 ## Definition

@@ -53,6 +53,7 @@ This value will always be equal to or less than the value of group code 41  |
 
 | Returns | Name | Summary | 
 | :-: | :- | :- | 
+| `Void` | [ApplyTransform(CSMath.Transform)](ACadSharp.Entities.MText.ApplyTransform(CSMath.Transform)) |  | 
 | `CadObject` | [Clone](ACadSharp.Entities.MText.Clone) |  | 
 | `BoundingBox` | [GetBoundingBox](ACadSharp.Entities.MText.GetBoundingBox) | Gets the bounding box aligned with the axis XYZ that occupies this entity. | 
 | `String[]` | [GetTextLines](ACadSharp.Entities.MText.GetTextLines) | Get the text value separated in lines. | 

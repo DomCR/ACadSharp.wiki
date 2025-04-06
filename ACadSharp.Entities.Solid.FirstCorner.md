@@ -1,6 +1,6 @@
 # FirstCorner Property
 
-
+First corner.
 
 ## Definition
 

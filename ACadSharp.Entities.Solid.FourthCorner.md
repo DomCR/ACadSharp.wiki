@@ -1,6 +1,10 @@
 # FourthCorner Property
 
+Fourth corner.
 
+## Remarks
+
+If only three corners are entered to define the SOLID, then the fourth corner coordinate is the same as the third.
 
 ## Definition
 

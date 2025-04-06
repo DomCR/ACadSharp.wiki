@@ -45,6 +45,7 @@ public class Leader
 
 | Returns | Name | Summary | 
 | :-: | :- | :- | 
+| `Void` | [ApplyTransform(CSMath.Transform)](ACadSharp.Entities.Leader.ApplyTransform(CSMath.Transform)) |  | 
 | `CadObject` | [Clone](ACadSharp.Entities.Leader.Clone) |  | 
 | `BoundingBox` | [GetBoundingBox](ACadSharp.Entities.Leader.GetBoundingBox) | Gets the bounding box aligned with the axis XYZ that occupies this entity. | 
 

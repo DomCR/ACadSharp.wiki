@@ -35,5 +35,6 @@ public class Line
 
 | Returns | Name | Summary | 
 | :-: | :- | :- | 
+| `Void` | [ApplyTransform(CSMath.Transform)](ACadSharp.Entities.Line.ApplyTransform(CSMath.Transform)) |  | 
 | `BoundingBox` | [GetBoundingBox](ACadSharp.Entities.Line.GetBoundingBox) | Gets the bounding box aligned with the axis XYZ that occupies this entity. | 
 

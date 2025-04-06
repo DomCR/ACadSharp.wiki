@@ -1,6 +1,6 @@
 # Style Property
 
-MLine Style
+MLine Style.
 
 ## Remarks
 

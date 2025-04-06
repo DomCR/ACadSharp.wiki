@@ -28,7 +28,7 @@ public class MultiLeader
 This property overrides the value from <see cref="T:ACadSharp.Objects.MultiLeaderStyle" />
 when the <see cref="F:ACadSharp.Entities.MultiLeaderPropertyOverrideFlags.Arrowhead" /> flag is set in the
 <see cref="P:ACadSharp.Entities.MultiLeader.PropertyOverrideFlags" /> property. | 
-| `Double` | [ArrowheadSize](ACadSharp.Entities.MultiLeader.ArrowheadSize) | Gests or sets the arrowhead size (see <see cref="P:ACadSharp.Objects.MultiLeaderStyle.Arrowhead" />)
+| `Double` | [ArrowheadSize](ACadSharp.Entities.MultiLeader.ArrowheadSize) | Gets or sets the arrowhead size (see <see cref="P:ACadSharp.Objects.MultiLeaderStyle.Arrowhead" />)
 for every leader line
 when the <see cref="F:ACadSharp.Entities.MultiLeaderPropertyOverrideFlags.ArrowheadSize" /> flag is set in the
 <see cref="P:ACadSharp.Entities.MultiLeader.PropertyOverrideFlags" /> property. | 
@@ -74,7 +74,7 @@ when the <see cref="F:ACadSharp.Entities.MultiLeaderPropertyOverrideFlags.Landin
 This property overrides the value from <see cref="T:ACadSharp.Objects.MultiLeaderStyle" />
 when the <see cref="F:ACadSharp.Entities.MultiLeaderPropertyOverrideFlags.LeaderLineType" /> flag is set in the
 <see cref="P:ACadSharp.Entities.MultiLeader.PropertyOverrideFlags" /> property. | 
-| `LineweightType` | [LeaderLineWeight](ACadSharp.Entities.MultiLeader.LeaderLineWeight) | Gets or sets a value specifying the lineweight to be applied to all leader lines of this
+| `LineweightType` | [LeaderLineWeight](ACadSharp.Entities.MultiLeader.LeaderLineWeight) | Gets or sets a value specifying the line weight to be applied to all leader lines of this
 <see cref="T:ACadSharp.Entities.MultiLeader" /> (see <see cref="P:ACadSharp.Objects.MultiLeaderStyle.LeaderLineWeight" />).
 This property overrides the value from <see cref="T:ACadSharp.Objects.MultiLeaderStyle" />
 when the <see cref="F:ACadSharp.Entities.MultiLeaderPropertyOverrideFlags.LeaderLineWeight" /> flag is set in the
@@ -92,7 +92,7 @@ This property overrides the value from <see cref="T:ACadSharp.Objects.MultiLeade
 when the <see cref="F:ACadSharp.Entities.MultiLeaderPropertyOverrideFlags.PathType" /> flag is set in the
 <see cref="P:ACadSharp.Entities.MultiLeader.PropertyOverrideFlags" /> property. | 
 | `MultiLeaderPropertyOverrideFlags` | [PropertyOverrideFlags](ACadSharp.Entities.MultiLeader.PropertyOverrideFlags) | Gets or sets a value containing a list of flags indicating which multileader
-properties specified by the associated <see cref="T:ACadSharp.Objects.MultiLeaderStyle" /> 
+properties specified by the associated <see cref="T:ACadSharp.Objects.MultiLeaderStyle" />
 are to be overridden by properties specified by this <see cref="T:ACadSharp.Entities.MultiLeader" />
 or the attached <see cref="T:ACadSharp.Objects.MultiLeaderAnnotContext" />. | 
 | `Double` | [ScaleFactor](ACadSharp.Entities.MultiLeader.ScaleFactor) | Gets or sets a scale factor (see <see cref="P:ACadSharp.Objects.MultiLeaderStyle.ScaleFactor" />).
@@ -149,6 +149,7 @@ when the <see cref="F:ACadSharp.Entities.MultiLeaderPropertyOverrideFlags.TextTo
 
 | Returns | Name | Summary | 
 | :-: | :- | :- | 
+| `Void` | [ApplyTransform(CSMath.Transform)](ACadSharp.Entities.MultiLeader.ApplyTransform(CSMath.Transform)) |  | 
 | `CadObject` | [Clone](ACadSharp.Entities.MultiLeader.Clone) |  | 
 | `BoundingBox` | [GetBoundingBox](ACadSharp.Entities.MultiLeader.GetBoundingBox) | Gets the bounding box aligned with the axis XYZ that occupies this entity. | 
 

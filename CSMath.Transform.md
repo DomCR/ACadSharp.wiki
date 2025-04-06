@@ -16,16 +16,18 @@ public class Transform
 
 | Returns | Name | Summary | 
 | :-: | :- | :- | 
-| `XYZ` | [EulerRotation](CSMath.Transform.EulerRotation) | Rotation in Euler angles, the value is in degrees. | 
+| `XYZ` | [EulerRotation](CSMath.Transform.EulerRotation) | Rotation in Euler angles, the value is in radians. | 
 | `Matrix4` | [Matrix](CSMath.Transform.Matrix) | Transform matrix. | 
 | `Quaternion` | [Quaternion](CSMath.Transform.Quaternion) | Rotation represented in quaternion form. | 
 | `XYZ` | [Scale](CSMath.Transform.Scale) | Scale applied in the transformation. | 
-| `XYZ` | [Translation](CSMath.Transform.Translation) | Translation applied in the transformation. | 
+| `XYZ` | [Translation](CSMath.Transform.Translation) | Rotation in Euler angles, the value is in radians. | 
 
 ## Methods
 
 | Returns | Name | Summary | 
 | :-: | :- | :- | 
 | `XYZ` | [ApplyTransform(CSMath.XYZ, System.Boolean)](CSMath.Transform.ApplyTransform(CSMath.XYZ,_System.Boolean)) | Apply transform to a <see cref="T:CSMath.XYZ" />. | 
+| `XYZ` | [Rotate(CSMath.XYZ)](CSMath.Transform.Rotate(CSMath.XYZ)) |  | 
+| `XYZ` | [Translate(CSMath.XYZ)](CSMath.Transform.Translate(CSMath.XYZ)) |  | 
 | `Boolean` | [TryDecompose(CSMath.XYZ@, CSMath.XYZ@, CSMath.Quaternion@)](CSMath.Transform.TryDecompose(CSMath.XYZ@,_CSMath.XYZ@,_CSMath.Quaternion@)) | Try to decompose the transform into it's components. | 
 

@@ -1,6 +1,6 @@
 # XScale Property
 
-X scale factor 
+X scale factor.
 
 ## Definition
 

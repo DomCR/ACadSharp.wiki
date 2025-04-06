@@ -5,8 +5,8 @@ Gets or sets a value indicating the text attachment point.
 ## Remarks
 
 <para>
-The Open Desisign Specification for DWG files documents this property as <i>Justification</i>,
-the DXF referenece as <i>Text Attachmenst point</i>.
+The Open Design Specification for DWG files documents this property as <i>Justification</i>,
+the DXF reference as <i>Text Attachments point</i>.
 </para>
 <para>
 This property is also exposed by the <see cref="T:ACadSharp.Entities.MultiLeader" /> class

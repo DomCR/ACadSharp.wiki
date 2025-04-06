@@ -39,6 +39,7 @@ public class Shape
 
 | Returns | Name | Summary | 
 | :-: | :- | :- | 
+| `Void` | [ApplyTransform(CSMath.Transform)](ACadSharp.Entities.Shape.ApplyTransform(CSMath.Transform)) |  | 
 | `CadObject` | [Clone](ACadSharp.Entities.Shape.Clone) |  | 
 | `BoundingBox` | [GetBoundingBox](ACadSharp.Entities.Shape.GetBoundingBox) | Gets the bounding box aligned with the axis XYZ that occupies this entity. | 
 

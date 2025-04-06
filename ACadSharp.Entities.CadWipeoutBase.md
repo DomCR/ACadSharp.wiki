@@ -37,6 +37,7 @@ public abstractclass CadWipeoutBase
 
 | Returns | Name | Summary | 
 | :-: | :- | :- | 
+| `Void` | [ApplyTransform(CSMath.Transform)](ACadSharp.Entities.CadWipeoutBase.ApplyTransform(CSMath.Transform)) |  | 
 | `CadObject` | [Clone](ACadSharp.Entities.CadWipeoutBase.Clone) |  | 
 | `BoundingBox` | [GetBoundingBox](ACadSharp.Entities.CadWipeoutBase.GetBoundingBox) | Gets the bounding box aligned with the axis XYZ that occupies this entity. | 
 

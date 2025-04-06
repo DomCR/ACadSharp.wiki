@@ -1,6 +1,6 @@
 # Flags Property
 
-Flags
+Flags.
 
 ## Definition
 

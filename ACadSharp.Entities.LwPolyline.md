@@ -38,6 +38,7 @@ public class LwPolyline
 
 | Returns | Name | Summary | 
 | :-: | :- | :- | 
+| `Void` | [ApplyTransform(CSMath.Transform)](ACadSharp.Entities.LwPolyline.ApplyTransform(CSMath.Transform)) |  | 
 | `IEnumerable<Entity>` | [Explode](ACadSharp.Entities.LwPolyline.Explode) | Explodes the polyline into a collection of entities formed by <see cref="T:ACadSharp.Entities.Line" /> and <see cref="T:ACadSharp.Entities.Arc" />. | 
 | `BoundingBox` | [GetBoundingBox](ACadSharp.Entities.LwPolyline.GetBoundingBox) | Gets the bounding box aligned with the axis XYZ that occupies this entity. | 
 

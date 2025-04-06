@@ -1,6 +1,6 @@
 # LeaderLength Property
 
-Leader length for radius and diameter dimensions
+Leader length for radius and diameter dimensions.
 
 ## Definition
 

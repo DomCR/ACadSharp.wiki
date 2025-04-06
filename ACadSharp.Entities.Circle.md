@@ -35,5 +35,6 @@ public class Circle
 
 | Returns | Name | Summary | 
 | :-: | :- | :- | 
+| `Void` | [ApplyTransform(CSMath.Transform)](ACadSharp.Entities.Circle.ApplyTransform(CSMath.Transform)) |  | 
 | `BoundingBox` | [GetBoundingBox](ACadSharp.Entities.Circle.GetBoundingBox) | Gets the bounding box aligned with the axis XYZ that occupies this entity. | 
 

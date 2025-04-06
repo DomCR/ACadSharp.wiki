@@ -1,6 +1,6 @@
 # ThirdCorner Property
 
-
+Third corner.
 
 ## Definition
 

@@ -30,7 +30,7 @@ public class Insert
 | `Boolean` | [HasAttributes](ACadSharp.Entities.Insert.HasAttributes) | True if the insert has attribute entities in it | 
 | `Boolean` | [HasDynamicSubclass](ACadSharp.Entities.Insert.HasDynamicSubclass) |  | 
 | `XYZ` | [InsertPoint](ACadSharp.Entities.Insert.InsertPoint) | A 3D WCS coordinate representing the insertion or origin point. | 
-| `Boolean` | [IsMultiple](ACadSharp.Entities.Insert.IsMultiple) | Flag is true for multiple insertion of the same block. | 
+| `Boolean` | [IsMultiple](ACadSharp.Entities.Insert.IsMultiple) | Specifies the rotation angle for the object. | 
 | `XYZ` | [Normal](ACadSharp.Entities.Insert.Normal) | Specifies the three-dimensional normal unit vector for the object. | 
 | `String` | [ObjectName](ACadSharp.Entities.Insert.ObjectName) |  | 
 | `ObjectType` | [ObjectType](ACadSharp.Entities.Insert.ObjectType) |  | 
@@ -46,6 +46,7 @@ public class Insert
 
 | Returns | Name | Summary | 
 | :-: | :- | :- | 
+| `Void` | [ApplyTransform(CSMath.Transform)](ACadSharp.Entities.Insert.ApplyTransform(CSMath.Transform)) |  | 
 | `CadObject` | [Clone](ACadSharp.Entities.Insert.Clone) |  | 
 | `BoundingBox` | [GetBoundingBox](ACadSharp.Entities.Insert.GetBoundingBox) | Gets the bounding box aligned with the axis XYZ that occupies this entity. | 
 | `Transform` | [GetTransform](ACadSharp.Entities.Insert.GetTransform) | Get the transform that will be applied to the entities in the <see cref="T:ACadSharp.Tables.BlockRecord" /> when this entity is processed. | 

@@ -33,6 +33,11 @@ The special name BYBLOCK indicates a floating linetype (optional) |
 
 | Returns | Name | Summary | 
 | :-: | :- | :- | 
+| `Void` | [ApplyRotation(CSMath.XYZ, System.Double)](ACadSharp.Entities.Entity.ApplyRotation(CSMath.XYZ,_System.Double)) | Apply a rotation to this entity. | 
+| `Void` | [ApplyScaling(CSMath.XYZ, CSMath.XYZ)](ACadSharp.Entities.Entity.ApplyScaling(CSMath.XYZ,_CSMath.XYZ)) |  | 
+| `Void` | [ApplyScaling(CSMath.XYZ)](ACadSharp.Entities.Entity.ApplyScaling(CSMath.XYZ)) | Apply a scale to this entity. | 
+| `Void` | [ApplyTransform(CSMath.Transform)](ACadSharp.Entities.Entity.ApplyTransform(CSMath.Transform)) |  | 
+| `Void` | [ApplyTranslation(CSMath.XYZ)](ACadSharp.Entities.Entity.ApplyTranslation(CSMath.XYZ)) | Apply a translation to this entity. | 
 | `CadObject` | [Clone](ACadSharp.Entities.Entity.Clone) |  | 
 | `Color` | [GetActiveColor](ACadSharp.Entities.Entity.GetActiveColor) | Get the active color for the entity, process the colors like <see cref="P:ACadSharp.Color.ByBlock" /> and <see cref="P:ACadSharp.Color.ByLayer" />. | 
 | `BoundingBox` | [GetBoundingBox](ACadSharp.Entities.Entity.GetBoundingBox) | Gets the bounding box aligned with the axis XYZ that occupies this entity. | 

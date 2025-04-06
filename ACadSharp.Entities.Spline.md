@@ -43,5 +43,6 @@ public class Spline
 
 | Returns | Name | Summary | 
 | :-: | :- | :- | 
+| `Void` | [ApplyTransform(CSMath.Transform)](ACadSharp.Entities.Spline.ApplyTransform(CSMath.Transform)) |  | 
 | `BoundingBox` | [GetBoundingBox](ACadSharp.Entities.Spline.GetBoundingBox) | Gets the bounding box aligned with the axis XYZ that occupies this entity. | 
 

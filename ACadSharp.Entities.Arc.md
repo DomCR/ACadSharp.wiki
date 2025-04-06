@@ -33,6 +33,7 @@ public class Arc
 
 | Returns | Name | Summary | 
 | :-: | :- | :- | 
+| `Void` | [ApplyTransform(CSMath.Transform)](ACadSharp.Entities.Arc.ApplyTransform(CSMath.Transform)) |  | 
 | `BoundingBox` | [GetBoundingBox](ACadSharp.Entities.Arc.GetBoundingBox) | Gets the bounding box aligned with the axis XYZ that occupies this entity. | 
 | `Void` | [GetEndVertices(CSMath.XY@, CSMath.XY@)](ACadSharp.Entities.Arc.GetEndVertices(CSMath.XY@,_CSMath.XY@)) | Process the 2 points limiting the arc segment | 
 | `List<XY>` | [PolygonalVertexes(System.Int32)](ACadSharp.Entities.Arc.PolygonalVertexes(System.Int32)) | Converts the arc in a list of vertexes. | 
