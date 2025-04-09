@@ -1,6 +1,6 @@
 # Groups Property
 
-The collection of all groups in the drawing. 
+The collection of all groups in the drawing.
 
 ## Remarks
 

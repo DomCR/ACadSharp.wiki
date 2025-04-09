@@ -1,6 +1,6 @@
 # ImageDefinitions Property
 
-The collection of all images in the drawing. 
+The collection of all images in the drawing.
 
 ## Remarks
 

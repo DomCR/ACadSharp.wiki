@@ -1,6 +1,6 @@
 # LineTypes Property
 
-The collection of all linetypes in the drawing.
+The collection of all line types in the drawing.
 
 ## Definition
 

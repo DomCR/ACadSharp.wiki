@@ -1,6 +1,6 @@
 # MLeaderStyles Property
 
-The collection of all Multi leader styles in the drawing. 
+The collection of all Multi leader styles in the drawing.
 
 ## Remarks
 

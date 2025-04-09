@@ -1,6 +1,6 @@
 # MLineStyles Property
 
-The collection of all Multi line styles in the drawing. 
+The collection of all Multi line styles in the drawing.
 
 ## Remarks
 

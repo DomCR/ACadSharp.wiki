@@ -1,6 +1,6 @@
 # Scales Property
 
-The collection of all scales in the drawing. 
+The collection of all scales in the drawing.
 
 ## Remarks
 
