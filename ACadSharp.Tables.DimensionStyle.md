@@ -120,6 +120,9 @@ toward the dimension origin
 (see DIMLFAC System Variable). | 
 | `LinearUnitFormat` | [LinearUnitFormat](ACadSharp.Tables.DimensionStyle.LinearUnitFormat) | Gets or sets units for all dimension types except Angular
 (see DIMLUNIT System Variable). | 
+| `LineType` | [LineType](ACadSharp.Tables.DimensionStyle.LineType) | Line type for the main line of the dimension. | 
+| `LineType` | [LineTypeExt1](ACadSharp.Tables.DimensionStyle.LineTypeExt1) | Line type for the extension line 1. | 
+| `LineType` | [LineTypeExt2](ACadSharp.Tables.DimensionStyle.LineTypeExt2) | Line type for the extension line 2. | 
 | `Double` | [MinusTolerance](ACadSharp.Tables.DimensionStyle.MinusTolerance) | Gets or sets the minimum (or lower) tolerance limit for dimension text when
 <see cref="P:ACadSharp.Tables.DimensionStyle.GenerateTolerances" /> or <see cref="P:ACadSharp.Tables.DimensionStyle.LimitsGeneration" /> is on (true).
 (see DIMTM System Variable). | 

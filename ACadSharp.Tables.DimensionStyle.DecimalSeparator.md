@@ -7,7 +7,7 @@ format is decimal
 ## Remarks
 
 When prompted, enter a single character at the Command prompt. If dimension units is set
-to Decimal, the <i>DecimalSeparator</i> character is used instead of the default decimal point. 
+to Decimal, the <i>DecimalSeparator</i> character is used instead of the default decimal point.
 If <i>DecimalSeparator</i> is set to NULL (default value), the decimal point is used as
 the dimension separator.
 
