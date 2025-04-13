@@ -44,6 +44,7 @@ public class CadDictionary
 | `T` | [GetEntry\<T\>(System.String)](ACadSharp.Objects.CadDictionary.GetEntry_T_(System.String)) | Gets the value associated with the specific key | 
 | `IEnumerator<NonGraphicalObject>` | [GetEnumerator](ACadSharp.Objects.CadDictionary.GetEnumerator) |  | 
 | `Boolean` | [Remove(System.String, ACadSharp.Objects.NonGraphicalObject@)](ACadSharp.Objects.CadDictionary.Remove(System.String,_ACadSharp.Objects.NonGraphicalObject@)) | Removes a <see cref="T:ACadSharp.Objects.NonGraphicalObject" /> from the collection, this method triggers <see cref="E:ACadSharp.Objects.CadDictionary.OnRemove" /> | 
+| `Boolean` | [Remove(System.String)](ACadSharp.Objects.CadDictionary.Remove(System.String)) | Removes a <see cref="T:ACadSharp.Objects.NonGraphicalObject" /> from the collection, this method triggers <see cref="E:ACadSharp.Objects.CadDictionary.OnRemove" /> | 
 | `Boolean` | [TryAdd(ACadSharp.Objects.NonGraphicalObject)](ACadSharp.Objects.CadDictionary.TryAdd(ACadSharp.Objects.NonGraphicalObject)) | Tries to add the <see cref="T:ACadSharp.Objects.NonGraphicalObject" /> entry using the name as key. | 
 | `Boolean` | [TryGetEntry\<T\>(System.String, T@)](ACadSharp.Objects.CadDictionary.TryGetEntry_T_(System.String,_T@)) | Gets the value associated with the specific key | 
 
