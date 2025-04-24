@@ -30,6 +30,9 @@ public class Spline
 | `List<XYZ>` | [FitPoints](ACadSharp.Entities.Spline.FitPoints) | Number of fit points (in WCS). | 
 | `Double` | [FitTolerance](ACadSharp.Entities.Spline.FitTolerance) | Fit tolerance. | 
 | `SplineFlags` | [Flags](ACadSharp.Entities.Spline.Flags) | Spline flags. | 
+| `SplineFlags1` | [Flags1](ACadSharp.Entities.Spline.Flags1) | Spline flags1. | 
+| `Boolean` | [IsClosed](ACadSharp.Entities.Spline.IsClosed) | Flag whether the spline is closed. | 
+| `KnotParameterization` | [KnotParameterization](ACadSharp.Entities.Spline.KnotParameterization) | Knot parameters. | 
 | `List<Double>` | [Knots](ACadSharp.Entities.Spline.Knots) | Number of knots. | 
 | `Double` | [KnotTolerance](ACadSharp.Entities.Spline.KnotTolerance) | Knot tolerance. | 
 | `XYZ` | [Normal](ACadSharp.Entities.Spline.Normal) | Specifies the three-dimensional normal unit vector for the object. | 

@@ -1,6 +1,6 @@
 # ACadSharp
 
-ACadSharp 1.1.10 Library
+ACadSharp 1.1.11 Library
 
 C# library to read/write cad files like dxf/dwg.
 
@@ -139,7 +139,7 @@ relative to the landing point. |
 | [IPolyline](ACadSharp.Entities.IPolyline) |  | 
 | [IText](ACadSharp.Entities.IText) | Common interface for all text entities in the drawing. | 
 | [IVertex](ACadSharp.Entities.IVertex) |  | 
-| [KnotParameterization](ACadSharp.Entities.KnotParameterization) | Knot parameterization | 
+| [KnotParameterization](ACadSharp.Entities.KnotParameterization) | Knot parameterization. | 
 | [Leader](ACadSharp.Entities.Leader) | Represents a <see cref="T:ACadSharp.Entities.Leader" /> entity. | 
 | [LeaderCreationType](ACadSharp.Entities.LeaderCreationType) | Leader creation type | 
 | [LeaderPathType](ACadSharp.Entities.LeaderPathType) | Controls the way the leader is drawn. | 
@@ -171,8 +171,8 @@ relative to the landing point. |
 | [Solid](ACadSharp.Entities.Solid) | Represents a <see cref="T:ACadSharp.Entities.Solid" /> entity. | 
 | [Solid3D](ACadSharp.Entities.Solid3D) | Represents a <see cref="T:ACadSharp.Entities.Solid" /> entity. | 
 | [Spline](ACadSharp.Entities.Spline) | Represents a <see cref="T:ACadSharp.Entities.Spline" /> entity. | 
-| [SplineFlags](ACadSharp.Entities.SplineFlags) | Defines the spline flags | 
-| [SplineFlags1](ACadSharp.Entities.SplineFlags1) | Defines the spline flags 1  | 
+| [SplineFlags](ACadSharp.Entities.SplineFlags) | Defines the spline flags. | 
+| [SplineFlags1](ACadSharp.Entities.SplineFlags1) | Defines the spline flags1. | 
 | [TableEntity](ACadSharp.Entities.TableEntity) | Represents a <see cref="T:ACadSharp.Entities.TableEntity" /> entity. | 
 | [TextEntity](ACadSharp.Entities.TextEntity) | Represents a <see cref="T:ACadSharp.Entities.TextEntity" /> | 
 | [TextHorizontalAlignment](ACadSharp.Entities.TextHorizontalAlignment) |  | 

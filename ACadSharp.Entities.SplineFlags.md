@@ -1,6 +1,6 @@
 # SplineFlags Class
 
-Defines the spline flags
+Defines the spline flags.
 
 ## Definition
 

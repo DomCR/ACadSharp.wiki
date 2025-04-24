@@ -1,6 +1,6 @@
 # SplineFlags1 Class
 
-Defines the spline flags 1 
+Defines the spline flags1.
 
 ## Definition
 

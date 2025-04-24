@@ -1,6 +1,6 @@
 # KnotParameterization Class
 
-Knot parameterization
+Knot parameterization.
 
 ## Definition
 
