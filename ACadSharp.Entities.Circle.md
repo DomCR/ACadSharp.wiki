@@ -28,6 +28,7 @@ public class Circle
 | `String` | [ObjectName](ACadSharp.Entities.Circle.ObjectName) |  | 
 | `ObjectType` | [ObjectType](ACadSharp.Entities.Circle.ObjectType) |  | 
 | `Double` | [Radius](ACadSharp.Entities.Circle.Radius) | Specifies the radius of an arc, circle, or position marker. | 
+| `Double` | [RadiusRatio](ACadSharp.Entities.Circle.RadiusRatio) | Ratio of minor axis to major axis. | 
 | `String` | [SubclassMarker](ACadSharp.Entities.Circle.SubclassMarker) |  | 
 | `Double` | [Thickness](ACadSharp.Entities.Circle.Thickness) | Specifies the distance a 2D object is extruded above or below its elevation. | 
 
@@ -37,4 +38,6 @@ public class Circle
 | :-: | :- | :- | 
 | `Void` | [ApplyTransform(CSMath.Transform)](ACadSharp.Entities.Circle.ApplyTransform(CSMath.Transform)) |  | 
 | `BoundingBox` | [GetBoundingBox](ACadSharp.Entities.Circle.GetBoundingBox) | Gets the bounding box aligned with the axis XYZ that occupies this entity. | 
+| `XYZ` | [PolarCoordinateRelativeToCenter(System.Double)](ACadSharp.Entities.Circle.PolarCoordinateRelativeToCenter(System.Double)) |  | 
+| `List<XYZ>` | [PolygonalVertexes(System.Int32)](ACadSharp.Entities.Circle.PolygonalVertexes(System.Int32)) |  | 
 

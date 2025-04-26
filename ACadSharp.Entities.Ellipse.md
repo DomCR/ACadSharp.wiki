@@ -44,6 +44,6 @@ public class Ellipse
 | :-: | :- | :- | 
 | `Void` | [ApplyTransform(CSMath.Transform)](ACadSharp.Entities.Ellipse.ApplyTransform(CSMath.Transform)) |  | 
 | `BoundingBox` | [GetBoundingBox](ACadSharp.Entities.Ellipse.GetBoundingBox) | Gets the bounding box aligned with the axis XYZ that occupies this entity. | 
-| `XY` | [PolarCoordinateRelativeToCenter(System.Double)](ACadSharp.Entities.Ellipse.PolarCoordinateRelativeToCenter(System.Double)) | Calculate the local point on the ellipse for a given angle relative to the center. | 
-| `List<XY>` | [PolygonalVertexes(System.Int32)](ACadSharp.Entities.Ellipse.PolygonalVertexes(System.Int32)) | Converts the ellipse in a list of vertexes. | 
+| `XYZ` | [PolarCoordinateRelativeToCenter(System.Double)](ACadSharp.Entities.Ellipse.PolarCoordinateRelativeToCenter(System.Double)) |  | 
+| `List<XYZ>` | [PolygonalVertexes(System.Int32)](ACadSharp.Entities.Ellipse.PolygonalVertexes(System.Int32)) |  | 
 

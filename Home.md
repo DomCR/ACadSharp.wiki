@@ -480,6 +480,8 @@ has added the collection of Extended Data (XData) into the object. |
 
 | Name | Summary | 
 | :- | :- | 
+| [CurveExtensions](CSMath.Geometry.CurveExtensions) |  | 
+| [ICurve](CSMath.Geometry.ICurve) |  | 
 | [ILine\<T\>](CSMath.Geometry.ILine_T_) |  | 
 | [Line2D](CSMath.Geometry.Line2D) |  | 
 | [Line3D](CSMath.Geometry.Line3D) |  | 

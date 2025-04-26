@@ -1,6 +1,6 @@
 # PolarCoordinateRelativeToCenter(System.Double) Method
 
-Calculate the local point on the ellipse for a given angle relative to the center.
+
 
 ## Definition
 
@@ -9,10 +9,10 @@ Calculate the local point on the ellipse for a given angle relative to the cente
 **C#**
 
 ```C#
-public XY PolarCoordinateRelativeToCenter(System.Double)
+public XYZ PolarCoordinateRelativeToCenter(System.Double)
 ```
 
 ### Return Value
 
-XY
+XYZ
 

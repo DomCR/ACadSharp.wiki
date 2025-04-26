@@ -9,10 +9,10 @@ Converts the arc in a list of vertexes.
 **C#**
 
 ```C#
-public List<XY> PolygonalVertexes(System.Int32)
+public overrideList<XYZ> PolygonalVertexes(System.Int32)
 ```
 
 ### Return Value
 
-List<XY>
+List<XYZ>
 

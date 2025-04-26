@@ -1,6 +1,6 @@
 # PolygonalVertexes(System.Int32) Method
 
-Converts the ellipse in a list of vertexes.
+
 
 ## Definition
 
@@ -9,10 +9,10 @@ Converts the ellipse in a list of vertexes.
 **C#**
 
 ```C#
-public List<XY> PolygonalVertexes(System.Int32)
+public List<XYZ> PolygonalVertexes(System.Int32)
 ```
 
 ### Return Value
 
-List<XY>
+List<XYZ>
 
