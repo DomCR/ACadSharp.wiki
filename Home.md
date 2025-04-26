@@ -1,6 +1,6 @@
 # ACadSharp
 
-ACadSharp 1.1.13 Library
+ACadSharp 1.1.14 Library
 
 C# library to read/write cad files like dxf/dwg.
 
@@ -131,6 +131,7 @@ relative to the landing point. |
 | [HatchPattern](ACadSharp.Entities.HatchPattern) |  | 
 | [HatchPatternType](ACadSharp.Entities.HatchPatternType) | Hatch pattern fill type. | 
 | [HatchStyleType](ACadSharp.Entities.HatchStyleType) | Hatch pattern style. | 
+| [HookLineDirection](ACadSharp.Entities.HookLineDirection) | Hook line direction for leaders. | 
 | [IEntity](ACadSharp.Entities.IEntity) |  | 
 | [IGeometricEntity](ACadSharp.Entities.IGeometricEntity) | Objects with geometric properties that can be processed in a drawing. | 
 | [ImageDisplayFlags](ACadSharp.Entities.ImageDisplayFlags) |  | 

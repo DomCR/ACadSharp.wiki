@@ -38,6 +38,7 @@
 | [HatchPattern](ACadSharp.Entities.HatchPattern) |  | 
 | [HatchPatternType](ACadSharp.Entities.HatchPatternType) | Hatch pattern fill type. | 
 | [HatchStyleType](ACadSharp.Entities.HatchStyleType) | Hatch pattern style. | 
+| [HookLineDirection](ACadSharp.Entities.HookLineDirection) | Hook line direction for leaders. | 
 | [IEntity](ACadSharp.Entities.IEntity) |  | 
 | [IGeometricEntity](ACadSharp.Entities.IGeometricEntity) | Objects with geometric properties that can be processed in a drawing. | 
 | [ImageDisplayFlags](ACadSharp.Entities.ImageDisplayFlags) |  | 

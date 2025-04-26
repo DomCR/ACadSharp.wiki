@@ -1,6 +1,6 @@
 # HookLineDirection Property
 
-Hookline direction flag.
+Hook line direction.
 
 ## Definition
 
@@ -10,15 +10,10 @@ Hookline direction flag.
 
 ```C#
 DxfCodeValueAttribute
-public Boolean HookLineDirection { get; set; }
+public HookLineDirection HookLineDirection { get; set; }
 ```
 
 ### Property Value
 
-Boolean
-
-## Value
-
-0 = Hookline(or end of tangent for a splined leader) is the opposite direction from the horizontal vector <br />
-1 = Hookline(or end of tangent for a splined leader) is the same direction as horizontal vector(see code 75)
+HookLineDirection
 

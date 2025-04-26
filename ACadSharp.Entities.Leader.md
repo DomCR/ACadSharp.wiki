@@ -28,8 +28,8 @@ public class Leader
 | `Entity` | [AssociatedAnnotation](ACadSharp.Entities.Leader.AssociatedAnnotation) | Hard reference to associated annotation (mtext, tolerance, or insert entity). | 
 | `XYZ` | [BlockOffset](ACadSharp.Entities.Leader.BlockOffset) | Offset of last leader vertex from block reference insertion point. | 
 | `LeaderCreationType` | [CreationType](ACadSharp.Entities.Leader.CreationType) | Leader creation flag, AssociatedAnnotation type. | 
-| `Boolean` | [HasHookline](ACadSharp.Entities.Leader.HasHookline) | Hookline flag. | 
-| `Boolean` | [HookLineDirection](ACadSharp.Entities.Leader.HookLineDirection) | Hookline direction flag. | 
+| `Boolean` | [HasHookline](ACadSharp.Entities.Leader.HasHookline) | Hook line flag. | 
+| `HookLineDirection` | [HookLineDirection](ACadSharp.Entities.Leader.HookLineDirection) | Hook line direction. | 
 | `XYZ` | [HorizontalDirection](ACadSharp.Entities.Leader.HorizontalDirection) | Horizontal direction for leader. | 
 | `XYZ` | [Normal](ACadSharp.Entities.Leader.Normal) | Normal vector. | 
 | `String` | [ObjectName](ACadSharp.Entities.Leader.ObjectName) |  | 

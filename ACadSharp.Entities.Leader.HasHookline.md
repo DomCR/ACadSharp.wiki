@@ -1,6 +1,6 @@
 # HasHookline Property
 
-Hookline flag.
+Hook line flag.
 
 ## Definition
 
@@ -10,7 +10,7 @@ Hookline flag.
 
 ```C#
 DxfCodeValueAttribute
-public Boolean HasHookline { get; set; }
+public Boolean HasHookline { get; }
 ```
 
 ### Property Value
