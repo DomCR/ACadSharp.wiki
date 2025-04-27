@@ -9,7 +9,7 @@
 **C#**
 
 ```C#
-public IList<BlockAttribute> BlockAttributes { get; }
+public IList<BlockAttribute> BlockAttributes { get; private set; }
 ```
 
 ### Property Value

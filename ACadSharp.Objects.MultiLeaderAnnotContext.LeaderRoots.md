@@ -14,7 +14,7 @@ leader lines each.
 **C#**
 
 ```C#
-public IList<LeaderRoot> LeaderRoots { get; }
+public IList<LeaderRoot> LeaderRoots { get; private set; }
 ```
 
 ### Property Value

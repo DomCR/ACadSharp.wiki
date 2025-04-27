@@ -9,7 +9,7 @@ Contains the multileader content (block/text) and the leaders.
 **C#**
 
 ```C#
-public MultiLeaderAnnotContext ContextData { get; set; }
+public MultiLeaderAnnotContext ContextData { get; private set; }
 ```
 
 ### Property Value

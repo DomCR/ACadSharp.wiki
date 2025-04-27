@@ -91,6 +91,7 @@ multileader. |
 | `TextAttachmentType` | [TextTopAttachment](ACadSharp.Objects.MultiLeaderStyle.TextTopAttachment) | Gets or sets the text top attachment type.
 This value controls the position of the connection point of the leader
 attached to the top of the text label. | 
+| `Boolean` | [UnknownFlag298](ACadSharp.Objects.MultiLeaderStyle.UnknownFlag298) | Undocumented in ODS and DXF-ref boolean, found in DXF | 
 
 ## Methods
 
