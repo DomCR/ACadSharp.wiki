@@ -48,4 +48,6 @@ public class Spline
 | :-: | :- | :- | 
 | `Void` | [ApplyTransform(CSMath.Transform)](ACadSharp.Entities.Spline.ApplyTransform(CSMath.Transform)) |  | 
 | `BoundingBox` | [GetBoundingBox](ACadSharp.Entities.Spline.GetBoundingBox) | Gets the bounding box aligned with the axis XYZ that occupies this entity. | 
+| `XYZ` | [PointOnSpline(System.Double)](ACadSharp.Entities.Spline.PointOnSpline(System.Double)) | Gets a point on the spline. | 
+| `List<XYZ>` | [PolygonalVertexes(System.Int32)](ACadSharp.Entities.Spline.PolygonalVertexes(System.Int32)) | Converts the spline in a list of vertexes. | 
 
