@@ -1,7 +1,7 @@
 # HorizontalWidth Property
 
 Horizontal width of the characters that make up the mtext entity.
-This value will always be equal to or less than the value of group code 41 
+This value will always be equal to or less than the value of group code 41
 
 ## Remarks
 

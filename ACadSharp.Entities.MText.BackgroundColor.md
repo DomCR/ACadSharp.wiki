@@ -1,6 +1,6 @@
 # BackgroundColor Property
 
-Background fill color 
+Background fill color
 
 ## Remarks
 

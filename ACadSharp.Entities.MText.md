@@ -25,7 +25,7 @@ public class MText
 | :-: | :- | :- | 
 | `XYZ` | [AlignmentPoint](ACadSharp.Entities.MText.AlignmentPoint) | X-axis direction vector(in WCS). | 
 | `AttachmentPointType` | [AttachmentPoint](ACadSharp.Entities.MText.AttachmentPoint) | Attachment point | 
-| `Color` | [BackgroundColor](ACadSharp.Entities.MText.BackgroundColor) | Background fill color  | 
+| `Color` | [BackgroundColor](ACadSharp.Entities.MText.BackgroundColor) | Background fill color | 
 | `BackgroundFillFlags` | [BackgroundFillFlags](ACadSharp.Entities.MText.BackgroundFillFlags) | Background fill setting | 
 | `Double` | [BackgroundScale](ACadSharp.Entities.MText.BackgroundScale) | Determines how much border there is around the text. | 
 | `Transparency` | [BackgroundTransparency](ACadSharp.Entities.MText.BackgroundTransparency) | Transparency of background fill color | 
@@ -33,7 +33,7 @@ public class MText
 | `DrawingDirectionType` | [DrawingDirection](ACadSharp.Entities.MText.DrawingDirection) | Drawing direction | 
 | `Double` | [Height](ACadSharp.Entities.MText.Height) | Changes the height of the object. | 
 | `Double` | [HorizontalWidth](ACadSharp.Entities.MText.HorizontalWidth) | Horizontal width of the characters that make up the mtext entity.
-This value will always be equal to or less than the value of group code 41  | 
+This value will always be equal to or less than the value of group code 41 | 
 | `XYZ` | [InsertPoint](ACadSharp.Entities.MText.InsertPoint) | A 3D WCS coordinate representing the insertion or origin point. | 
 | `Boolean` | [IsAnnotative](ACadSharp.Entities.MText.IsAnnotative) |  | 
 | `Double` | [LineSpacing](ACadSharp.Entities.MText.LineSpacing) | Mtext line spacing factor. | 
