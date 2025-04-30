@@ -24,5 +24,6 @@ public abstractclass NonGraphicalObject
 
 | Returns | Name | Summary | 
 | :-: | :- | :- | 
+| `CadObject` | [Clone](ACadSharp.Objects.NonGraphicalObject.Clone) |  | 
 | `String` | [ToString](ACadSharp.Objects.NonGraphicalObject.ToString) |  | 
 

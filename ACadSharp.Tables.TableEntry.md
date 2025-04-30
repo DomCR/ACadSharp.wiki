@@ -25,5 +25,6 @@ public abstractclass TableEntry
 
 | Returns | Name | Summary | 
 | :-: | :- | :- | 
+| `CadObject` | [Clone](ACadSharp.Tables.TableEntry.Clone) |  | 
 | `String` | [ToString](ACadSharp.Tables.TableEntry.ToString) |  | 
 

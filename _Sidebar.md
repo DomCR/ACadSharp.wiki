@@ -4,6 +4,7 @@
 - [ACadSharp.Classes](ACadSharp.Classes)
 - [ACadSharp.Entities](ACadSharp.Entities)
 - [ACadSharp.Exceptions](ACadSharp.Exceptions)
+- [ACadSharp.Extensions](ACadSharp.Extensions)
 - [ACadSharp.Header](ACadSharp.Header)
 - [ACadSharp.IO](ACadSharp.IO)
 - [ACadSharp.IO.DWG](ACadSharp.IO.DWG)
