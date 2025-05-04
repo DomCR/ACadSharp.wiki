@@ -1,6 +1,6 @@
 # Polar(System.Double, System.Double) Method
 
-Obtains the polar point of another point. 
+Obtains the polar point of another point.
 
 ## Definition
 

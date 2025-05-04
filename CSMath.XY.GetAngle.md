@@ -1,6 +1,6 @@
 # GetAngle Method
 
-Get the angle
+Get the angle formed by the components of this vector.
 
 ## Definition
 
