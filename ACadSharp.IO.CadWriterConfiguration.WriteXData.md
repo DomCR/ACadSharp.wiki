@@ -1,6 +1,6 @@
 # WriteXData Property
 
-Will not ignore the <see cref="T:ACadSharp.XData.ExtendedData" /> collection in the <see cref="T:ACadSharp.CadObject" />.
+The writer will not ignore the <see cref="T:ACadSharp.XData.ExtendedData" /> collection in the <see cref="T:ACadSharp.CadObject" />.
 
 ## Definition
 

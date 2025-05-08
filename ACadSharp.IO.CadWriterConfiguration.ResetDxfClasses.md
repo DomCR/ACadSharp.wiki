@@ -20,3 +20,7 @@ public Boolean ResetDxfClasses { get; set; }
 
 Boolean
 
+## Value
+
+default: true
+
