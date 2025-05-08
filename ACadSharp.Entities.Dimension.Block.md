@@ -1,6 +1,6 @@
 # Block Property
 
-Block that contains the entities that make up the dimension picture
+Block that contains the entities that make up the dimension picture.
 
 ## Definition
 

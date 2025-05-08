@@ -1,6 +1,6 @@
 # DefinitionPoint Property
 
-Definition point(in WCS)
+Definition point for the dimension line (in WCS).
 
 ## Definition
 

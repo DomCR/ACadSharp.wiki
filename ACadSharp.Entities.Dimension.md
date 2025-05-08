@@ -24,10 +24,10 @@ public abstractclass Dimension
 | Returns | Name | Summary | 
 | :-: | :- | :- | 
 | `AttachmentPointType` | [AttachmentPoint](ACadSharp.Entities.Dimension.AttachmentPoint) | Attachment point | 
-| `BlockRecord` | [Block](ACadSharp.Entities.Dimension.Block) | Block that contains the entities that make up the dimension picture | 
-| `XYZ` | [DefinitionPoint](ACadSharp.Entities.Dimension.DefinitionPoint) | Definition point(in WCS) | 
-| `DimensionType` | [Flags](ACadSharp.Entities.Dimension.Flags) | Dimension type | 
-| `Boolean` | [FlipArrow1](ACadSharp.Entities.Dimension.FlipArrow1) | Gets or sets a value indicating whether the first arrow
+| `BlockRecord` | [Block](ACadSharp.Entities.Dimension.Block) | Block that contains the entities that make up the dimension picture. | 
+| `XYZ` | [DefinitionPoint](ACadSharp.Entities.Dimension.DefinitionPoint) | Definition point for the dimension line (in WCS). | 
+| `DimensionType` | [Flags](ACadSharp.Entities.Dimension.Flags) | Dimension type. | 
+| `Boolean` | [FlipArrow1](ACadSharp.Entities.Dimension.FlipArrow1) | Gets or sets a value indicating whether the first arrow.
 is to be flipped. | 
 | `Boolean` | [FlipArrow2](ACadSharp.Entities.Dimension.FlipArrow2) | Gets or sets a value indicating whether the second arrow
 to be flipped. | 

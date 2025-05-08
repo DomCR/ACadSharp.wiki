@@ -1,6 +1,6 @@
 # Flags Property
 
-Dimension type
+Dimension type.
 
 ## Definition
 

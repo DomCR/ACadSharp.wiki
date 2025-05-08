@@ -1,6 +1,6 @@
 # FlipArrow1 Property
 
-Gets or sets a value indicating whether the first arrow
+Gets or sets a value indicating whether the first arrow.
 is to be flipped.
 
 ## Remarks
