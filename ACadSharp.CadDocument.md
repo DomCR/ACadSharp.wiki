@@ -51,4 +51,5 @@ public class CadDocument
 | `Void` | [RestoreHandles](ACadSharp.CadDocument.RestoreHandles) | Reassign all the handles in the document to avoid the variable <see cref="P:ACadSharp.Header.CadHeader.HandleSeed" /> to grow past its limit. | 
 | `Boolean` | [TryGetCadObject\<T\>(System.UInt64, T@)](ACadSharp.CadDocument.TryGetCadObject_T_(System.UInt64,_T@)) | Gets an object in the document by it's handle | 
 | `Void` | [UpdateCollections(System.Boolean)](ACadSharp.CadDocument.UpdateCollections(System.Boolean)) | Updates the collections in the document and link them to it's dictionary | 
+| `Void` | [UpdateDxfClasses(System.Boolean)](ACadSharp.CadDocument.UpdateDxfClasses(System.Boolean)) | Updates the <see cref="T:ACadSharp.Classes.DxfClass" /> in the document and their instance count. | 
 
