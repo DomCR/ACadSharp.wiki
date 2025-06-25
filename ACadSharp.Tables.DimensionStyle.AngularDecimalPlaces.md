@@ -1,4 +1,4 @@
-# AngularDimensionDecimalPlaces Property
+# AngularDecimalPlaces Property
 
 Controls the number of precision places displayed in angular dimensions
 (see DIMADEC System Variable).
@@ -11,7 +11,7 @@ Controls the number of precision places displayed in angular dimensions
 
 ```C#
 DxfCodeValueAttribute
-public Int16 AngularDimensionDecimalPlaces { get; set; }
+public Int16 AngularDecimalPlaces { get; set; }
 ```
 
 ### Property Value

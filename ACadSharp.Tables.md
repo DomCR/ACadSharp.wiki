@@ -33,5 +33,5 @@
 | [View](ACadSharp.Tables.View) | Represents a <see cref="T:ACadSharp.Tables.View" /> entry. | 
 | [ViewModeType](ACadSharp.Tables.ViewModeType) |  | 
 | [VPort](ACadSharp.Tables.VPort) | Represents a <see cref="T:ACadSharp.Tables.VPort" /> table entry | 
-| [ZeroHandling](ACadSharp.Tables.ZeroHandling) | Represents supression of zeros in displaying decimal numbers. | 
+| [ZeroHandling](ACadSharp.Tables.ZeroHandling) | Represents suppression of zeros in displaying decimal numbers. | 
 

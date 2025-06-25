@@ -34,6 +34,7 @@ to be flipped. |
 | `Double` | [HorizontalDirection](ACadSharp.Entities.Dimension.HorizontalDirection) | All dimension types have an optional 51 group code, which indicates the horizontal direction for the dimension entity.The dimension entity determines the orientation of dimension text and lines for horizontal, vertical, and rotated linear dimensions
 This group value is the negative of the angle between the OCS X axis and the UCS X axis. It is always in the XY plane of the OCS | 
 | `XYZ` | [InsertionPoint](ACadSharp.Entities.Dimension.InsertionPoint) | Insertion point for clones of a dimension-Baseline and Continue(in OCS) | 
+| `Boolean` | [IsAngular](ACadSharp.Entities.Dimension.IsAngular) | Indicates if the dimension is angular or linear. | 
 | `Boolean` | [IsTextUserDefinedLocation](ACadSharp.Entities.Dimension.IsTextUserDefinedLocation) | Indicates if the dimension text has been positioned at a user-defined location rather than at the default location | 
 | `Double` | [LineSpacingFactor](ACadSharp.Entities.Dimension.LineSpacingFactor) | Dimension text-line spacing factor | 
 | `LineSpacingStyleType` | [LineSpacingStyle](ACadSharp.Entities.Dimension.LineSpacingStyle) | Dimension text line-spacing style | 
@@ -54,4 +55,6 @@ dimension-style properties. |
 | :-: | :- | :- | 
 | `Void` | [ApplyTransform(CSMath.Transform)](ACadSharp.Entities.Dimension.ApplyTransform(CSMath.Transform)) |  | 
 | `CadObject` | [Clone](ACadSharp.Entities.Dimension.Clone) |  | 
+| `String` | [GetMeasurementText](ACadSharp.Entities.Dimension.GetMeasurementText) | Get the measurement text from the actual <see cref="P:ACadSharp.Entities.Dimension.Measurement" /> value. | 
+| `String` | [GetMeasurementText(ACadSharp.Tables.DimensionStyle)](ACadSharp.Entities.Dimension.GetMeasurementText(ACadSharp.Tables.DimensionStyle)) | Get the measurement text from the actual <see cref="P:ACadSharp.Entities.Dimension.Measurement" /> value. | 
 

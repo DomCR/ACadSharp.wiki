@@ -1,6 +1,6 @@
 # ACadSharp
 
-ACadSharp 3.0.6 Library
+ACadSharp 3.0.7 Library
 
 C# library to read/write cad files like dxf/dwg.
 
@@ -400,7 +400,7 @@ objects. |
 | [View](ACadSharp.Tables.View) | Represents a <see cref="T:ACadSharp.Tables.View" /> entry. | 
 | [ViewModeType](ACadSharp.Tables.ViewModeType) |  | 
 | [VPort](ACadSharp.Tables.VPort) | Represents a <see cref="T:ACadSharp.Tables.VPort" /> table entry | 
-| [ZeroHandling](ACadSharp.Tables.ZeroHandling) | Represents supression of zeros in displaying decimal numbers. | 
+| [ZeroHandling](ACadSharp.Tables.ZeroHandling) | Represents suppression of zeros in displaying decimal numbers. | 
 
 
 ## [ACadSharp.Tables.Collections Namespace](ACadSharp.Tables.Collections)
@@ -431,6 +431,7 @@ objects. |
 | [AngularDirection](ACadSharp.Types.Units.AngularDirection) | Represents angular direction. | 
 | [AngularUnitFormat](ACadSharp.Types.Units.AngularUnitFormat) | Angular unit format | 
 | [LinearUnitFormat](ACadSharp.Types.Units.LinearUnitFormat) | Units format for decimal numbers | 
+| [UnitStyleFormat](ACadSharp.Types.Units.UnitStyleFormat) | Represents the parameters to convert linear and angular units to its string representation. | 
 | [UnitsType](ACadSharp.Types.Units.UnitsType) |  | 
 
 

@@ -44,7 +44,7 @@ units of a dimension
 (see DIMALTTZ System Variable). | 
 | `ZeroHandling` | [AlternateUnitZeroHandling](ACadSharp.Tables.DimensionStyle.AlternateUnitZeroHandling) | Controls the suppression of zeros for alternate unit dimension values
 (see DIMALTZ System Variable). | 
-| `Int16` | [AngularDimensionDecimalPlaces](ACadSharp.Tables.DimensionStyle.AngularDimensionDecimalPlaces) | Controls the number of precision places displayed in angular dimensions
+| `Int16` | [AngularDecimalPlaces](ACadSharp.Tables.DimensionStyle.AngularDecimalPlaces) | Controls the number of precision places displayed in angular dimensions
 (see DIMADEC System Variable). | 
 | `AngularUnitFormat` | [AngularUnit](ACadSharp.Tables.DimensionStyle.AngularUnit) | Gets or sets the units format for angular dimensions
 (see DIMAUNIT System Variable). | 
@@ -133,6 +133,7 @@ toward the dimension origin
 (see DIMTP System Variable). | 
 | `String` | [PostFix](ACadSharp.Tables.DimensionStyle.PostFix) | Specifies a text prefix or suffix (or both) to the dimension measurement
 (see DIMPOST System Variable). | 
+| `String` | [Prefix](ACadSharp.Tables.DimensionStyle.Prefix) | Gets or sets the prefix based on the <see cref="P:ACadSharp.Tables.DimensionStyle.PostFix" /> value. | 
 | `Double` | [Rounding](ACadSharp.Tables.DimensionStyle.Rounding) | Rounds all dimensioning distances to the specified value
 (see DIMRND System Variable). | 
 | `Double` | [ScaleFactor](ACadSharp.Tables.DimensionStyle.ScaleFactor) | Gets or sets the overall scale factor applied to dimensioning variables that specify
@@ -143,6 +144,7 @@ sizes, distances, or offsets
 | `TextStyle` | [Style](ACadSharp.Tables.DimensionStyle.Style) | Specifies the text style of the dimension
 (see DIMTXSTY System Variable). | 
 | `String` | [SubclassMarker](ACadSharp.Tables.DimensionStyle.SubclassMarker) |  | 
+| `String` | [Suffix](ACadSharp.Tables.DimensionStyle.Suffix) | Gets or sets the suffix based on the <see cref="P:ACadSharp.Tables.DimensionStyle.PostFix" /> value. | 
 | `Boolean` | [SuppressFirstDimensionLine](ACadSharp.Tables.DimensionStyle.SuppressFirstDimensionLine) | Controls suppression of the first dimension line and arrowhead
 (see DIMSD1 System Variable). | 
 | `Boolean` | [SuppressFirstExtensionLine](ACadSharp.Tables.DimensionStyle.SuppressFirstExtensionLine) | Suppresses display of the first extension line
@@ -201,5 +203,8 @@ to the dimension text height, as set by <see cref="P:ACadSharp.Tables.DimensionS
 
 | Returns | Name | Summary | 
 | :-: | :- | :- | 
+| `Double` | [ApplyRounding(System.Double, System.Boolean)](ACadSharp.Tables.DimensionStyle.ApplyRounding(System.Double,_System.Boolean)) | Apply the rounding of the style to the value. | 
 | `CadObject` | [Clone](ACadSharp.Tables.DimensionStyle.Clone) |  | 
+| `UnitStyleFormat` | [GetAlternateUnitStyleFormat](ACadSharp.Tables.DimensionStyle.GetAlternateUnitStyleFormat) | Get the alternate unit style format for this dimension style. | 
+| `UnitStyleFormat` | [GetUnitStyleFormat](ACadSharp.Tables.DimensionStyle.GetUnitStyleFormat) | Get the unit style format for this dimension style. | 
 
