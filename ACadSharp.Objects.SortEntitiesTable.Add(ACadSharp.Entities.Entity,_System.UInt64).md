@@ -1,4 +1,4 @@
-# AddEntity(ACadSharp.Entities.Entity, System.Nullable{System.UInt64}) Method
+# Add(ACadSharp.Entities.Entity, System.UInt64) Method
 
 Sorter attached to an entity.
 
@@ -9,7 +9,7 @@ Sorter attached to an entity.
 **C#**
 
 ```C#
-public Void AddEntity(ACadSharp.Entities.Entity, System.Nullable{System.UInt64})
+public Void Add(ACadSharp.Entities.Entity, System.UInt64)
 ```
 
 ### Return Value

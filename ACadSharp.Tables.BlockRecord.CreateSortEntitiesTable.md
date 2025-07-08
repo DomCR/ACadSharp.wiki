@@ -1,6 +1,6 @@
 # CreateSortEntitiesTable Method
 
-            
+Create an entity sorter table for this block.
 
 ## Definition
 

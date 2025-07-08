@@ -48,7 +48,8 @@ public class BlockRecord
 | :-: | :- | :- | 
 | `Void` | [ApplyTransform(CSMath.Transform)](ACadSharp.Tables.BlockRecord.ApplyTransform(CSMath.Transform)) |  | 
 | `CadObject` | [Clone](ACadSharp.Tables.BlockRecord.Clone) |  | 
-| `SortEntitiesTable` | [CreateSortEntitiesTable](ACadSharp.Tables.BlockRecord.CreateSortEntitiesTable) |              | 
+| `SortEntitiesTable` | [CreateSortEntitiesTable](ACadSharp.Tables.BlockRecord.CreateSortEntitiesTable) | Create an entity sorter table for this block. | 
 | `BoundingBox` | [GetBoundingBox](ACadSharp.Tables.BlockRecord.GetBoundingBox) | Get the bounding box for all the entities in the block. | 
 | `BoundingBox` | [GetBoundingBox(System.Boolean)](ACadSharp.Tables.BlockRecord.GetBoundingBox(System.Boolean)) | Get the bounding box for all the entities in the block. | 
+| `IEnumerable<Entity>` | [GetSortedEntities](ACadSharp.Tables.BlockRecord.GetSortedEntities) | Get the entities in this block record sorted by it's handle and the sorter assigned if is present. | 
 
