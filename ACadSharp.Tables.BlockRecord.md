@@ -31,6 +31,8 @@ public class BlockRecord
 | `EvaluationGraph` | [EvaluationGraph](ACadSharp.Tables.BlockRecord.EvaluationGraph) | Gets the evaluation graph for this block if it has dynamic properties attached to it. | 
 | `BlockTypeFlags` | [Flags](ACadSharp.Tables.BlockRecord.Flags) |  | 
 | `Boolean` | [HasAttributes](ACadSharp.Tables.BlockRecord.HasAttributes) | Flag indicating if the Block has Attributes attached | 
+| `Boolean` | [IsAnonymous](ACadSharp.Tables.BlockRecord.IsAnonymous) | Blocks with the anonymous flag set are managed by this library or the editing software,
+this may affect the entities or the block properties. | 
 | `Boolean` | [IsDynamic](ACadSharp.Tables.BlockRecord.IsDynamic) | Active flag if it has an <see cref="T:ACadSharp.Objects.Evaluations.EvaluationGraph" /> attached to it with dynamic expressions. | 
 | `Boolean` | [IsExplodable](ACadSharp.Tables.BlockRecord.IsExplodable) | Specifies whether the block can be exploded. | 
 | `Layout` | [Layout](ACadSharp.Tables.BlockRecord.Layout) | Associated Layout. | 

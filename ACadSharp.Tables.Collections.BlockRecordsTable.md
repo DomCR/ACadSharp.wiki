@@ -20,3 +20,9 @@ public class BlockRecordsTable
 | `String` | [ObjectName](ACadSharp.Tables.Collections.BlockRecordsTable.ObjectName) |  | 
 | `ObjectType` | [ObjectType](ACadSharp.Tables.Collections.BlockRecordsTable.ObjectType) |  | 
 
+## Methods
+
+| Returns | Name | Summary | 
+| :-: | :- | :- | 
+| `Void` | [Add(ACadSharp.Tables.BlockRecord)](ACadSharp.Tables.Collections.BlockRecordsTable.Add(ACadSharp.Tables.BlockRecord)) |  | 
+
