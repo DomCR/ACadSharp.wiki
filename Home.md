@@ -1,6 +1,6 @@
 # ACadSharp
 
-ACadSharp 3.1.4 Library
+ACadSharp 3.1.5 Library
 
 C# library to read/write cad files like dxf/dwg.
 
@@ -19,7 +19,7 @@ C# library to read/write cad files like dxf/dwg.
 | [CadSummaryInfo](ACadSharp.CadSummaryInfo) |  | 
 | [CadSystemVariable](ACadSharp.CadSystemVariable) |  | 
 | [CollectionChangedEventArgs](ACadSharp.CollectionChangedEventArgs) |  | 
-| [Color](ACadSharp.Color) |  | 
+| [Color](ACadSharp.Color) | Represents an ACI color that also supports true color. | 
 | [DwgPreview](ACadSharp.DwgPreview) | Stores the thumbnail information to generate the preview for a CadDocument. | 
 | [DwgReferenceType](ACadSharp.DwgReferenceType) |  | 
 | [DxfClassMap](ACadSharp.DxfClassMap) |  | 

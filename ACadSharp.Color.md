@@ -1,6 +1,6 @@
 # Color Class
 
-
+Represents an ACI color that also supports true color.
 
 ## Definition
 

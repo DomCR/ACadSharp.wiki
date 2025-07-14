@@ -11,7 +11,7 @@
 | [CadSummaryInfo](ACadSharp.CadSummaryInfo) |  | 
 | [CadSystemVariable](ACadSharp.CadSystemVariable) |  | 
 | [CollectionChangedEventArgs](ACadSharp.CollectionChangedEventArgs) |  | 
-| [Color](ACadSharp.Color) |  | 
+| [Color](ACadSharp.Color) | Represents an ACI color that also supports true color. | 
 | [DwgPreview](ACadSharp.DwgPreview) | Stores the thumbnail information to generate the preview for a CadDocument. | 
 | [DwgReferenceType](ACadSharp.DwgReferenceType) |  | 
 | [DxfClassMap](ACadSharp.DxfClassMap) |  | 
