@@ -1,6 +1,6 @@
 # AttachmentPoint Property
 
-Attachment point
+Attachment point.
 
 ## Definition
 

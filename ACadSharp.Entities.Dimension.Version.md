@@ -1,6 +1,6 @@
 # Version Property
 
-Version number
+Version number.
 
 ## Definition
 

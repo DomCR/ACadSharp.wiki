@@ -26,11 +26,12 @@ public class DimensionAligned
 | `Double` | [ExtLineRotation](ACadSharp.Entities.DimensionAligned.ExtLineRotation) | Linear dimension types with an oblique angle have an optional group code 52.
 When added to the rotation angle of the linear dimension(group code 50),
 it gives the angle of the extension lines | 
-| `XYZ` | [FirstPoint](ACadSharp.Entities.DimensionAligned.FirstPoint) | Insertion point for clones of a dimension—Baseline and Continue (in OCS) | 
+| `XYZ` | [FirstPoint](ACadSharp.Entities.DimensionAligned.FirstPoint) | Insertion point for clones of a dimension—Baseline and Continue (in OCS). | 
 | `Double` | [Measurement](ACadSharp.Entities.DimensionAligned.Measurement) |  | 
 | `String` | [ObjectName](ACadSharp.Entities.DimensionAligned.ObjectName) |  | 
 | `ObjectType` | [ObjectType](ACadSharp.Entities.DimensionAligned.ObjectType) |  | 
-| `XYZ` | [SecondPoint](ACadSharp.Entities.DimensionAligned.SecondPoint) | Definition point for linear and angular dimensions(in WCS) | 
+| `Double` | [Offset](ACadSharp.Entities.DimensionAligned.Offset) | Definition point offset relative to the <see cref="P:ACadSharp.Entities.DimensionAligned.SecondPoint" />. | 
+| `XYZ` | [SecondPoint](ACadSharp.Entities.DimensionAligned.SecondPoint) | Definition point for linear and angular dimensions(in WCS). | 
 | `String` | [SubclassMarker](ACadSharp.Entities.DimensionAligned.SubclassMarker) |  | 
 
 ## Methods

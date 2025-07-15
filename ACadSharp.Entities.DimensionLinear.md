@@ -26,6 +26,7 @@ public class DimensionLinear
 | `Double` | [Measurement](ACadSharp.Entities.DimensionLinear.Measurement) |  | 
 | `String` | [ObjectName](ACadSharp.Entities.DimensionLinear.ObjectName) |  | 
 | `ObjectType` | [ObjectType](ACadSharp.Entities.DimensionLinear.ObjectType) |  | 
+| `Double` | [Offset](ACadSharp.Entities.DimensionLinear.Offset) |  | 
 | `Double` | [Rotation](ACadSharp.Entities.DimensionLinear.Rotation) | Angle of rotated, horizontal, or vertical dimensions. | 
 | `String` | [SubclassMarker](ACadSharp.Entities.DimensionLinear.SubclassMarker) |  | 
 

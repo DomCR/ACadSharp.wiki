@@ -1,6 +1,10 @@
 # AngleVertex Property
 
-Definition point for diameter, radius, and angular dimensions (in WCS)
+Definition point for diameter, radius, and angular dimensions (in WCS).
+
+## Remarks
+
+It has the same value as the center of the arc.
 
 ## Definition
 

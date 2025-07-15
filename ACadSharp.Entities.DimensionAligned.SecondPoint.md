@@ -1,6 +1,6 @@
 # SecondPoint Property
 
-Definition point for linear and angular dimensions(in WCS)
+Definition point for linear and angular dimensions(in WCS).
 
 ## Definition
 

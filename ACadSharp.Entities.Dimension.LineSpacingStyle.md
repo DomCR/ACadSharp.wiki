@@ -1,6 +1,6 @@
 # LineSpacingStyle Property
 
-Dimension text line-spacing style
+Dimension text line-spacing style.
 
 ## Definition
 

@@ -1,6 +1,6 @@
 # LineSpacingFactor Property
 
-Dimension text-line spacing factor
+Dimension text-line spacing factor.
 
 ## Remarks
 

@@ -1,6 +1,6 @@
 # TextMiddlePoint Property
 
-Middle point of dimension text(in OCS)
+Middle point of dimension text(in OCS).
 
 ## Definition
 

@@ -1,4 +1,4 @@
-# FindIntersection(CSMath.Geometry.Line2D) Method
+# FindIntersection(CSMath.Geometry.ILine{CSMath.XY}) Method
 
 
 
@@ -9,7 +9,7 @@
 **C#**
 
 ```C#
-public XY FindIntersection(CSMath.Geometry.Line2D)
+public XY FindIntersection(CSMath.Geometry.ILine{CSMath.XY})
 ```
 
 ### Return Value

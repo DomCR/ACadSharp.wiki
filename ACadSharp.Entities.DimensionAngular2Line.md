@@ -24,11 +24,13 @@ public class DimensionAngular2Line
 | Returns | Name | Summary | 
 | :-: | :- | :- | 
 | `XYZ` | [AngleVertex](ACadSharp.Entities.DimensionAngular2Line.AngleVertex) | Definition point for diameter, radius, and angular dimensions (in WCS). | 
+| `XYZ` | [Center](ACadSharp.Entities.DimensionAngular2Line.Center) | Gets the center point of the measured arc. | 
 | `XYZ` | [DimensionArc](ACadSharp.Entities.DimensionAngular2Line.DimensionArc) | Point defining dimension arc for angular dimensions (in OCS). | 
 | `XYZ` | [FirstPoint](ACadSharp.Entities.DimensionAngular2Line.FirstPoint) | Definition point for linear and angular dimensions (in WCS). | 
 | `Double` | [Measurement](ACadSharp.Entities.DimensionAngular2Line.Measurement) |  | 
 | `String` | [ObjectName](ACadSharp.Entities.DimensionAngular2Line.ObjectName) |  | 
 | `ObjectType` | [ObjectType](ACadSharp.Entities.DimensionAngular2Line.ObjectType) |  | 
+| `Double` | [Offset](ACadSharp.Entities.DimensionAngular2Line.Offset) | Definition point offset relative to the <see cref="P:ACadSharp.Entities.DimensionAngular2Line.Center" />. | 
 | `XYZ` | [SecondPoint](ACadSharp.Entities.DimensionAngular2Line.SecondPoint) | Definition point for linear and angular dimensions (in WCS). | 
 | `String` | [SubclassMarker](ACadSharp.Entities.DimensionAngular2Line.SubclassMarker) |  | 
 

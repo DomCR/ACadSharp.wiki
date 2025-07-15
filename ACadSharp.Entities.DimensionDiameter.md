@@ -24,6 +24,7 @@ public class DimensionDiameter
 | Returns | Name | Summary | 
 | :-: | :- | :- | 
 | `XYZ` | [AngleVertex](ACadSharp.Entities.DimensionDiameter.AngleVertex) | Definition point for diameter, radius, and angular dimensions(in WCS). | 
+| `XYZ` | [Center](ACadSharp.Entities.DimensionDiameter.Center) | Gets the center point of the measured arc. | 
 | `Double` | [LeaderLength](ACadSharp.Entities.DimensionDiameter.LeaderLength) | Leader length for radius and diameter dimensions. | 
 | `Double` | [Measurement](ACadSharp.Entities.DimensionDiameter.Measurement) |  | 
 | `String` | [ObjectName](ACadSharp.Entities.DimensionDiameter.ObjectName) |  | 

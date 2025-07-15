@@ -1,6 +1,6 @@
 # TextRotation Property
 
-rotation angle of the dimension text away from its default orientation (the direction of the dimension line)
+Rotation angle of the dimension text away from its default orientation (the direction of the dimension line).
 
 ## Remarks
 

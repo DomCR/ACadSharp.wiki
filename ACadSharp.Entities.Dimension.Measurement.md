@@ -1,6 +1,6 @@
 # Measurement Property
 
-Actual measurement
+Actual measurement.
 
 ## Definition
 

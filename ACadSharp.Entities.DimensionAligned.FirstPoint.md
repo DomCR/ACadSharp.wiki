@@ -1,6 +1,6 @@
 # FirstPoint Property
 
-Insertion point for clones of a dimension—Baseline and Continue (in OCS)
+Insertion point for clones of a dimension—Baseline and Continue (in OCS).
 
 ## Definition
 

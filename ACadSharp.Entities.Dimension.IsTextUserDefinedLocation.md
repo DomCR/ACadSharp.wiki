@@ -1,6 +1,6 @@
 # IsTextUserDefinedLocation Property
 
-Indicates if the dimension text has been positioned at a user-defined location rather than at the default location
+Indicates if the dimension text has been positioned at a user-defined location rather than at the default location.
 
 ## Definition
 

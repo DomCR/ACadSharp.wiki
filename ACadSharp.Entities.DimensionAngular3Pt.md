@@ -23,8 +23,8 @@ public class DimensionAngular3Pt
 
 | Returns | Name | Summary | 
 | :-: | :- | :- | 
-| `XYZ` | [AngleVertex](ACadSharp.Entities.DimensionAngular3Pt.AngleVertex) | Definition point for diameter, radius, and angular dimensions (in WCS) | 
-| `XYZ` | [FirstPoint](ACadSharp.Entities.DimensionAngular3Pt.FirstPoint) | Definition point for linear and angular dimensions (in WCS) | 
+| `XYZ` | [AngleVertex](ACadSharp.Entities.DimensionAngular3Pt.AngleVertex) | Definition point for diameter, radius, and angular dimensions (in WCS). | 
+| `XYZ` | [FirstPoint](ACadSharp.Entities.DimensionAngular3Pt.FirstPoint) | Definition point for linear and angular dimensions (in WCS). | 
 | `Double` | [Measurement](ACadSharp.Entities.DimensionAngular3Pt.Measurement) |  | 
 | `String` | [ObjectName](ACadSharp.Entities.DimensionAngular3Pt.ObjectName) |  | 
 | `ObjectType` | [ObjectType](ACadSharp.Entities.DimensionAngular3Pt.ObjectType) |  | 

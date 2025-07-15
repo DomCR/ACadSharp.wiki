@@ -26,5 +26,5 @@ public sealedstruct Line2D
 | Returns | Name | Summary | 
 | :-: | :- | :- | 
 | `Boolean` | [Equals(CSMath.Geometry.Line2D)](CSMath.Geometry.Line2D.Equals(CSMath.Geometry.Line2D)) |  | 
-| `XY` | [FindIntersection(CSMath.Geometry.Line2D)](CSMath.Geometry.Line2D.FindIntersection(CSMath.Geometry.Line2D)) |  | 
+| `XY` | [FindIntersection(CSMath.Geometry.ILine{CSMath.XY})](CSMath.Geometry.Line2D.FindIntersection(CSMath.Geometry.ILine{CSMath.XY})) |  | 
 
