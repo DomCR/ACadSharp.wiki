@@ -1,6 +1,6 @@
 # PdfUnderlayDefinition Class
 
-Represents a <see cref="T:ACadSharp.Objects.PdfUnderlayDefinition" /> object
+Represents a <see cref="T:ACadSharp.Objects.PdfUnderlayDefinition" /> object.
 
 ## Remarks
 

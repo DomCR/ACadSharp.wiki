@@ -33,6 +33,7 @@ public class CadDocument
 | `MLineStyleCollection` | [MLineStyles](ACadSharp.CadDocument.MLineStyles) | The collection of all Multi line styles in the drawing. | 
 | `BlockRecord` | [ModelSpace](ACadSharp.CadDocument.ModelSpace) | Model space block record containing the drawing | 
 | `BlockRecord` | [PaperSpace](ACadSharp.CadDocument.PaperSpace) | Default paper space of the model | 
+| `PdfDefinitionCollection` | [PdfDefinitions](ACadSharp.CadDocument.PdfDefinitions) | The collection of all images in the drawing. | 
 | `CadDictionary` | [RootDictionary](ACadSharp.CadDocument.RootDictionary) | Root dictionary of the document. | 
 | `ScaleCollection` | [Scales](ACadSharp.CadDocument.Scales) | The collection of all scales in the drawing. | 
 | `CadSummaryInfo` | [SummaryInfo](ACadSharp.CadDocument.SummaryInfo) | Accesses drawing properties such as the Title, Subject, Author, and Keywords properties. | 

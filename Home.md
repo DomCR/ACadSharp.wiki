@@ -1,6 +1,6 @@
 # ACadSharp
 
-ACadSharp 3.1.7 Library
+ACadSharp 3.1.8 Library
 
 C# library to read/write cad files like dxf/dwg.
 
@@ -181,7 +181,7 @@ relative to the landing point. |
 | [TextVerticalAlignmentType](ACadSharp.Entities.TextVerticalAlignmentType) | Text vertical justification. | 
 | [Tolerance](ACadSharp.Entities.Tolerance) | Represents a <see cref="T:ACadSharp.Entities.Tolerance" /> entity. | 
 | [UnderlayDisplayFlags](ACadSharp.Entities.UnderlayDisplayFlags) | Underlay display options. | 
-| [UnderlayEntity](ACadSharp.Entities.UnderlayEntity) | Common base class for all underlay entities, like <see cref="T:ACadSharp.Entities.PdfUnderlay" />. | 
+| [UnderlayEntity\<T\>](ACadSharp.Entities.UnderlayEntity_T_) | Common base class for all underlay entities, like <see cref="T:ACadSharp.Entities.PdfUnderlay" />. | 
 | [UnknownEntity](ACadSharp.Entities.UnknownEntity) | Class that holds the basic information for an unknown <see cref="T:ACadSharp.Entities.Entity" />. | 
 | [Vertex](ACadSharp.Entities.Vertex) | Represents a base type for Vertex entities | 
 | [Vertex2D](ACadSharp.Entities.Vertex2D) | Represents a <see cref="T:ACadSharp.Entities.Vertex2D" /> entity | 
@@ -293,6 +293,7 @@ relative to the landing point. |
 | [Group](ACadSharp.Objects.Group) | Represents a <see cref="T:ACadSharp.Objects.Group" /> object. | 
 | [ImageDefinition](ACadSharp.Objects.ImageDefinition) | Represents a <see cref="T:ACadSharp.Objects.ImageDefinition" /> object. | 
 | [ImageDefinitionReactor](ACadSharp.Objects.ImageDefinitionReactor) | Represents a <see cref="T:ACadSharp.Objects.ImageDefinitionReactor" /> object. | 
+| [ImageDisplayQuality](ACadSharp.Objects.ImageDisplayQuality) | Image display quality (screen only). | 
 | [Layout](ACadSharp.Objects.Layout) | Represents a <see cref="T:ACadSharp.Objects.Layout" /> object. | 
 | [LayoutFlags](ACadSharp.Objects.LayoutFlags) | Layout flags | 
 | [LeaderContentType](ACadSharp.Objects.LeaderContentType) |  | 
@@ -310,12 +311,13 @@ object, that are embedded into the MultiLeader entity. |
 | [MultiLeaderStyle](ACadSharp.Objects.MultiLeaderStyle) | Represents a <see cref="T:ACadSharp.Objects.MultiLeaderStyle" /> object. | 
 | [NonGraphicalObject](ACadSharp.Objects.NonGraphicalObject) | The standard class for a basic CAD non-graphical object. | 
 | [PaperMargin](ACadSharp.Objects.PaperMargin) | Represents the unprintable margins of a paper.  | 
-| [PdfUnderlayDefinition](ACadSharp.Objects.PdfUnderlayDefinition) | Represents a <see cref="T:ACadSharp.Objects.PdfUnderlayDefinition" /> object | 
+| [PdfUnderlayDefinition](ACadSharp.Objects.PdfUnderlayDefinition) | Represents a <see cref="T:ACadSharp.Objects.PdfUnderlayDefinition" /> object. | 
 | [PlotFlags](ACadSharp.Objects.PlotFlags) | Defines the plot settings flag. | 
 | [PlotPaperUnits](ACadSharp.Objects.PlotPaperUnits) | Plot paper units | 
 | [PlotRotation](ACadSharp.Objects.PlotRotation) | Plot rotation | 
 | [PlotSettings](ACadSharp.Objects.PlotSettings) | Represents a <see cref="T:ACadSharp.Objects.PlotSettings" /> object | 
 | [PlotType](ACadSharp.Objects.PlotType) | Defines the portion of paper space to output to the media | 
+| [RasterVariables](ACadSharp.Objects.RasterVariables) | Represents a <see cref="T:ACadSharp.Objects.RasterVariables" /> object. | 
 | [ResolutionUnit](ACadSharp.Objects.ResolutionUnit) | Resolution units for images. | 
 | [Scale](ACadSharp.Objects.Scale) | Represents a <see cref="T:ACadSharp.Objects.Scale" /> object | 
 | [ScaledType](ACadSharp.Objects.ScaledType) |  | 
@@ -344,6 +346,7 @@ object, that are embedded into the MultiLeader entity. |
 | [MLeaderStyleCollection](ACadSharp.Objects.Collections.MLeaderStyleCollection) |  | 
 | [MLineStyleCollection](ACadSharp.Objects.Collections.MLineStyleCollection) |  | 
 | [ObjectDictionaryCollection\<T\>](ACadSharp.Objects.Collections.ObjectDictionaryCollection_T_) | Object collection linked to a dictionary | 
+| [PdfDefinitionCollection](ACadSharp.Objects.Collections.PdfDefinitionCollection) |  | 
 | [ScaleCollection](ACadSharp.Objects.Collections.ScaleCollection) |  | 
 
 
@@ -438,6 +441,7 @@ objects. |
 | :- | :- | 
 | [AngularDirection](ACadSharp.Types.Units.AngularDirection) | Represents angular direction. | 
 | [AngularUnitFormat](ACadSharp.Types.Units.AngularUnitFormat) | Angular unit format | 
+| [ImageUnits](ACadSharp.Types.Units.ImageUnits) | AutoCAD units for inserting images. | 
 | [LinearUnitFormat](ACadSharp.Types.Units.LinearUnitFormat) | Units format for decimal numbers | 
 | [UnitStyleFormat](ACadSharp.Types.Units.UnitStyleFormat) | Represents the parameters to convert linear and angular units to its string representation. | 
 | [UnitsType](ACadSharp.Types.Units.UnitsType) |  | 

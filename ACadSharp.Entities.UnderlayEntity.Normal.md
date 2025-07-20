@@ -4,7 +4,7 @@ Specifies the three-dimensional normal unit vector for the object.
 
 ## Definition
 
-**Namespace:** [ACadSharp.Entities.UnderlayEntity](ACadSharp.Entities.UnderlayEntity)
+**Namespace:** [ACadSharp.Entities.UnderlayEntity\<T\>](ACadSharp.Entities.UnderlayEntity_T_)
 
 **C#**
 

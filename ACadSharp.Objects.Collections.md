@@ -11,5 +11,6 @@
 | [MLeaderStyleCollection](ACadSharp.Objects.Collections.MLeaderStyleCollection) |  | 
 | [MLineStyleCollection](ACadSharp.Objects.Collections.MLineStyleCollection) |  | 
 | [ObjectDictionaryCollection\<T\>](ACadSharp.Objects.Collections.ObjectDictionaryCollection_T_) | Object collection linked to a dictionary | 
+| [PdfDefinitionCollection](ACadSharp.Objects.Collections.PdfDefinitionCollection) |  | 
 | [ScaleCollection](ACadSharp.Objects.Collections.ScaleCollection) |  | 
 

@@ -88,7 +88,7 @@
 | [TextVerticalAlignmentType](ACadSharp.Entities.TextVerticalAlignmentType) | Text vertical justification. | 
 | [Tolerance](ACadSharp.Entities.Tolerance) | Represents a <see cref="T:ACadSharp.Entities.Tolerance" /> entity. | 
 | [UnderlayDisplayFlags](ACadSharp.Entities.UnderlayDisplayFlags) | Underlay display options. | 
-| [UnderlayEntity](ACadSharp.Entities.UnderlayEntity) | Common base class for all underlay entities, like <see cref="T:ACadSharp.Entities.PdfUnderlay" />. | 
+| [UnderlayEntity\<T\>](ACadSharp.Entities.UnderlayEntity_T_) | Common base class for all underlay entities, like <see cref="T:ACadSharp.Entities.PdfUnderlay" />. | 
 | [UnknownEntity](ACadSharp.Entities.UnknownEntity) | Class that holds the basic information for an unknown <see cref="T:ACadSharp.Entities.Entity" />. | 
 | [Vertex](ACadSharp.Entities.Vertex) | Represents a base type for Vertex entities | 
 | [Vertex2D](ACadSharp.Entities.Vertex2D) | Represents a <see cref="T:ACadSharp.Entities.Vertex2D" /> entity | 

@@ -1,19 +1,19 @@
 # Definition Property
 
-
+The AcDbUnderlayDefinition object.
 
 ## Definition
 
-**Namespace:** [ACadSharp.Entities.UnderlayEntity](ACadSharp.Entities.UnderlayEntity)
+**Namespace:** [ACadSharp.Entities.UnderlayEntity\<T\>](ACadSharp.Entities.UnderlayEntity_T_)
 
 **C#**
 
 ```C#
 DxfCodeValueAttribute
-public UnderlayDefinition Definition { get; set; }
+public T Definition { get; set; }
 ```
 
 ### Property Value
 
-UnderlayDefinition
+T
 

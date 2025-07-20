@@ -10,7 +10,7 @@ Image definition.
 
 ```C#
 DxfCodeValueAttribute
-public ImageDefinition Definition { get; set; }
+public virtualImageDefinition Definition { get; set; }
 ```
 
 ### Property Value

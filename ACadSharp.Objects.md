@@ -20,6 +20,7 @@
 | [Group](ACadSharp.Objects.Group) | Represents a <see cref="T:ACadSharp.Objects.Group" /> object. | 
 | [ImageDefinition](ACadSharp.Objects.ImageDefinition) | Represents a <see cref="T:ACadSharp.Objects.ImageDefinition" /> object. | 
 | [ImageDefinitionReactor](ACadSharp.Objects.ImageDefinitionReactor) | Represents a <see cref="T:ACadSharp.Objects.ImageDefinitionReactor" /> object. | 
+| [ImageDisplayQuality](ACadSharp.Objects.ImageDisplayQuality) | Image display quality (screen only). | 
 | [Layout](ACadSharp.Objects.Layout) | Represents a <see cref="T:ACadSharp.Objects.Layout" /> object. | 
 | [LayoutFlags](ACadSharp.Objects.LayoutFlags) | Layout flags | 
 | [LeaderContentType](ACadSharp.Objects.LeaderContentType) |  | 
@@ -37,12 +38,13 @@ object, that are embedded into the MultiLeader entity. |
 | [MultiLeaderStyle](ACadSharp.Objects.MultiLeaderStyle) | Represents a <see cref="T:ACadSharp.Objects.MultiLeaderStyle" /> object. | 
 | [NonGraphicalObject](ACadSharp.Objects.NonGraphicalObject) | The standard class for a basic CAD non-graphical object. | 
 | [PaperMargin](ACadSharp.Objects.PaperMargin) | Represents the unprintable margins of a paper.  | 
-| [PdfUnderlayDefinition](ACadSharp.Objects.PdfUnderlayDefinition) | Represents a <see cref="T:ACadSharp.Objects.PdfUnderlayDefinition" /> object | 
+| [PdfUnderlayDefinition](ACadSharp.Objects.PdfUnderlayDefinition) | Represents a <see cref="T:ACadSharp.Objects.PdfUnderlayDefinition" /> object. | 
 | [PlotFlags](ACadSharp.Objects.PlotFlags) | Defines the plot settings flag. | 
 | [PlotPaperUnits](ACadSharp.Objects.PlotPaperUnits) | Plot paper units | 
 | [PlotRotation](ACadSharp.Objects.PlotRotation) | Plot rotation | 
 | [PlotSettings](ACadSharp.Objects.PlotSettings) | Represents a <see cref="T:ACadSharp.Objects.PlotSettings" /> object | 
 | [PlotType](ACadSharp.Objects.PlotType) | Defines the portion of paper space to output to the media | 
+| [RasterVariables](ACadSharp.Objects.RasterVariables) | Represents a <see cref="T:ACadSharp.Objects.RasterVariables" /> object. | 
 | [ResolutionUnit](ACadSharp.Objects.ResolutionUnit) | Resolution units for images. | 
 | [Scale](ACadSharp.Objects.Scale) | Represents a <see cref="T:ACadSharp.Objects.Scale" /> object | 
 | [ScaledType](ACadSharp.Objects.ScaledType) |  | 

@@ -1,6 +1,6 @@
 # Contrast Property
 
-Contrast
+Contrast.
 
 ## Remarks
 
@@ -8,7 +8,7 @@ Contrast
 
 ## Definition
 
-**Namespace:** [ACadSharp.Entities.UnderlayEntity](ACadSharp.Entities.UnderlayEntity)
+**Namespace:** [ACadSharp.Entities.UnderlayEntity\<T\>](ACadSharp.Entities.UnderlayEntity_T_)
 
 **C#**
 

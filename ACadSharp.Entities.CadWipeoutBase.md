@@ -19,7 +19,7 @@ public abstractclass CadWipeoutBase
 | :-: | :- | :- | 
 | `Byte` | [Brightness](ACadSharp.Entities.CadWipeoutBase.Brightness) | Brightness | 
 | `Int32` | [ClassVersion](ACadSharp.Entities.CadWipeoutBase.ClassVersion) | Class version | 
-| `List<XY>` | [ClipBoundaryVertices](ACadSharp.Entities.CadWipeoutBase.ClipBoundaryVertices) | Clip boundary vertices | 
+| `List<XY>` | [ClipBoundaryVertices](ACadSharp.Entities.CadWipeoutBase.ClipBoundaryVertices) | Clip boundary vertices. | 
 | `ClipMode` | [ClipMode](ACadSharp.Entities.CadWipeoutBase.ClipMode) | Clipping state | 
 | `Boolean` | [ClippingState](ACadSharp.Entities.CadWipeoutBase.ClippingState) | Clipping state | 
 | `ClipType` | [ClipType](ACadSharp.Entities.CadWipeoutBase.ClipType) | Clipping boundary type | 

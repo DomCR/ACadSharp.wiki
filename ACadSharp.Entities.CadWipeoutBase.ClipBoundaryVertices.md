@@ -1,6 +1,6 @@
 # ClipBoundaryVertices Property
 
-Clip boundary vertices
+Clip boundary vertices.
 
 ## Remarks
 
