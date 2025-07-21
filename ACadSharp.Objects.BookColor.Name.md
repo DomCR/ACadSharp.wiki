@@ -1,6 +1,7 @@
 # Name Property
 
-Name identifier for this object.
+Returns the full name of the color, following the structure BookName$ColorName,
+if when set doesn't follow this structure only the name will be changed.
 
 ## Definition
 

@@ -9,7 +9,7 @@ Book name where the color is stored.
 **C#**
 
 ```C#
-public String BookName { get; }
+public String BookName { get; set; }
 ```
 
 ### Property Value

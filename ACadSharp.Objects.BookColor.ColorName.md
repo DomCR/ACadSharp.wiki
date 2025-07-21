@@ -9,7 +9,7 @@ Color name.
 **C#**
 
 ```C#
-public String ColorName { get; }
+public String ColorName { get; set; }
 ```
 
 ### Property Value
