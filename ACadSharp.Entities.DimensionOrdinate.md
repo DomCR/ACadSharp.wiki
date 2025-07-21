@@ -37,4 +37,5 @@ public class DimensionOrdinate
 | :-: | :- | :- | 
 | `Void` | [ApplyTransform(CSMath.Transform)](ACadSharp.Entities.DimensionOrdinate.ApplyTransform(CSMath.Transform)) |  | 
 | `BoundingBox` | [GetBoundingBox](ACadSharp.Entities.DimensionOrdinate.GetBoundingBox) | Gets the bounding box aligned with the axis XYZ that occupies this entity. | 
+| `Void` | [UpdateBlock](ACadSharp.Entities.DimensionOrdinate.UpdateBlock) |  | 
 

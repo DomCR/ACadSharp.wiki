@@ -40,4 +40,5 @@ it gives the angle of the extension lines |
 | :-: | :- | :- | 
 | `Void` | [ApplyTransform(CSMath.Transform)](ACadSharp.Entities.DimensionAligned.ApplyTransform(CSMath.Transform)) |  | 
 | `BoundingBox` | [GetBoundingBox](ACadSharp.Entities.DimensionAligned.GetBoundingBox) | Gets the bounding box aligned with the axis XYZ that occupies this entity. | 
+| `Void` | [UpdateBlock](ACadSharp.Entities.DimensionAligned.UpdateBlock) |  | 
 

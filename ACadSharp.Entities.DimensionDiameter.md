@@ -37,4 +37,5 @@ public class DimensionDiameter
 | :-: | :- | :- | 
 | `Void` | [ApplyTransform(CSMath.Transform)](ACadSharp.Entities.DimensionDiameter.ApplyTransform(CSMath.Transform)) |  | 
 | `BoundingBox` | [GetBoundingBox](ACadSharp.Entities.DimensionDiameter.GetBoundingBox) | Gets the bounding box aligned with the axis XYZ that occupies this entity. | 
+| `Void` | [UpdateBlock](ACadSharp.Entities.DimensionDiameter.UpdateBlock) |  | 
 

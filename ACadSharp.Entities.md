@@ -27,7 +27,7 @@
 | [DimensionLinear](ACadSharp.Entities.DimensionLinear) | Represents a <see cref="T:ACadSharp.Entities.DimensionLinear" /> entity. | 
 | [DimensionOrdinate](ACadSharp.Entities.DimensionOrdinate) | Represents a <see cref="T:ACadSharp.Entities.DimensionOrdinate" /> entity. | 
 | [DimensionRadius](ACadSharp.Entities.DimensionRadius) | Represents a <see cref="T:ACadSharp.Entities.DimensionRadius" /> entity. | 
-| [DimensionType](ACadSharp.Entities.DimensionType) | Dimension type | 
+| [DimensionType](ACadSharp.Entities.DimensionType) | Dimension type flags. | 
 | [DrawingDirectionType](ACadSharp.Entities.DrawingDirectionType) | Multiline text drawing direction. | 
 | [Ellipse](ACadSharp.Entities.Ellipse) | Represents a <see cref="T:ACadSharp.Entities.Ellipse" /> entity. | 
 | [Entity](ACadSharp.Entities.Entity) | The standard class for a basic CAD entity or a graphical object. | 

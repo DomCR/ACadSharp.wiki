@@ -1,6 +1,6 @@
 # DimensionType Class
 
-Dimension type
+Dimension type flags.
 
 ## Definition
 

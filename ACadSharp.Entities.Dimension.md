@@ -57,4 +57,5 @@ dimension-style properties. |
 | `CadObject` | [Clone](ACadSharp.Entities.Dimension.Clone) |  | 
 | `String` | [GetMeasurementText](ACadSharp.Entities.Dimension.GetMeasurementText) | Get the measurement text from the actual <see cref="P:ACadSharp.Entities.Dimension.Measurement" /> value. | 
 | `String` | [GetMeasurementText(ACadSharp.Tables.DimensionStyle)](ACadSharp.Entities.Dimension.GetMeasurementText(ACadSharp.Tables.DimensionStyle)) | Get the measurement text from the actual <see cref="P:ACadSharp.Entities.Dimension.Measurement" /> value. | 
+| `Void` | [UpdateBlock](ACadSharp.Entities.Dimension.UpdateBlock) | Updates the block that represents this dimension. | 
 
