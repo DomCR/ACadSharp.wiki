@@ -1,6 +1,6 @@
 # PlotPaperUnits Class
 
-Plot paper units
+Plot paper units.
 
 ## Definition
 

@@ -1,6 +1,6 @@
 # PaperWidth Property
 
-Physical paper width in millimeters
+Physical paper width in millimeters.
 
 ## Definition
 

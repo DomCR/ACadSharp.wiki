@@ -1,6 +1,6 @@
 # PaperHeight Property
 
-Physical paper height in millimeters
+Physical paper height in millimeters.
 
 ## Definition
 

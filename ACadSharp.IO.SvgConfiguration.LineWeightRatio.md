@@ -1,6 +1,6 @@
 # LineWeightRatio Property
 
-The <see cref="P:ACadSharp.Entities.Entity.LineWeight" /> will be divided by this value to process the stroke-width in the svg.
+The <see cref="T:ACadSharp.LineweightType" /> will be divided by this value to process the stroke-width in the svg when the units are <see cref="F:ACadSharp.Types.Units.UnitsType.Unitless" />.
 
 ## Remarks
 

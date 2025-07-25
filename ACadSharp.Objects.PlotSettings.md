@@ -29,14 +29,14 @@ public class PlotSettings
 | `String` | [ObjectName](ACadSharp.Objects.PlotSettings.ObjectName) |  | 
 | `ObjectType` | [ObjectType](ACadSharp.Objects.PlotSettings.ObjectType) |  | 
 | `String` | [PageName](ACadSharp.Objects.PlotSettings.PageName) | Page Setup name | 
-| `Double` | [PaperHeight](ACadSharp.Objects.PlotSettings.PaperHeight) | Physical paper height in millimeters | 
+| `Double` | [PaperHeight](ACadSharp.Objects.PlotSettings.PaperHeight) | Physical paper height in millimeters. | 
 | `XY` | [PaperImageOrigin](ACadSharp.Objects.PlotSettings.PaperImageOrigin) | Paper image origin | 
 | `Double` | [PaperImageOriginX](ACadSharp.Objects.PlotSettings.PaperImageOriginX) | Paper image origin: X value | 
 | `Double` | [PaperImageOriginY](ACadSharp.Objects.PlotSettings.PaperImageOriginY) | Paper image origin: Y value | 
 | `PlotRotation` | [PaperRotation](ACadSharp.Objects.PlotSettings.PaperRotation) | Plot paper rotation. | 
 | `String` | [PaperSize](ACadSharp.Objects.PlotSettings.PaperSize) | Paper size | 
 | `PlotPaperUnits` | [PaperUnits](ACadSharp.Objects.PlotSettings.PaperUnits) | Plot paper units. | 
-| `Double` | [PaperWidth](ACadSharp.Objects.PlotSettings.PaperWidth) | Physical paper width in millimeters | 
+| `Double` | [PaperWidth](ACadSharp.Objects.PlotSettings.PaperWidth) | Physical paper width in millimeters. | 
 | `Double` | [PlotOriginX](ACadSharp.Objects.PlotSettings.PlotOriginX) | Plot origin: X value of origin offset in millimeters | 
 | `Double` | [PlotOriginY](ACadSharp.Objects.PlotSettings.PlotOriginY) | Plot origin: Y value of origin offset in millimeters | 
 | `PlotType` | [PlotType](ACadSharp.Objects.PlotSettings.PlotType) | Portion of paper space to output to the media | 

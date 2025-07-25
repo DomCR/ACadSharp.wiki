@@ -40,7 +40,7 @@ object, that are embedded into the MultiLeader entity. |
 | [PaperMargin](ACadSharp.Objects.PaperMargin) | Represents the unprintable margins of a paper.  | 
 | [PdfUnderlayDefinition](ACadSharp.Objects.PdfUnderlayDefinition) | Represents a <see cref="T:ACadSharp.Objects.PdfUnderlayDefinition" /> object. | 
 | [PlotFlags](ACadSharp.Objects.PlotFlags) | Defines the plot settings flag. | 
-| [PlotPaperUnits](ACadSharp.Objects.PlotPaperUnits) | Plot paper units | 
+| [PlotPaperUnits](ACadSharp.Objects.PlotPaperUnits) | Plot paper units. | 
 | [PlotRotation](ACadSharp.Objects.PlotRotation) | Plot rotation | 
 | [PlotSettings](ACadSharp.Objects.PlotSettings) | Represents a <see cref="T:ACadSharp.Objects.PlotSettings" /> object | 
 | [PlotType](ACadSharp.Objects.PlotType) | Defines the portion of paper space to output to the media | 
