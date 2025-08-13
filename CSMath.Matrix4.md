@@ -17,6 +17,7 @@ Matrix organization: <br />
 **C#**
 
 ```C#
+DefaultMemberAttribute
 public sealedstruct Matrix4
 ```
 
@@ -25,10 +26,10 @@ public sealedstruct Matrix4
 | Returns | Name | Summary | 
 | :-: | :- | :- | 
 | `Boolean` | [Equals(System.Object)](CSMath.Matrix4.Equals(System.Object)) |  | 
-| `List<XYZM>` | [GetCols](CSMath.Matrix4.GetCols) | Gets the matrix columns | 
+| `List<XYZM>` | [GetCols](CSMath.Matrix4.GetCols) | Gets the matrix columns. | 
 | `Double` | [GetDeterminant](CSMath.Matrix4.GetDeterminant) | Calculates the determinant of the matrix. | 
 | `Int32` | [GetHashCode](CSMath.Matrix4.GetHashCode) |  | 
-| `List<XYZM>` | [GetRows](CSMath.Matrix4.GetRows) | Gets the matrix rows | 
+| `List<XYZM>` | [GetRows](CSMath.Matrix4.GetRows) | Gets the matrix rows. | 
 | `String` | [ToString](CSMath.Matrix4.ToString) |  | 
 | `Matrix4` | [Transpose](CSMath.Matrix4.Transpose) | Transposes the rows and columns of this matrix. | 
 

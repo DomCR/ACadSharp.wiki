@@ -18,7 +18,6 @@ public sealedstruct XYZ
 | Returns | Name | Summary | 
 | :-: | :- | :- | 
 | `UInt32` | [Dimension](CSMath.XYZ.Dimension) | Get the dimension of the <see cref="T:CSMath.IVector" />. | 
-| `Double` | [Item](CSMath.XYZ.Item(System.Int32)) | Value of the coordinate at the specified index. | 
 | `Double` | [X](CSMath.XYZ.X) | Specifies the X-value of the vector component | 
 | `Double` | [Y](CSMath.XYZ.Y) | Specifies the Y-value of the vector component | 
 | `Double` | [Z](CSMath.XYZ.Z) | Specifies the Z-value of the vector component | 

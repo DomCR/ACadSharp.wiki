@@ -1,6 +1,6 @@
 # GetCols Method
 
-Gets the matrix columns
+Gets the matrix columns.
 
 ## Definition
 

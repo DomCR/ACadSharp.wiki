@@ -19,7 +19,6 @@ public abstractclass Table<T>
 | Returns | Name | Summary | 
 | :-: | :- | :- | 
 | `Int32` | [Count](ACadSharp.Tables.Collections.Table.Count) | Gets the number of entries in this table | 
-| `T` | [Item](ACadSharp.Tables.Collections.Table.Item(System.String)) |  | 
 | `String` | [ObjectName](ACadSharp.Tables.Collections.Table.ObjectName) |  | 
 | `String` | [SubclassMarker](ACadSharp.Tables.Collections.Table.SubclassMarker) |  | 
 

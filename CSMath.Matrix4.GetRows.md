@@ -1,6 +1,6 @@
 # GetRows Method
 
-Gets the matrix rows
+Gets the matrix rows.
 
 ## Definition
 

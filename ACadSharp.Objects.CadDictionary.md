@@ -28,7 +28,6 @@ public class CadDictionary
 | `UInt64[]` | [EntryHandles](ACadSharp.Objects.CadDictionary.EntryHandles) | Soft-owner ID/handle to entry object | 
 | `String[]` | [EntryNames](ACadSharp.Objects.CadDictionary.EntryNames) | Entry names | 
 | `Boolean` | [HardOwnerFlag](ACadSharp.Objects.CadDictionary.HardOwnerFlag) | indicates that elements of the dictionary are to be treated as hard-owned. | 
-| `CadObject` | [Item](ACadSharp.Objects.CadDictionary.Item(System.String)) |  | 
 | `String` | [ObjectName](ACadSharp.Objects.CadDictionary.ObjectName) |  | 
 | `ObjectType` | [ObjectType](ACadSharp.Objects.CadDictionary.ObjectType) |  | 
 | `String` | [SubclassMarker](ACadSharp.Objects.CadDictionary.SubclassMarker) |  | 

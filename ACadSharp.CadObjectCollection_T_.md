@@ -18,7 +18,6 @@ public class CadObjectCollection<T>
 | Returns | Name | Summary | 
 | :-: | :- | :- | 
 | `Int32` | [Count](ACadSharp.CadObjectCollection.Count) | Gets the number of elements that are contained in the collection. | 
-| `T` | [Item](ACadSharp.CadObjectCollection.Item(System.Int32)) |  | 
 | `CadObject` | [Owner](ACadSharp.CadObjectCollection.Owner) | Owner of the collection. | 
 
 ## Methods

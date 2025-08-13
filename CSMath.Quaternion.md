@@ -18,7 +18,6 @@ public sealedstruct Quaternion
 | Returns | Name | Summary | 
 | :-: | :- | :- | 
 | `UInt32` | [Dimension](CSMath.Quaternion.Dimension) | Get the dimension of the <see cref="T:CSMath.IVector" />. | 
-| `Double` | [Item](CSMath.Quaternion.Item(System.Int32)) | Value of the coordinate at the specified index. | 
 | `Double` | [W](CSMath.Quaternion.W) | Specifies the rotation component of the Quaternion. | 
 | `Double` | [X](CSMath.Quaternion.X) | Specifies the X-value of the vector component of the Quaternion. | 
 | `Double` | [Y](CSMath.Quaternion.Y) | Specifies the Y-value of the vector component of the Quaternion. | 

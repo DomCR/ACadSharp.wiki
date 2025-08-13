@@ -18,7 +18,6 @@ public abstractclass ObjectDictionaryCollection<T>
 | Returns | Name | Summary | 
 | :-: | :- | :- | 
 | `UInt64` | [Handle](ACadSharp.Objects.Collections.ObjectDictionaryCollection.Handle) | Unique handle for this object | 
-| `T` | [Item](ACadSharp.Objects.Collections.ObjectDictionaryCollection.Item(System.String)) |  | 
 
 ## Methods
 

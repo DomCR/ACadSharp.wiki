@@ -37,6 +37,7 @@ public class Insert
 | `Double` | [Rotation](ACadSharp.Entities.Insert.Rotation) | Specifies the rotation angle for the object. | 
 | `UInt16` | [RowCount](ACadSharp.Entities.Insert.RowCount) | Row count | 
 | `Double` | [RowSpacing](ACadSharp.Entities.Insert.RowSpacing) | Row spacing | 
+| `SpatialFilter` | [SpatialFilter](ACadSharp.Entities.Insert.SpatialFilter) | Gets or set the spatial filter entry for this <see cref="T:ACadSharp.Entities.Insert" /> entity. | 
 | `String` | [SubclassMarker](ACadSharp.Entities.Insert.SubclassMarker) |  | 
 | `Double` | [XScale](ACadSharp.Entities.Insert.XScale) | X scale factor. | 
 | `Double` | [YScale](ACadSharp.Entities.Insert.YScale) | Y scale factor. | 
