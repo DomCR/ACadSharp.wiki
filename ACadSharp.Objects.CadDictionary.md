@@ -39,6 +39,7 @@ public class CadDictionary
 | `Void` | [Add(ACadSharp.Objects.NonGraphicalObject)](ACadSharp.Objects.CadDictionary.Add(ACadSharp.Objects.NonGraphicalObject)) | Add a <see cref="T:ACadSharp.Objects.NonGraphicalObject" /> to the collection, this method triggers <see cref="E:ACadSharp.Objects.CadDictionary.OnAdd" /> | 
 | `Void` | [Add(System.String, ACadSharp.Objects.NonGraphicalObject)](ACadSharp.Objects.CadDictionary.Add(System.String,_ACadSharp.Objects.NonGraphicalObject)) | Add a <see cref="T:ACadSharp.Objects.NonGraphicalObject" /> to the collection, this method triggers <see cref="E:ACadSharp.Objects.CadDictionary.OnAdd" /> | 
 | `Void` | [Clear](ACadSharp.Objects.CadDictionary.Clear) | Removes all keys and values from the <see cref="T:ACadSharp.Objects.CadDictionary" />. | 
+| `CadObject` | [Clone](ACadSharp.Objects.CadDictionary.Clone) |  | 
 | `Boolean` | [ContainsKey(System.String)](ACadSharp.Objects.CadDictionary.ContainsKey(System.String)) | Determines whether the <see cref="T:ACadSharp.Objects.CadDictionary" /> contains the specified key. | 
 | `T` | [GetEntry\<T\>(System.String)](ACadSharp.Objects.CadDictionary.GetEntry_T_(System.String)) | Gets the value associated with the specific key | 
 | `IEnumerator<NonGraphicalObject>` | [GetEnumerator](ACadSharp.Objects.CadDictionary.GetEnumerator) |  | 
