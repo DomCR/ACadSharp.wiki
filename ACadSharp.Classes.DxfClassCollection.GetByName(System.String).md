@@ -1,6 +1,6 @@
 # GetByName(System.String) Method
 
-Gets the dxf class associated with <see cref="P:ACadSharp.Classes.DxfClass.DxfName" />
+Gets the dxf class associated with <see cref="P:ACadSharp.Classes.DxfClass.DxfName" />.
 
 ## Definition
 

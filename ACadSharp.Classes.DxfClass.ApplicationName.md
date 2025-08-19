@@ -1,6 +1,7 @@
 # ApplicationName Property
 
-Application name. Posted in Alert box when a class definition listed in this section is not currently loaded
+Application name.
+Posted in Alert box when a class definition listed in this section is not currently loaded.
 
 ## Definition
 

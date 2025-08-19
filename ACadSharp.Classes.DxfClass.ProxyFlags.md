@@ -1,6 +1,7 @@
 # ProxyFlags Property
 
-Proxy capabilities flag. Bit-coded value that indicates the capabilities of this object as a proxy
+Proxy capabilities flag.
+Bit-coded value that indicates the capabilities of this object as a proxy.
 
 ## Definition
 

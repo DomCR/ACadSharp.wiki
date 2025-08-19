@@ -70,6 +70,7 @@
 | [Polyline2D](ACadSharp.Entities.Polyline2D) | Represents a <see cref="T:ACadSharp.Entities.Polyline2D" /> entity. | 
 | [Polyline3D](ACadSharp.Entities.Polyline3D) | Represents a <see cref="T:ACadSharp.Entities.Polyline3D" /> entity. | 
 | [PolylineFlags](ACadSharp.Entities.PolylineFlags) | Defines the polyline flags. | 
+| [ProxyEntity](ACadSharp.Entities.ProxyEntity) | Represents a <see cref="T:ACadSharp.Entities.ProxyEntity" /> entity. | 
 | [RasterImage](ACadSharp.Entities.RasterImage) | Represents a <see cref="T:ACadSharp.Entities.RasterImage" /> entity. | 
 | [Ray](ACadSharp.Entities.Ray) | Represents a <see cref="T:ACadSharp.Entities.Ray" /> entity. | 
 | [Seqend](ACadSharp.Entities.Seqend) | Represents a <see cref="T:ACadSharp.Entities.Seqend" /> entity | 

@@ -29,6 +29,7 @@
 | [IHandledCadObject](ACadSharp.IHandledCadObject) | Defines a CadObject with a unique handle | 
 | [INamedCadObject](ACadSharp.INamedCadObject) | Defines a CadObject with a unique name | 
 | [IObservableCadCollection\<T\>](ACadSharp.IObservableCadCollection_T_) | Events for an observed cad collection. | 
+| [IProxy](ACadSharp.IProxy) | Represents a proxy object containing custom data. | 
 | [ISeqendCollection](ACadSharp.ISeqendCollection) |  | 
 | [LineSpacingStyle](ACadSharp.LineSpacingStyle) |  | 
 | [LineweightType](ACadSharp.LineweightType) |  | 

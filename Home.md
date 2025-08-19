@@ -1,6 +1,6 @@
 # ACadSharp
 
-ACadSharp 3.1.15 Library
+ACadSharp 3.1.16 Library
 
 C# library to read/write cad files like dxf/dwg.
 
@@ -37,6 +37,7 @@ C# library to read/write cad files like dxf/dwg.
 | [IHandledCadObject](ACadSharp.IHandledCadObject) | Defines a CadObject with a unique handle | 
 | [INamedCadObject](ACadSharp.INamedCadObject) | Defines a CadObject with a unique name | 
 | [IObservableCadCollection\<T\>](ACadSharp.IObservableCadCollection_T_) | Events for an observed cad collection. | 
+| [IProxy](ACadSharp.IProxy) | Represents a proxy object containing custom data. | 
 | [ISeqendCollection](ACadSharp.ISeqendCollection) |  | 
 | [LineSpacingStyle](ACadSharp.LineSpacingStyle) |  | 
 | [LineweightType](ACadSharp.LineweightType) |  | 
@@ -163,6 +164,7 @@ relative to the landing point. |
 | [Polyline2D](ACadSharp.Entities.Polyline2D) | Represents a <see cref="T:ACadSharp.Entities.Polyline2D" /> entity. | 
 | [Polyline3D](ACadSharp.Entities.Polyline3D) | Represents a <see cref="T:ACadSharp.Entities.Polyline3D" /> entity. | 
 | [PolylineFlags](ACadSharp.Entities.PolylineFlags) | Defines the polyline flags. | 
+| [ProxyEntity](ACadSharp.Entities.ProxyEntity) | Represents a <see cref="T:ACadSharp.Entities.ProxyEntity" /> entity. | 
 | [RasterImage](ACadSharp.Entities.RasterImage) | Represents a <see cref="T:ACadSharp.Entities.RasterImage" /> entity. | 
 | [Ray](ACadSharp.Entities.Ray) | Represents a <see cref="T:ACadSharp.Entities.Ray" /> entity. | 
 | [Seqend](ACadSharp.Entities.Seqend) | Represents a <see cref="T:ACadSharp.Entities.Seqend" /> entity | 
@@ -319,6 +321,7 @@ object, that are embedded into the MultiLeader entity. |
 | [PlotRotation](ACadSharp.Objects.PlotRotation) | Plot rotation | 
 | [PlotSettings](ACadSharp.Objects.PlotSettings) | Represents a <see cref="T:ACadSharp.Objects.PlotSettings" /> object | 
 | [PlotType](ACadSharp.Objects.PlotType) | Defines the portion of paper space to output to the media | 
+| [ProxyObject](ACadSharp.Objects.ProxyObject) | Represents a <see cref="T:ACadSharp.Objects.ProxyObject" /> entity. | 
 | [RasterVariables](ACadSharp.Objects.RasterVariables) | Represents a <see cref="T:ACadSharp.Objects.RasterVariables" /> object. | 
 | [ResolutionUnit](ACadSharp.Objects.ResolutionUnit) | Resolution units for images. | 
 | [Scale](ACadSharp.Objects.Scale) | Represents a <see cref="T:ACadSharp.Objects.Scale" /> object | 

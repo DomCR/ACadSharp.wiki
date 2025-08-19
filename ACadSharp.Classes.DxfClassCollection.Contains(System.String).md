@@ -1,6 +1,6 @@
 # Contains(System.String) Method
 
-Determines whether the Collection contains a specific <see cref="P:ACadSharp.Classes.DxfClass.DxfName" />
+Determines whether the Collection contains a specific <see cref="P:ACadSharp.Classes.DxfClass.DxfName" />.
 
 ## Definition
 

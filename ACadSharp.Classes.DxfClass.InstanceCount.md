@@ -1,6 +1,6 @@
 # InstanceCount Property
 
-Instance count for a custom class
+Instance count for a custom class.
 
 ## Definition
 

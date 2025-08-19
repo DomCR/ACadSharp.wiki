@@ -1,6 +1,6 @@
 # DxfName Property
 
-Class DXF record name; always unique
+Class DXF record name; always unique.
 
 ## Definition
 

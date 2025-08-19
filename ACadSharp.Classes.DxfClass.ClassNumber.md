@@ -1,6 +1,6 @@
 # ClassNumber Property
 
-Class number
+Class number.
 
 ## Definition
 

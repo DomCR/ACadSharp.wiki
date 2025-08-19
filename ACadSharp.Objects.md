@@ -45,6 +45,7 @@ object, that are embedded into the MultiLeader entity. |
 | [PlotRotation](ACadSharp.Objects.PlotRotation) | Plot rotation | 
 | [PlotSettings](ACadSharp.Objects.PlotSettings) | Represents a <see cref="T:ACadSharp.Objects.PlotSettings" /> object | 
 | [PlotType](ACadSharp.Objects.PlotType) | Defines the portion of paper space to output to the media | 
+| [ProxyObject](ACadSharp.Objects.ProxyObject) | Represents a <see cref="T:ACadSharp.Objects.ProxyObject" /> entity. | 
 | [RasterVariables](ACadSharp.Objects.RasterVariables) | Represents a <see cref="T:ACadSharp.Objects.RasterVariables" /> object. | 
 | [ResolutionUnit](ACadSharp.Objects.ResolutionUnit) | Resolution units for images. | 
 | [Scale](ACadSharp.Objects.Scale) | Represents a <see cref="T:ACadSharp.Objects.Scale" /> object | 

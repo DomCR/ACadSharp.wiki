@@ -1,6 +1,7 @@
 # CppClassName Property
 
-C++ class name. Used to bind with software that defines object class behavior; always unique
+C++ class name.
+Used to bind with software that defines object class behavior; always unique.
 
 ## Definition
 
