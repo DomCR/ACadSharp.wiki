@@ -1,4 +1,4 @@
-# EndPoint Property
+# MajorAxisEndPoint Property
 
 Endpoint of major axis, relative to the center (in WCS).
 
@@ -14,7 +14,7 @@ Axis X is set as default.
 
 ```C#
 DxfCodeValueAttribute
-public XYZ EndPoint { get; set; }
+public XYZ MajorAxisEndPoint { get; set; }
 ```
 
 ### Property Value

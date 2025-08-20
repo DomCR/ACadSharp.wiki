@@ -25,10 +25,11 @@ public class Ellipse
 | :-: | :- | :- | 
 | `XYZ` | [Center](ACadSharp.Entities.Ellipse.Center) | Center point (in WCS). | 
 | `Double` | [EndParameter](ACadSharp.Entities.Ellipse.EndParameter) | End parameter. | 
-| `XYZ` | [EndPoint](ACadSharp.Entities.Ellipse.EndPoint) | Endpoint of major axis, relative to the center (in WCS). | 
 | `Boolean` | [IsFullEllipse](ACadSharp.Entities.Ellipse.IsFullEllipse) | Flag that indicates weather this ellipse is closed or not. | 
 | `Double` | [MajorAxis](ACadSharp.Entities.Ellipse.MajorAxis) | Length of the major axis. | 
+| `XYZ` | [MajorAxisEndPoint](ACadSharp.Entities.Ellipse.MajorAxisEndPoint) | Endpoint of major axis, relative to the center (in WCS). | 
 | `Double` | [MinorAxis](ACadSharp.Entities.Ellipse.MinorAxis) | Length of the minor axis. | 
+| `XYZ` | [MinorAxisEndpoint](ACadSharp.Entities.Ellipse.MinorAxisEndpoint) | Endpoint of minor axis, relative to the center (in WCS). | 
 | `XYZ` | [Normal](ACadSharp.Entities.Ellipse.Normal) | Extrusion direction. | 
 | `String` | [ObjectName](ACadSharp.Entities.Ellipse.ObjectName) |  | 
 | `ObjectType` | [ObjectType](ACadSharp.Entities.Ellipse.ObjectType) |  | 
