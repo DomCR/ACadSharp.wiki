@@ -1,6 +1,6 @@
 # ApplyScaling(CSMath.XYZ) Method
 
-Apply a scale to this entity.
+Apply a scaling transformation to this entity.
 
 ## Definition
 

@@ -34,8 +34,8 @@ The special name BYBLOCK indicates a floating linetype (optional) |
 | Returns | Name | Summary | 
 | :-: | :- | :- | 
 | `Void` | [ApplyRotation(CSMath.XYZ, System.Double)](ACadSharp.Entities.Entity.ApplyRotation(CSMath.XYZ,_System.Double)) | Apply a rotation to this entity. | 
-| `Void` | [ApplyScaling(CSMath.XYZ, CSMath.XYZ)](ACadSharp.Entities.Entity.ApplyScaling(CSMath.XYZ,_CSMath.XYZ)) |  | 
-| `Void` | [ApplyScaling(CSMath.XYZ)](ACadSharp.Entities.Entity.ApplyScaling(CSMath.XYZ)) | Apply a scale to this entity. | 
+| `Void` | [ApplyScaling(CSMath.XYZ, CSMath.XYZ)](ACadSharp.Entities.Entity.ApplyScaling(CSMath.XYZ,_CSMath.XYZ)) | Apply a scaling transformation to this entity. | 
+| `Void` | [ApplyScaling(CSMath.XYZ)](ACadSharp.Entities.Entity.ApplyScaling(CSMath.XYZ)) | Apply a scaling transformation to this entity. | 
 | `Void` | [ApplyTransform(CSMath.Transform)](ACadSharp.Entities.Entity.ApplyTransform(CSMath.Transform)) |  | 
 | `Void` | [ApplyTranslation(CSMath.XYZ)](ACadSharp.Entities.Entity.ApplyTranslation(CSMath.XYZ)) | Apply a translation to this entity. | 
 | `CadObject` | [Clone](ACadSharp.Entities.Entity.Clone) |  | 

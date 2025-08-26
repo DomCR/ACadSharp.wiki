@@ -26,8 +26,9 @@ public class Transform
 
 | Returns | Name | Summary | 
 | :-: | :- | :- | 
+| `XYZ` | [ApplyRotation(CSMath.XYZ)](CSMath.Transform.ApplyRotation(CSMath.XYZ)) |  | 
+| `XYZ` | [ApplyScale(CSMath.XYZ)](CSMath.Transform.ApplyScale(CSMath.XYZ)) |  | 
 | `XYZ` | [ApplyTransform(CSMath.XYZ, System.Boolean)](CSMath.Transform.ApplyTransform(CSMath.XYZ,_System.Boolean)) | Apply transform to a <see cref="T:CSMath.XYZ" />. | 
-| `XYZ` | [Rotate(CSMath.XYZ)](CSMath.Transform.Rotate(CSMath.XYZ)) |  | 
-| `XYZ` | [Translate(CSMath.XYZ)](CSMath.Transform.Translate(CSMath.XYZ)) |  | 
+| `XYZ` | [ApplyTranslation(CSMath.XYZ)](CSMath.Transform.ApplyTranslation(CSMath.XYZ)) |  | 
 | `Boolean` | [TryDecompose(CSMath.XYZ@, CSMath.XYZ@, CSMath.Quaternion@)](CSMath.Transform.TryDecompose(CSMath.XYZ@,_CSMath.XYZ@,_CSMath.Quaternion@)) | Try to decompose the transform into it's components. | 
 

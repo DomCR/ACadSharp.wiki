@@ -1,4 +1,4 @@
-# Rotate(CSMath.XYZ) Method
+# ApplyTranslation(CSMath.XYZ) Method
 
 
 
@@ -9,7 +9,7 @@
 **C#**
 
 ```C#
-public XYZ Rotate(CSMath.XYZ)
+public XYZ ApplyTranslation(CSMath.XYZ)
 ```
 
 ### Return Value
