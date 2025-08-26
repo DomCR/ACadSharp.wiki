@@ -44,6 +44,8 @@ public class CadHeader
 | `LineType` | [CurrentLineType](ACadSharp.Header.CadHeader.CurrentLineType) |  | 
 | `String` | [CurrentLineTypeName](ACadSharp.Header.CadHeader.CurrentLineTypeName) | Sets the linetype of new objects. | 
 | `MLineStyle` | [CurrentMLineStyle](ACadSharp.Header.CadHeader.CurrentMLineStyle) |  | 
+| `MultiLeaderStyle` | [CurrentMultiLeaderStyle](ACadSharp.Header.CadHeader.CurrentMultiLeaderStyle) |  | 
+| `String` | [CurrentMultiLeaderStyleName](ACadSharp.Header.CadHeader.CurrentMultiLeaderStyleName) |  | 
 | `VerticalAlignmentType` | [CurrentMultilineJustification](ACadSharp.Header.CadHeader.CurrentMultilineJustification) | Current multiline justification. | 
 | `Double` | [CurrentMultilineScale](ACadSharp.Header.CadHeader.CurrentMultilineScale) | Current multiline scale. | 
 | `String` | [CurrentMultiLineStyleName](ACadSharp.Header.CadHeader.CurrentMultiLineStyleName) | Current multiline style name. | 
