@@ -34,6 +34,7 @@ C# library to read/write cad files like dxf/dwg.
 | [FlowDirectionType](ACadSharp.FlowDirectionType) |  | 
 | [GroupCodeValue](ACadSharp.GroupCodeValue) |  | 
 | [GroupCodeValueType](ACadSharp.GroupCodeValueType) | Group codes define the type of the associated value as an integer, a floating-point number, or a string, according to the following table of group code ranges. | 
+| [ICadCollection\<T\>](ACadSharp.ICadCollection_T_) | A collection of CAD objects. | 
 | [IHandledCadObject](ACadSharp.IHandledCadObject) | Defines a CadObject with a unique handle | 
 | [INamedCadObject](ACadSharp.INamedCadObject) | Defines a CadObject with a unique name | 
 | [IObservableCadCollection\<T\>](ACadSharp.IObservableCadCollection_T_) | Events for an observed cad collection. | 
@@ -346,12 +347,13 @@ object, that are embedded into the MultiLeader entity. |
 | Name | Summary | 
 | :- | :- | 
 | [ColorCollection](ACadSharp.Objects.Collections.ColorCollection) |  | 
+| [DictionaryVariableCollection](ACadSharp.Objects.Collections.DictionaryVariableCollection) |  | 
 | [GroupCollection](ACadSharp.Objects.Collections.GroupCollection) |  | 
 | [ImageDefinitionCollection](ACadSharp.Objects.Collections.ImageDefinitionCollection) |  | 
 | [LayoutCollection](ACadSharp.Objects.Collections.LayoutCollection) |  | 
 | [MLeaderStyleCollection](ACadSharp.Objects.Collections.MLeaderStyleCollection) |  | 
 | [MLineStyleCollection](ACadSharp.Objects.Collections.MLineStyleCollection) |  | 
-| [ObjectDictionaryCollection\<T\>](ACadSharp.Objects.Collections.ObjectDictionaryCollection_T_) | Object collection linked to a dictionary | 
+| [ObjectDictionaryCollection\<T\>](ACadSharp.Objects.Collections.ObjectDictionaryCollection_T_) | Object collection linked to a dictionary. | 
 | [PdfDefinitionCollection](ACadSharp.Objects.Collections.PdfDefinitionCollection) |  | 
 | [ScaleCollection](ACadSharp.Objects.Collections.ScaleCollection) |  | 
 

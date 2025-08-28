@@ -1,6 +1,6 @@
 # ObjectDictionaryCollection<T> Class
 
-Object collection linked to a dictionary
+Object collection linked to a dictionary.
 
 ## Definition
 
@@ -29,5 +29,6 @@ public abstractclass ObjectDictionaryCollection<T>
 | `IEnumerator<T>` | [GetEnumerator](ACadSharp.Objects.Collections.ObjectDictionaryCollection.GetEnumerator) |  | 
 | `Boolean` | [Remove(System.String, T@)](ACadSharp.Objects.Collections.ObjectDictionaryCollection.Remove(System.String,_T@)) | Remove an entry from the collection. | 
 | `Boolean` | [Remove(System.String)](ACadSharp.Objects.Collections.ObjectDictionaryCollection.Remove(System.String)) | Remove an entry from the collection. | 
+| `T` | [TryAdd(T)](ACadSharp.Objects.Collections.ObjectDictionaryCollection.TryAdd(T)) |  | 
 | `Boolean` | [TryGetValue(System.String, T@)](ACadSharp.Objects.Collections.ObjectDictionaryCollection.TryGetValue(System.String,_T@)) | Gets the value associated with the specific key | 
 

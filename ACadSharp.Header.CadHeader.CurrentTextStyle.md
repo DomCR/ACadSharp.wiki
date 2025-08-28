@@ -1,6 +1,6 @@
 # CurrentTextStyle Property
 
-
+Gets the current text style applied to the document or the default text style if no document is loaded.
 
 ## Definition
 

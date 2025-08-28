@@ -33,23 +33,22 @@ public class CadHeader
 | `String` | [CodePage](ACadSharp.Header.CadHeader.CodePage) | Drawing code page. | 
 | `DateTime` | [CreateDateTime](ACadSharp.Header.CadHeader.CreateDateTime) | Local date/time of drawing creation (see Special Handling of Date/Time Variables). | 
 | `Boolean` | [CreateEllipseAsPolyline](ACadSharp.Header.CadHeader.CreateEllipseAsPolyline) | Controls the ellipse type created with ELLIPSE. | 
-| `DimensionStyle` | [CurrentDimensionStyle](ACadSharp.Header.CadHeader.CurrentDimensionStyle) |  | 
+| `DimensionStyle` | [CurrentDimensionStyle](ACadSharp.Header.CadHeader.CurrentDimensionStyle) | Gets the current dimension style applied to the document or the default dimension style if no document is loaded. | 
 | `String` | [CurrentDimensionStyleName](ACadSharp.Header.CadHeader.CurrentDimensionStyleName) | Dimension style name. | 
 | `Color` | [CurrentEntityColor](ACadSharp.Header.CadHeader.CurrentEntityColor) | Current entity color number. | 
 | `Double` | [CurrentEntityLinetypeScale](ACadSharp.Header.CadHeader.CurrentEntityLinetypeScale) | Current entity linetype scale. | 
 | `LineweightType` | [CurrentEntityLineWeight](ACadSharp.Header.CadHeader.CurrentEntityLineWeight) | Line weight of new objects | 
 | `EntityPlotStyleType` | [CurrentEntityPlotStyle](ACadSharp.Header.CadHeader.CurrentEntityPlotStyle) | Plot style type of new objects | 
-| `Layer` | [CurrentLayer](ACadSharp.Header.CadHeader.CurrentLayer) |  | 
+| `Layer` | [CurrentLayer](ACadSharp.Header.CadHeader.CurrentLayer) | Gets the current layer associated with the document. If the document is null, returns the default layer. | 
 | `String` | [CurrentLayerName](ACadSharp.Header.CadHeader.CurrentLayerName) | Sets the current layer. | 
-| `LineType` | [CurrentLineType](ACadSharp.Header.CadHeader.CurrentLineType) |  | 
+| `LineType` | [CurrentLineType](ACadSharp.Header.CadHeader.CurrentLineType) | Gets the current line type associated with the document or the default line type if no document is set. | 
 | `String` | [CurrentLineTypeName](ACadSharp.Header.CadHeader.CurrentLineTypeName) | Sets the linetype of new objects. | 
 | `MLineStyle` | [CurrentMLineStyle](ACadSharp.Header.CadHeader.CurrentMLineStyle) |  | 
-| `MultiLeaderStyle` | [CurrentMultiLeaderStyle](ACadSharp.Header.CadHeader.CurrentMultiLeaderStyle) |  | 
-| `String` | [CurrentMultiLeaderStyleName](ACadSharp.Header.CadHeader.CurrentMultiLeaderStyleName) |  | 
-| `VerticalAlignmentType` | [CurrentMultilineJustification](ACadSharp.Header.CadHeader.CurrentMultilineJustification) | Current multiline justification. | 
+| `String` | [CurrentMLineStyleName](ACadSharp.Header.CadHeader.CurrentMLineStyleName) | Current multiline style name. | 
+| `VerticalAlignmentType` | [CurrentMultiLineJustification](ACadSharp.Header.CadHeader.CurrentMultiLineJustification) | Current multi line justification. | 
 | `Double` | [CurrentMultilineScale](ACadSharp.Header.CadHeader.CurrentMultilineScale) | Current multiline scale. | 
-| `String` | [CurrentMultiLineStyleName](ACadSharp.Header.CadHeader.CurrentMultiLineStyleName) | Current multiline style name. | 
-| `TextStyle` | [CurrentTextStyle](ACadSharp.Header.CadHeader.CurrentTextStyle) |  | 
+| `TextStyle` | [CurrentTextStyle](ACadSharp.Header.CadHeader.CurrentTextStyle) | Gets the current text style applied to the document or the default text style if no document is loaded. | 
+| `String` | [CurrentTextStyleName](ACadSharp.Header.CadHeader.CurrentTextStyleName) | Sets the name of the current text style. | 
 | `Char` | [DgnUnderlayFramesVisibility](ACadSharp.Header.CadHeader.DgnUnderlayFramesVisibility) |  | 
 | `String` | [DimensionAlternateDimensioningSuffix](ACadSharp.Header.CadHeader.DimensionAlternateDimensioningSuffix) | Alternate dimensioning suffix | 
 | `Int16` | [DimensionAlternateUnitDecimalPlaces](ACadSharp.Header.CadHeader.DimensionAlternateUnitDecimalPlaces) | Alternate unit decimal places | 
@@ -121,7 +120,7 @@ public class CadHeader
 | `TextMovement` | [DimensionTextMovement](ACadSharp.Header.CadHeader.DimensionTextMovement) | Dimension text movement rules decimal | 
 | `Boolean` | [DimensionTextOutsideExtensions](ACadSharp.Header.CadHeader.DimensionTextOutsideExtensions) | If text is outside the extension lines, dimension lines are forced between the extension lines if nonzero | 
 | `Boolean` | [DimensionTextOutsideHorizontal](ACadSharp.Header.CadHeader.DimensionTextOutsideHorizontal) | Text outside horizontal if nonzero | 
-| `TextStyle` | [DimensionTextStyle](ACadSharp.Header.CadHeader.DimensionTextStyle) |  | 
+| `TextStyle` | [DimensionTextStyle](ACadSharp.Header.CadHeader.DimensionTextStyle) | Gets the current dimension text style applied to the document or the default dimension text style if no document is loaded. | 
 | `String` | [DimensionTextStyleName](ACadSharp.Header.CadHeader.DimensionTextStyleName) | Dimension text style | 
 | `DimensionTextVerticalAlignment` | [DimensionTextVerticalAlignment](ACadSharp.Header.CadHeader.DimensionTextVerticalAlignment) | Text above dimension line if nonzero | 
 | `Double` | [DimensionTextVerticalPosition](ACadSharp.Header.CadHeader.DimensionTextVerticalPosition) | Text vertical position | 
@@ -265,7 +264,6 @@ Read only. |
 | `Double` | [SweptSolidWidth](ACadSharp.Header.CadHeader.SweptSolidWidth) |  | 
 | `Double` | [TextHeightDefault](ACadSharp.Header.CadHeader.TextHeightDefault) | Sets the default text height when creating new text objects. | 
 | `Int16` | [TextQuality](ACadSharp.Header.CadHeader.TextQuality) | Sets the resolution of TrueType text for plotting and rendering. | 
-| `String` | [TextStyleName](ACadSharp.Header.CadHeader.TextStyleName) | Sets the name of the current text style. | 
 | `Double` | [ThicknessDefault](ACadSharp.Header.CadHeader.ThicknessDefault) | Sets the default 3D thickness property when creating 2D geometric objects. | 
 | `Int32` | [TimeZone](ACadSharp.Header.CadHeader.TimeZone) | Sets the time zone for the sun in the drawing. | 
 | `TimeSpan` | [TotalEditingTime](ACadSharp.Header.CadHeader.TotalEditingTime) | Cumulative editing time for this drawing(see Special Handling of Date/Time Variables) | 

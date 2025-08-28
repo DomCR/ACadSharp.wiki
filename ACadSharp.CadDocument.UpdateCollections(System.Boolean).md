@@ -1,6 +1,6 @@
 # UpdateCollections(System.Boolean) Method
 
-Updates the collections in the document and link them to it's dictionary
+Updates the collections in the document and link them to it's dictionary.
 
 ## Definition
 

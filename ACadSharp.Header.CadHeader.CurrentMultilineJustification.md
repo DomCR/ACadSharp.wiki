@@ -1,6 +1,6 @@
-# CurrentMultilineJustification Property
+# CurrentMultiLineJustification Property
 
-Current multiline justification.
+Current multi line justification.
 
 ## Remarks
 
@@ -14,7 +14,7 @@ System variable CMLJUST.
 
 ```C#
 CadSystemVariableAttribute
-public VerticalAlignmentType CurrentMultilineJustification { get; set; }
+public VerticalAlignmentType CurrentMultiLineJustification { get; set; }
 ```
 
 ### Property Value

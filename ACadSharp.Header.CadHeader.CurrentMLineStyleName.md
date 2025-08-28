@@ -1,10 +1,10 @@
-# TextStyleName Property
+# CurrentMLineStyleName Property
 
-Sets the name of the current text style.
+Current multiline style name.
 
 ## Remarks
 
-System variable TEXTSTYLE.
+System variable CMLSTYLE.
 
 ## Definition
 
@@ -14,7 +14,7 @@ System variable TEXTSTYLE.
 
 ```C#
 CadSystemVariableAttribute
-public String TextStyleName { get; set; }
+public String CurrentMLineStyleName { get; set; }
 ```
 
 ### Property Value

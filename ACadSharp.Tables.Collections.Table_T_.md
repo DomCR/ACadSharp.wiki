@@ -32,5 +32,6 @@ public abstractclass Table<T>
 | `Void` | [CreateDefaultEntries](ACadSharp.Tables.Collections.Table.CreateDefaultEntries) | Create the default entries for the table if they don't exist | 
 | `IEnumerator<T>` | [GetEnumerator](ACadSharp.Tables.Collections.Table.GetEnumerator) |  | 
 | `T` | [Remove(System.String)](ACadSharp.Tables.Collections.Table.Remove(System.String)) | Removes a <see cref="T:ACadSharp.Tables.TableEntry" /> from the collection, this method triggers <see cref="E:ACadSharp.Tables.Collections.Table`1.OnRemove" /> | 
+| `T` | [TryAdd(T)](ACadSharp.Tables.Collections.Table.TryAdd(T)) | Tries to add the item to the collection, if an item with the same name already exists it returns the existing item. | 
 | `Boolean` | [TryGetValue(System.String, T@)](ACadSharp.Tables.Collections.Table.TryGetValue(System.String,_T@)) | Gets the value associated with the specified key. | 
 

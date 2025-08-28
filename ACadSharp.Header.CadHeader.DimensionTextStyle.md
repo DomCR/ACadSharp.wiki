@@ -1,6 +1,6 @@
 # DimensionTextStyle Property
 
-
+Gets the current dimension text style applied to the document or the default dimension text style if no document is loaded.
 
 ## Definition
 
