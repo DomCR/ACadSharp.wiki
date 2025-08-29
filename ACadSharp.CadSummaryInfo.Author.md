@@ -1,6 +1,6 @@
 # Author Property
 
-
+Name of the person or organization that created the document.
 
 ## Definition
 

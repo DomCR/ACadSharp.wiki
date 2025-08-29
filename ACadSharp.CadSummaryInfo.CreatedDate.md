@@ -1,6 +1,6 @@
 # CreatedDate Property
 
-
+When the document was first created.
 
 ## Definition
 

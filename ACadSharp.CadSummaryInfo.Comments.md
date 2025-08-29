@@ -1,6 +1,6 @@
 # Comments Property
 
-
+Any notes or comments about the document.
 
 ## Definition
 

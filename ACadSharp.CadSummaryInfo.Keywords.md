@@ -1,6 +1,6 @@
 # Keywords Property
 
-
+Keywords to help categorize or search for the document.
 
 ## Definition
 

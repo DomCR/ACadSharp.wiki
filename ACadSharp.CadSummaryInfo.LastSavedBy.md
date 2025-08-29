@@ -1,6 +1,6 @@
 # LastSavedBy Property
 
-
+Name of the last person who saved the document.
 
 ## Definition
 

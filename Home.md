@@ -16,7 +16,7 @@ C# library to read/write cad files like dxf/dwg.
 | [CadDocument](ACadSharp.CadDocument) | A CAD drawing. | 
 | [CadObject](ACadSharp.CadObject) | Represents an element in a CadDocument. | 
 | [CadObjectCollection\<T\>](ACadSharp.CadObjectCollection_T_) | Collection formed by <see cref="T:ACadSharp.CadObject" /> managed by an owner. | 
-| [CadSummaryInfo](ACadSharp.CadSummaryInfo) |  | 
+| [CadSummaryInfo](ACadSharp.CadSummaryInfo) | Holds general info and metadata about a CAD document. Like title, author, and timestamps. | 
 | [CadSystemVariable](ACadSharp.CadSystemVariable) |  | 
 | [CollectionChangedEventArgs](ACadSharp.CollectionChangedEventArgs) |  | 
 | [Color](ACadSharp.Color) | Represents an ACI color that also supports true color. | 

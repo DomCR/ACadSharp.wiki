@@ -1,6 +1,6 @@
 # Properties Property
 
-
+Custom properties defined by the user or application.
 
 ## Definition
 

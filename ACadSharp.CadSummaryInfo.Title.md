@@ -1,6 +1,6 @@
 # Title Property
 
-
+Title of the document.
 
 ## Definition
 

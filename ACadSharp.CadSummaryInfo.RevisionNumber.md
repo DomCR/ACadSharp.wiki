@@ -1,6 +1,6 @@
 # RevisionNumber Property
 
-
+Revision number, useful for tracking changes or versions.
 
 ## Definition
 

@@ -1,6 +1,6 @@
 # HyperlinkBase Property
 
-
+Base URL for hyperlinks in the document.
 
 ## Definition
 

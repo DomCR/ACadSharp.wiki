@@ -1,6 +1,6 @@
 # ModifiedDate Property
 
-
+When the document was last modified.
 
 ## Definition
 
