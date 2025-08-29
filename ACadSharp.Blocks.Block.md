@@ -31,7 +31,7 @@ public class Block
 | `String` | [ObjectName](ACadSharp.Blocks.Block.ObjectName) |  | 
 | `ObjectType` | [ObjectType](ACadSharp.Blocks.Block.ObjectType) |  | 
 | `String` | [SubclassMarker](ACadSharp.Blocks.Block.SubclassMarker) |  | 
-| `String` | [XrefPath](ACadSharp.Blocks.Block.XrefPath) | Gets the path of the block, document, application, or external reference. | 
+| `String` | [XRefPath](ACadSharp.Blocks.Block.XRefPath) | Gets the path of the block, document, application, or external reference. | 
 
 ## Methods
 

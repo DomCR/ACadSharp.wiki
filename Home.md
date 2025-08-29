@@ -238,6 +238,7 @@ relative to the landing point. |
 | [ShadowMode](ACadSharp.Header.ShadowMode) | Shadow mode for a 3D object | 
 | [SpaceLineTypeScaling](ACadSharp.Header.SpaceLineTypeScaling) | Controls paper space linetype scaling. | 
 | [SplineType](ACadSharp.Header.SplineType) | Spline type | 
+| [XClipFrameType](ACadSharp.Header.XClipFrameType) |  | 
 
 
 ## [ACadSharp.IO Namespace](ACadSharp.IO)

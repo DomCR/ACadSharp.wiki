@@ -148,7 +148,7 @@ public class CadHeader
 | `ObjectSortingFlags` | [EntitySortingFlags](ACadSharp.Header.CadHeader.EntitySortingFlags) | Controls the object sorting methods | 
 | `Boolean` | [ExtendedNames](ACadSharp.Header.CadHeader.ExtendedNames) | Controls symbol table naming | 
 | `LineweightType` | [ExtensionLineWeight](ACadSharp.Header.CadHeader.ExtensionLineWeight) | Extension line lineweight | 
-| `Byte` | [ExternalReferenceClippingBoundaryType](ACadSharp.Header.CadHeader.ExternalReferenceClippingBoundaryType) | Controls the visibility of xref clipping boundaries | 
+| `XClipFrameType` | [ExternalReferenceClippingBoundaryType](ACadSharp.Header.CadHeader.ExternalReferenceClippingBoundaryType) | Determines whether xref clipping boundaries are visible or plotted in the current drawing. | 
 | `Double` | [FacetResolution](ACadSharp.Header.CadHeader.FacetResolution) | Adjusts the smoothness of shaded and rendered objects, rendered shadows, and objects with hidden lines removed. | 
 | `Double` | [FilletRadius](ACadSharp.Header.CadHeader.FilletRadius) | Stores the current fillet radius for 2D objects. | 
 | `Boolean` | [FillMode](ACadSharp.Header.CadHeader.FillMode) | Specifies whether hatches and fills, 2D solids, and wide polylines are filled in. | 

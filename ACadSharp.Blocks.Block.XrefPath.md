@@ -1,4 +1,4 @@
-# XrefPath Property
+# XRefPath Property
 
 Gets the path of the block, document, application, or external reference.
 
@@ -10,7 +10,7 @@ Gets the path of the block, document, application, or external reference.
 
 ```C#
 DxfCodeValueAttribute
-public String XrefPath { get; set; }
+public String XRefPath { get; set; }
 ```
 
 ### Property Value

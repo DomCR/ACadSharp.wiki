@@ -1,6 +1,6 @@
 # ExternalReferenceClippingBoundaryType Property
 
-Controls the visibility of xref clipping boundaries
+Determines whether xref clipping boundaries are visible or plotted in the current drawing.
 
 ## Remarks
 
@@ -14,10 +14,10 @@ System variable XCLIPFRAME
 
 ```C#
 CadSystemVariableAttribute
-public Byte ExternalReferenceClippingBoundaryType { get; set; }
+public XClipFrameType ExternalReferenceClippingBoundaryType { get; set; }
 ```
 
 ### Property Value
 
-Byte
+XClipFrameType
 
