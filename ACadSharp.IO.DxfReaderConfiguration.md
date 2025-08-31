@@ -16,5 +16,6 @@ public class DxfReaderConfiguration
 
 | Returns | Name | Summary | 
 | :-: | :- | :- | 
-| `Boolean` | [ClearChache](ACadSharp.IO.DxfReaderConfiguration.ClearChache) | Clears the cache after the reading | 
+| `Boolean` | [ClearCache](ACadSharp.IO.DxfReaderConfiguration.ClearCache) | Clears the cache after the reading | 
+| `Boolean` | [CreateDefaults](ACadSharp.IO.DxfReaderConfiguration.CreateDefaults) | Create the defaults at the end of the reading operation. | 
 

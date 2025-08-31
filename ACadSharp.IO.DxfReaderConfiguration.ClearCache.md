@@ -1,4 +1,4 @@
-# ClearChache Property
+# ClearCache Property
 
 Clears the cache after the reading
 
@@ -9,7 +9,7 @@ Clears the cache after the reading
 **C#**
 
 ```C#
-public Boolean ClearChache { get; set; }
+public Boolean ClearCache { get; set; }
 ```
 
 ### Property Value
