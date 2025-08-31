@@ -11,7 +11,7 @@ Vertex count of level 0
 ```C#
 DxfCodeValueAttribute
 DxfCollectionCodeValueAttribute
-public List<XYZ> Vertices { get; set; }
+public List<XYZ> Vertices { get; private set; }
 ```
 
 ### Property Value

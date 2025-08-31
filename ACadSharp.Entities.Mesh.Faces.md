@@ -11,7 +11,7 @@ Face list of level 0
 ```C#
 DxfCodeValueAttribute
 DxfCollectionCodeValueAttribute
-public List<Int32[]> Faces { get; set; }
+public List<Int32[]> Faces { get; private set; }
 ```
 
 ### Property Value

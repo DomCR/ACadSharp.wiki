@@ -11,7 +11,7 @@ Edges of level 0
 ```C#
 DxfCodeValueAttribute
 DxfCollectionCodeValueAttribute
-public List<Edge> Edges { get; set; }
+public List<Edge> Edges { get; private set; }
 ```
 
 ### Property Value
