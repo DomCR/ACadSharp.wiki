@@ -1,6 +1,6 @@
 # MatchProperties(ACadSharp.Entities.IEntity) Method
 
-Match entity properties to another entity
+Match the properties of this entity with another entity.
 
 ## Definition
 

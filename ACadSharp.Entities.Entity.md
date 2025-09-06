@@ -40,6 +40,8 @@ The special name BYBLOCK indicates a floating linetype (optional) |
 | `Void` | [ApplyTranslation(CSMath.XYZ)](ACadSharp.Entities.Entity.ApplyTranslation(CSMath.XYZ)) | Apply a translation to this entity. | 
 | `CadObject` | [Clone](ACadSharp.Entities.Entity.Clone) |  | 
 | `Color` | [GetActiveColor](ACadSharp.Entities.Entity.GetActiveColor) | Get the active color for the entity, process the colors like <see cref="P:ACadSharp.Color.ByBlock" /> and <see cref="P:ACadSharp.Color.ByLayer" />. | 
+| `LineType` | [GetActiveLineType](ACadSharp.Entities.Entity.GetActiveLineType) |  | 
+| `LineweightType` | [GetActiveLineWeightType](ACadSharp.Entities.Entity.GetActiveLineWeightType) | Get the active line weight for the entity, process the line weights like <see cref="!:LineWeightType.ByBlock" /> and <see cref="!:LineWeightType.ByLayer" />. | 
 | `BoundingBox` | [GetBoundingBox](ACadSharp.Entities.Entity.GetBoundingBox) | Gets the bounding box aligned with the axis XYZ that occupies this entity. | 
 | `Void` | [MatchProperties(ACadSharp.Entities.IEntity)](ACadSharp.Entities.Entity.MatchProperties(ACadSharp.Entities.IEntity)) |  | 
 
