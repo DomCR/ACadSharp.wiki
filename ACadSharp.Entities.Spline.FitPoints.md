@@ -11,7 +11,7 @@ Number of fit points (in WCS).
 ```C#
 DxfCodeValueAttribute
 DxfCollectionCodeValueAttribute
-public List<XYZ> FitPoints { get; }
+public List<XYZ> FitPoints { get; private set; }
 ```
 
 ### Property Value

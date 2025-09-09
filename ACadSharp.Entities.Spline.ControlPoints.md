@@ -11,7 +11,7 @@ Number of control points (in WCS).
 ```C#
 DxfCodeValueAttribute
 DxfCollectionCodeValueAttribute
-public List<XYZ> ControlPoints { get; }
+public List<XYZ> ControlPoints { get; private set; }
 ```
 
 ### Property Value

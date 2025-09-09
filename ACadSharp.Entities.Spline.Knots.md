@@ -11,7 +11,7 @@ Number of knots.
 ```C#
 DxfCodeValueAttribute
 DxfCollectionCodeValueAttribute
-public List<Double> Knots { get; }
+public List<Double> Knots { get; private set; }
 ```
 
 ### Property Value

@@ -10,7 +10,7 @@ Weight(if not 1); with multiple group pairs, they are present if all are not 1.
 
 ```C#
 DxfCodeValueAttribute
-public List<Double> Weights { get; }
+public List<Double> Weights { get; private set; }
 ```
 
 ### Property Value

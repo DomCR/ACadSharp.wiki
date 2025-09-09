@@ -25,7 +25,7 @@ public class Spline
 | :-: | :- | :- | 
 | `List<XYZ>` | [ControlPoints](ACadSharp.Entities.Spline.ControlPoints) | Number of control points (in WCS). | 
 | `Double` | [ControlPointTolerance](ACadSharp.Entities.Spline.ControlPointTolerance) | Control-point tolerance. | 
-| `Int32` | [Degree](ACadSharp.Entities.Spline.Degree) | Degree of the spline curve. | 
+| `Int32` | [Degree](ACadSharp.Entities.Spline.Degree) | Gets or sets the polynomial degree of the resulting spline. | 
 | `XYZ` | [EndTangent](ACadSharp.Entities.Spline.EndTangent) | End tangent—may be omitted in WCS. | 
 | `List<XYZ>` | [FitPoints](ACadSharp.Entities.Spline.FitPoints) | Number of fit points (in WCS). | 
 | `Double` | [FitTolerance](ACadSharp.Entities.Spline.FitTolerance) | Fit tolerance. | 
@@ -47,7 +47,9 @@ public class Spline
 | Returns | Name | Summary | 
 | :-: | :- | :- | 
 | `Void` | [ApplyTransform(CSMath.Transform)](ACadSharp.Entities.Spline.ApplyTransform(CSMath.Transform)) |  | 
+| `CadObject` | [Clone](ACadSharp.Entities.Spline.Clone) |  | 
 | `BoundingBox` | [GetBoundingBox](ACadSharp.Entities.Spline.GetBoundingBox) | Gets the bounding box aligned with the axis XYZ that occupies this entity. | 
 | `XYZ` | [PointOnSpline(System.Double)](ACadSharp.Entities.Spline.PointOnSpline(System.Double)) | Gets a point on the spline. | 
 | `List<XYZ>` | [PolygonalVertexes(System.Int32)](ACadSharp.Entities.Spline.PolygonalVertexes(System.Int32)) | Converts the spline in a list of vertexes. | 
+| `Void` | [UpdateFromFitPoints](ACadSharp.Entities.Spline.UpdateFromFitPoints) | Update the Spline control points from the fit points. | 
 
