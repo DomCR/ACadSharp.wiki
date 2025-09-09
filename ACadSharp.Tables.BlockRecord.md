@@ -40,6 +40,8 @@ this may affect the entities or the block properties. |
 | `ObjectType` | [ObjectType](ACadSharp.Tables.BlockRecord.ObjectType) |  | 
 | `Byte[]` | [Preview](ACadSharp.Tables.BlockRecord.Preview) | DXF: Binary data for bitmap preview. | 
 | `SortEntitiesTable` | [SortEntitiesTable](ACadSharp.Tables.BlockRecord.SortEntitiesTable) | Sort entities table for this block record. | 
+| `BlockRecord` | [Source](ACadSharp.Tables.BlockRecord.Source) | Gets the source block. <br />
+Only present if the block is dynamic and is in the same document as its source. | 
 | `String` | [SubclassMarker](ACadSharp.Tables.BlockRecord.SubclassMarker) |  | 
 | `UnitsType` | [Units](ACadSharp.Tables.BlockRecord.Units) | Block insertion units | 
 | `IEnumerable<Viewport>` | [Viewports](ACadSharp.Tables.BlockRecord.Viewports) | ViewPorts attached to this block | 
