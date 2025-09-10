@@ -16,13 +16,13 @@ public class SvgConfiguration
 
 | Returns | Name | Summary | 
 | :-: | :- | :- | 
-| `Double` | [DefaultLineWeight](ACadSharp.IO.SvgConfiguration.DefaultLineWeight) | Weight value for the <see cref="F:ACadSharp.LineweightType.Default" />.  | 
-| `Double` | [LineWeightRatio](ACadSharp.IO.SvgConfiguration.LineWeightRatio) | The <see cref="T:ACadSharp.LineweightType" /> will be divided by this value to process the stroke-width in the svg when the units are <see cref="F:ACadSharp.Types.Units.UnitsType.Unitless" />. | 
+| `Double` | [DefaultLineWeight](ACadSharp.IO.SvgConfiguration.DefaultLineWeight) | Weight value for the <see cref="F:ACadSharp.LineWeightType.Default" />.  | 
+| `Double` | [LineWeightRatio](ACadSharp.IO.SvgConfiguration.LineWeightRatio) | The <see cref="T:ACadSharp.LineWeightType" /> will be divided by this value to process the stroke-width in the svg when the units are <see cref="F:ACadSharp.Types.Units.UnitsType.Unitless" />. | 
 | `Double` | [PointRadius](ACadSharp.IO.SvgConfiguration.PointRadius) | Radius applied for the points. | 
 
 ## Methods
 
 | Returns | Name | Summary | 
 | :-: | :- | :- | 
-| `Double` | [GetLineWeightValue(ACadSharp.LineweightType, ACadSharp.Types.Units.UnitsType)](ACadSharp.IO.SvgConfiguration.GetLineWeightValue(ACadSharp.LineweightType,_ACadSharp.Types.Units.UnitsType)) | Get the value of the stroke-width in mm. | 
+| `Double` | [GetLineWeightValue(ACadSharp.LineWeightType, ACadSharp.Types.Units.UnitsType)](ACadSharp.IO.SvgConfiguration.GetLineWeightValue(ACadSharp.LineWeightType,_ACadSharp.Types.Units.UnitsType)) | Get the value of the stroke-width in mm. | 
 

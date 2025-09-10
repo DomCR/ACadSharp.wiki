@@ -33,7 +33,7 @@
 | [IProxy](ACadSharp.IProxy) | Represents a proxy object containing custom data. | 
 | [ISeqendCollection](ACadSharp.ISeqendCollection) |  | 
 | [LineSpacingStyle](ACadSharp.LineSpacingStyle) |  | 
-| [LineweightType](ACadSharp.LineweightType) |  | 
+| [LineWeightType](ACadSharp.LineWeightType) |  | 
 | [MultiLeaderPathType](ACadSharp.MultiLeaderPathType) | Controls the way the leader is drawn. | 
 | [ObjectType](ACadSharp.ObjectType) | Some object types have fixed values, this enum contains the values for these objects. | 
 | [OnNameChangedArgs](ACadSharp.OnNameChangedArgs) |  | 

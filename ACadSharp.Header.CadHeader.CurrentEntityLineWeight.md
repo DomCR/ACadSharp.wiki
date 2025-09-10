@@ -14,10 +14,10 @@ System variable CELWEIGHT
 
 ```C#
 CadSystemVariableAttribute
-public LineweightType CurrentEntityLineWeight { get; set; }
+public LineWeightType CurrentEntityLineWeight { get; set; }
 ```
 
 ### Property Value
 
-LineweightType
+LineWeightType
 

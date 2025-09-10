@@ -37,7 +37,7 @@ public class CadHeader
 | `String` | [CurrentDimensionStyleName](ACadSharp.Header.CadHeader.CurrentDimensionStyleName) | Dimension style name. | 
 | `Color` | [CurrentEntityColor](ACadSharp.Header.CadHeader.CurrentEntityColor) | Current entity color number. | 
 | `Double` | [CurrentEntityLinetypeScale](ACadSharp.Header.CadHeader.CurrentEntityLinetypeScale) | Current entity linetype scale. | 
-| `LineweightType` | [CurrentEntityLineWeight](ACadSharp.Header.CadHeader.CurrentEntityLineWeight) | Line weight of new objects | 
+| `LineWeightType` | [CurrentEntityLineWeight](ACadSharp.Header.CadHeader.CurrentEntityLineWeight) | Line weight of new objects | 
 | `EntityPlotStyleType` | [CurrentEntityPlotStyle](ACadSharp.Header.CadHeader.CurrentEntityPlotStyle) | Plot style type of new objects | 
 | `Layer` | [CurrentLayer](ACadSharp.Header.CadHeader.CurrentLayer) | Gets the current layer associated with the document. If the document is null, returns the default layer. | 
 | `String` | [CurrentLayerName](ACadSharp.Header.CadHeader.CurrentLayerName) | Sets the current layer. | 
@@ -92,7 +92,7 @@ public class CadHeader
 | `Double` | [DimensionLineGap](ACadSharp.Header.CadHeader.DimensionLineGap) | Undocumented | 
 | `Double` | [DimensionLineIncrement](ACadSharp.Header.CadHeader.DimensionLineIncrement) | Dimension line increment | 
 | `String` | [DimensionLineType](ACadSharp.Header.CadHeader.DimensionLineType) | Undocumented | 
-| `LineweightType` | [DimensionLineWeight](ACadSharp.Header.CadHeader.DimensionLineWeight) | Dimension line lineweight | 
+| `LineWeightType` | [DimensionLineWeight](ACadSharp.Header.CadHeader.DimensionLineWeight) | Dimension line lineweight | 
 | `Double` | [DimensionMinusTolerance](ACadSharp.Header.CadHeader.DimensionMinusTolerance) | Minus tolerance | 
 | `Double` | [DimensionMzf](ACadSharp.Header.CadHeader.DimensionMzf) | Undocumented | 
 | `String` | [DimensionMzs](ACadSharp.Header.CadHeader.DimensionMzs) | Undocumented | 
@@ -147,7 +147,7 @@ public class CadHeader
 | `Int16` | [EndCaps](ACadSharp.Header.CadHeader.EndCaps) | Line weight end-caps setting for new objects | 
 | `ObjectSortingFlags` | [EntitySortingFlags](ACadSharp.Header.CadHeader.EntitySortingFlags) | Controls the object sorting methods | 
 | `Boolean` | [ExtendedNames](ACadSharp.Header.CadHeader.ExtendedNames) | Controls symbol table naming | 
-| `LineweightType` | [ExtensionLineWeight](ACadSharp.Header.CadHeader.ExtensionLineWeight) | Extension line lineweight | 
+| `LineWeightType` | [ExtensionLineWeight](ACadSharp.Header.CadHeader.ExtensionLineWeight) | Extension line lineweight | 
 | `XClipFrameType` | [ExternalReferenceClippingBoundaryType](ACadSharp.Header.CadHeader.ExternalReferenceClippingBoundaryType) | Determines whether xref clipping boundaries are visible or plotted in the current drawing. | 
 | `Double` | [FacetResolution](ACadSharp.Header.CadHeader.FacetResolution) | Adjusts the smoothness of shaded and rendered objects, rendered shadows, and objects with hidden lines removed. | 
 | `Double` | [FilletRadius](ACadSharp.Header.CadHeader.FilletRadius) | Stores the current fillet radius for 2D objects. | 

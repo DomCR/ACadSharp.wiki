@@ -19,7 +19,7 @@
 | [Layer](ACadSharp.Tables.Layer) | Represents a <see cref="T:ACadSharp.Tables.Layer" /> entry | 
 | [LayerFlags](ACadSharp.Tables.LayerFlags) | Standard layer flags (bit-coded values). | 
 | [LineType](ACadSharp.Tables.LineType) | Represents a <see cref="T:ACadSharp.Tables.LineType" /> entry. | 
-| [LinetypeShapeFlags](ACadSharp.Tables.LinetypeShapeFlags) | Represents a line type complex element type. | 
+| [LineTypeShapeFlags](ACadSharp.Tables.LineTypeShapeFlags) | Represents a line type complex element type. | 
 | [StandardFlags](ACadSharp.Tables.StandardFlags) | Standard flags for tables | 
 | [StyleFlags](ACadSharp.Tables.StyleFlags) | Standard layer flags (bit-coded values). | 
 | [TableEntry](ACadSharp.Tables.TableEntry) |  | 

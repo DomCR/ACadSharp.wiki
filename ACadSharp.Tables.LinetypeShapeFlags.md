@@ -1,4 +1,4 @@
-# LinetypeShapeFlags Class
+# LineTypeShapeFlags Class
 
 Represents a line type complex element type.
 
@@ -11,6 +11,6 @@ Represents a line type complex element type.
 ```C#
 FlagsAttribute
 [Flags]
-public sealedenum LinetypeShapeFlags
+public sealedenum LineTypeShapeFlags
 ```
 

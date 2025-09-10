@@ -21,8 +21,8 @@ public interface IEntity
 | `Layer` | [Layer](ACadSharp.Entities.IEntity.Layer) | Specifies the layer for an object. | 
 | `LineType` | [LineType](ACadSharp.Entities.IEntity.LineType) | Linetype name (present if not BYLAYER).
 The special name BYBLOCK indicates a floating linetype (optional) | 
-| `Double` | [LinetypeScale](ACadSharp.Entities.IEntity.LinetypeScale) | Linetype scale for this entity. | 
-| `LineweightType` | [LineWeight](ACadSharp.Entities.IEntity.LineWeight) | Specifies the lineweight of an individual object or the default lineweight for the drawing. | 
+| `Double` | [LineTypeScale](ACadSharp.Entities.IEntity.LineTypeScale) | Linetype scale for this entity. | 
+| `LineWeightType` | [LineWeight](ACadSharp.Entities.IEntity.LineWeight) | Specifies the lineweight of an individual object or the default lineweight for the drawing. | 
 | `Material` | [Material](ACadSharp.Entities.IEntity.Material) | Material object (present if not BYLAYER) | 
 | `Transparency` | [Transparency](ACadSharp.Entities.IEntity.Transparency) | Transparency value. | 
 
@@ -32,6 +32,6 @@ The special name BYBLOCK indicates a floating linetype (optional) |
 | :-: | :- | :- | 
 | `Color` | [GetActiveColor](ACadSharp.Entities.IEntity.GetActiveColor) | Get the active color for the entity, process the colors like <see cref="P:ACadSharp.Color.ByBlock" /> and <see cref="P:ACadSharp.Color.ByLayer" />. | 
 | `LineType` | [GetActiveLineType](ACadSharp.Entities.IEntity.GetActiveLineType) |  | 
-| `LineweightType` | [GetActiveLineWeightType](ACadSharp.Entities.IEntity.GetActiveLineWeightType) | Get the active line weight for the entity, process the line weights like <see cref="!:LineWeightType.ByBlock" /> and <see cref="!:LineWeightType.ByLayer" />. | 
+| `LineWeightType` | [GetActiveLineWeightType](ACadSharp.Entities.IEntity.GetActiveLineWeightType) | Get the active line weight for the entity, process the line weights like <see cref="F:ACadSharp.LineWeightType.ByBlock" /> and <see cref="F:ACadSharp.LineWeightType.ByLayer" />. | 
 | `Void` | [MatchProperties(ACadSharp.Entities.IEntity)](ACadSharp.Entities.IEntity.MatchProperties(ACadSharp.Entities.IEntity)) | Match the properties of this entity with another entity. | 
 

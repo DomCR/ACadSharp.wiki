@@ -1,4 +1,4 @@
-# LineweightType Class
+# LineWeightType Class
 
 
 
@@ -9,6 +9,6 @@
 **C#**
 
 ```C#
-public sealedenum LineweightType
+public sealedenum LineWeightType
 ```
 

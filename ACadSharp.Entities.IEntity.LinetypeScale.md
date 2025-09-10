@@ -1,4 +1,4 @@
-# LinetypeScale Property
+# LineTypeScale Property
 
 Linetype scale for this entity.
 
@@ -13,7 +13,7 @@ This must be a positive, non-negative number.
 **C#**
 
 ```C#
-public Double LinetypeScale { get; set; }
+public Double LineTypeScale { get; set; }
 ```
 
 ### Property Value

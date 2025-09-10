@@ -52,7 +52,7 @@ the end of the dogleg and the text label or the content block. |
 | `LeaderDrawOrderType` | [LeaderDrawOrder](ACadSharp.Objects.MultiLeaderStyle.LeaderDrawOrder) | DrawLeaderOrder Type | 
 | `LineType` | [LeaderLineType](ACadSharp.Objects.MultiLeaderStyle.LeaderLineType) | Gets or sets a <see cref="T:ACadSharp.Tables.LineType" /> object specifying line-type properties for the
 musltileader. This setting applies for all leader lines of the multileader. | 
-| `LineweightType` | [LeaderLineWeight](ACadSharp.Objects.MultiLeaderStyle.LeaderLineWeight) | Gets or sets a value specifying the lineweight to be applied to all leader lines of the multileader. | 
+| `LineWeightType` | [LeaderLineWeight](ACadSharp.Objects.MultiLeaderStyle.LeaderLineWeight) | Gets or sets a value specifying the lineweight to be applied to all leader lines of the multileader. | 
 | `Color` | [LineColor](ACadSharp.Objects.MultiLeaderStyle.LineColor) | Gets or sets color to be applied all leader lines of the multileader. | 
 | `Int32` | [MaxLeaderSegmentsPoints](ACadSharp.Objects.MultiLeaderStyle.MaxLeaderSegmentsPoints) | Gets or sets the max number of segments when a new leader is being created for a multileader. | 
 | `MultiLeaderDrawOrderType` | [MultiLeaderDrawOrder](ACadSharp.Objects.MultiLeaderStyle.MultiLeaderDrawOrder) | DrawMLeaderOrder Type | 

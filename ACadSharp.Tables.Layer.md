@@ -27,7 +27,7 @@ public class Layer
 | `LayerFlags` | [Flags](ACadSharp.Tables.Layer.Flags) | Layer state flags. | 
 | `Boolean` | [IsOn](ACadSharp.Tables.Layer.IsOn) | Indicates if the Layer is visible in the model | 
 | `LineType` | [LineType](ACadSharp.Tables.Layer.LineType) | The line type of an object. The default line type is the line type of the layer (ByLayer). | 
-| `LineweightType` | [LineWeight](ACadSharp.Tables.Layer.LineWeight) | Specifies the line weight of an individual object or the default line weight for the drawing. | 
+| `LineWeightType` | [LineWeight](ACadSharp.Tables.Layer.LineWeight) | Specifies the line weight of an individual object or the default line weight for the drawing. | 
 | `Material` | [Material](ACadSharp.Tables.Layer.Material) | Hard-pointer ID/handle to Material object | 
 | `String` | [ObjectName](ACadSharp.Tables.Layer.ObjectName) |  | 
 | `ObjectType` | [ObjectType](ACadSharp.Tables.Layer.ObjectType) |  | 

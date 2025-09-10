@@ -9,10 +9,10 @@ Specifies the lineweight of an individual object or the default lineweight for t
 **C#**
 
 ```C#
-public LineweightType LineWeight { get; set; }
+public LineWeightType LineWeight { get; set; }
 ```
 
 ### Property Value
 
-LineweightType
+LineWeightType
 

@@ -11,12 +11,12 @@ Assigns line weight to dimension lines
 
 ```C#
 DxfCodeValueAttribute
-public LineweightType DimensionLineWeight { get; set; }
+public LineWeightType DimensionLineWeight { get; set; }
 ```
 
 ### Property Value
 
-LineweightType
+LineWeightType
 
 ## Value
 

@@ -1,6 +1,6 @@
 # DefaultLineWeight Property
 
-Weight value for the <see cref="F:ACadSharp.LineweightType.Default" />. 
+Weight value for the <see cref="F:ACadSharp.LineWeightType.Default" />. 
 
 ## Definition
 

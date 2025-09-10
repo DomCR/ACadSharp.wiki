@@ -23,10 +23,10 @@ The value for all leader lines can be overridden for each individual leader line
 
 ```C#
 DxfCodeValueAttribute
-public LineweightType LeaderLineWeight { get; set; }
+public LineWeightType LeaderLineWeight { get; set; }
 ```
 
 ### Property Value
 
-LineweightType
+LineWeightType
 

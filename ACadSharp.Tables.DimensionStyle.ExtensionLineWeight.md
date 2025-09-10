@@ -11,12 +11,12 @@ Assigns line weight to extension lines
 
 ```C#
 DxfCodeValueAttribute
-public LineweightType ExtensionLineWeight { get; set; }
+public LineWeightType ExtensionLineWeight { get; set; }
 ```
 
 ### Property Value
 
-LineweightType
+LineWeightType
 
 ## Value
 

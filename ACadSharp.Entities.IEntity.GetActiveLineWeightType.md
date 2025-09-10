@@ -1,6 +1,6 @@
 # GetActiveLineWeightType Method
 
-Get the active line weight for the entity, process the line weights like <see cref="!:LineWeightType.ByBlock" /> and <see cref="!:LineWeightType.ByLayer" />.
+Get the active line weight for the entity, process the line weights like <see cref="F:ACadSharp.LineWeightType.ByBlock" /> and <see cref="F:ACadSharp.LineWeightType.ByLayer" />.
 
 ## Definition
 
@@ -9,10 +9,10 @@ Get the active line weight for the entity, process the line weights like <see cr
 **C#**
 
 ```C#
-public LineweightType GetActiveLineWeightType
+public LineWeightType GetActiveLineWeightType
 ```
 
 ### Return Value
 
-LineweightType
+LineWeightType
 

@@ -14,10 +14,10 @@ System variable DIMLWE
 
 ```C#
 CadSystemVariableAttribute
-public LineweightType ExtensionLineWeight { get; set; }
+public LineWeightType ExtensionLineWeight { get; set; }
 ```
 
 ### Property Value
 
-LineweightType
+LineWeightType
 

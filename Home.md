@@ -1,6 +1,6 @@
 # ACadSharp
 
-ACadSharp 3.1.32 Library
+ACadSharp 3.2.0 Library
 
 C# library to read/write cad files like dxf/dwg.
 
@@ -41,7 +41,7 @@ C# library to read/write cad files like dxf/dwg.
 | [IProxy](ACadSharp.IProxy) | Represents a proxy object containing custom data. | 
 | [ISeqendCollection](ACadSharp.ISeqendCollection) |  | 
 | [LineSpacingStyle](ACadSharp.LineSpacingStyle) |  | 
-| [LineweightType](ACadSharp.LineweightType) |  | 
+| [LineWeightType](ACadSharp.LineWeightType) |  | 
 | [MultiLeaderPathType](ACadSharp.MultiLeaderPathType) | Controls the way the leader is drawn. | 
 | [ObjectType](ACadSharp.ObjectType) | Some object types have fixed values, this enum contains the values for these objects. | 
 | [OnNameChangedArgs](ACadSharp.OnNameChangedArgs) |  | 
@@ -406,7 +406,7 @@ objects. |
 | [Layer](ACadSharp.Tables.Layer) | Represents a <see cref="T:ACadSharp.Tables.Layer" /> entry | 
 | [LayerFlags](ACadSharp.Tables.LayerFlags) | Standard layer flags (bit-coded values). | 
 | [LineType](ACadSharp.Tables.LineType) | Represents a <see cref="T:ACadSharp.Tables.LineType" /> entry. | 
-| [LinetypeShapeFlags](ACadSharp.Tables.LinetypeShapeFlags) | Represents a line type complex element type. | 
+| [LineTypeShapeFlags](ACadSharp.Tables.LineTypeShapeFlags) | Represents a line type complex element type. | 
 | [StandardFlags](ACadSharp.Tables.StandardFlags) | Standard flags for tables | 
 | [StyleFlags](ACadSharp.Tables.StyleFlags) | Standard layer flags (bit-coded values). | 
 | [TableEntry](ACadSharp.Tables.TableEntry) |  | 

@@ -23,8 +23,8 @@ public abstractclass Entity
 | `Layer` | [Layer](ACadSharp.Entities.Entity.Layer) | Specifies the layer for an object. | 
 | `LineType` | [LineType](ACadSharp.Entities.Entity.LineType) | Linetype name (present if not BYLAYER).
 The special name BYBLOCK indicates a floating linetype (optional) | 
-| `Double` | [LinetypeScale](ACadSharp.Entities.Entity.LinetypeScale) | Linetype scale for this entity. | 
-| `LineweightType` | [LineWeight](ACadSharp.Entities.Entity.LineWeight) | Specifies the lineweight of an individual object or the default lineweight for the drawing. | 
+| `Double` | [LineTypeScale](ACadSharp.Entities.Entity.LineTypeScale) | Linetype scale for this entity. | 
+| `LineWeightType` | [LineWeight](ACadSharp.Entities.Entity.LineWeight) | Specifies the lineweight of an individual object or the default lineweight for the drawing. | 
 | `Material` | [Material](ACadSharp.Entities.Entity.Material) | Material object (present if not BYLAYER) | 
 | `String` | [SubclassMarker](ACadSharp.Entities.Entity.SubclassMarker) |  | 
 | `Transparency` | [Transparency](ACadSharp.Entities.Entity.Transparency) | Transparency value. | 
@@ -41,7 +41,7 @@ The special name BYBLOCK indicates a floating linetype (optional) |
 | `CadObject` | [Clone](ACadSharp.Entities.Entity.Clone) |  | 
 | `Color` | [GetActiveColor](ACadSharp.Entities.Entity.GetActiveColor) | Get the active color for the entity, process the colors like <see cref="P:ACadSharp.Color.ByBlock" /> and <see cref="P:ACadSharp.Color.ByLayer" />. | 
 | `LineType` | [GetActiveLineType](ACadSharp.Entities.Entity.GetActiveLineType) |  | 
-| `LineweightType` | [GetActiveLineWeightType](ACadSharp.Entities.Entity.GetActiveLineWeightType) | Get the active line weight for the entity, process the line weights like <see cref="!:LineWeightType.ByBlock" /> and <see cref="!:LineWeightType.ByLayer" />. | 
+| `LineWeightType` | [GetActiveLineWeightType](ACadSharp.Entities.Entity.GetActiveLineWeightType) | Get the active line weight for the entity, process the line weights like <see cref="F:ACadSharp.LineWeightType.ByBlock" /> and <see cref="F:ACadSharp.LineWeightType.ByLayer" />. | 
 | `BoundingBox` | [GetBoundingBox](ACadSharp.Entities.Entity.GetBoundingBox) | Gets the bounding box aligned with the axis XYZ that occupies this entity. | 
 | `Void` | [MatchProperties(ACadSharp.Entities.IEntity)](ACadSharp.Entities.Entity.MatchProperties(ACadSharp.Entities.IEntity)) |  | 
 

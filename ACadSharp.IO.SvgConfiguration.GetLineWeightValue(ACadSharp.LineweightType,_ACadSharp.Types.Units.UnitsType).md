@@ -1,4 +1,4 @@
-# GetLineWeightValue(ACadSharp.LineweightType, ACadSharp.Types.Units.UnitsType) Method
+# GetLineWeightValue(ACadSharp.LineWeightType, ACadSharp.Types.Units.UnitsType) Method
 
 Get the value of the stroke-width in mm.
 
@@ -9,7 +9,7 @@ Get the value of the stroke-width in mm.
 **C#**
 
 ```C#
-public Double GetLineWeightValue(ACadSharp.LineweightType, ACadSharp.Types.Units.UnitsType)
+public Double GetLineWeightValue(ACadSharp.LineWeightType, ACadSharp.Types.Units.UnitsType)
 ```
 
 ### Return Value

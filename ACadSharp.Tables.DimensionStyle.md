@@ -87,7 +87,7 @@ accommodate dimension text
 (see DIMGAP System Variable). | 
 | `Double` | [DimensionLineIncrement](ACadSharp.Tables.DimensionStyle.DimensionLineIncrement) | Controls the spacing of the dimension lines in baseline dimensions
 (see DIMDLI System Variable). | 
-| `LineweightType` | [DimensionLineWeight](ACadSharp.Tables.DimensionStyle.DimensionLineWeight) | Assigns line weight to dimension lines
+| `LineWeightType` | [DimensionLineWeight](ACadSharp.Tables.DimensionStyle.DimensionLineWeight) | Assigns line weight to dimension lines
 (see DIMLWD System Variable). | 
 | `TextArrowFitType` | [DimensionTextArrowFit](ACadSharp.Tables.DimensionStyle.DimensionTextArrowFit) | Determines how dimension text and arrows are arranged when space is not sufficient
 to place both within the extension lines.
@@ -99,7 +99,7 @@ to place both within the extension lines.
 (see DIMEXE System Variable). | 
 | `Double` | [ExtensionLineOffset](ACadSharp.Tables.DimensionStyle.ExtensionLineOffset) | Specifies how far extension lines are offset from origin points
 (see DIMEXO System Variable). | 
-| `LineweightType` | [ExtensionLineWeight](ACadSharp.Tables.DimensionStyle.ExtensionLineWeight) | Assigns line weight to extension lines
+| `LineWeightType` | [ExtensionLineWeight](ACadSharp.Tables.DimensionStyle.ExtensionLineWeight) | Assigns line weight to extension lines
 (see DIMLWE System Variable). | 
 | `Double` | [FixedExtensionLineLength](ACadSharp.Tables.DimensionStyle.FixedExtensionLineLength) | Sets the total length of the extension lines starting from the dimension line
 toward the dimension origin

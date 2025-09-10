@@ -74,7 +74,7 @@ when the <see cref="F:ACadSharp.Entities.MultiLeaderPropertyOverrideFlags.Landin
 This property overrides the value from <see cref="T:ACadSharp.Objects.MultiLeaderStyle" />
 when the <see cref="F:ACadSharp.Entities.MultiLeaderPropertyOverrideFlags.LeaderLineType" /> flag is set in the
 <see cref="P:ACadSharp.Entities.MultiLeader.PropertyOverrideFlags" /> property. | 
-| `LineweightType` | [LeaderLineWeight](ACadSharp.Entities.MultiLeader.LeaderLineWeight) | Gets or sets a value specifying the line weight to be applied to all leader lines of this
+| `LineWeightType` | [LeaderLineWeight](ACadSharp.Entities.MultiLeader.LeaderLineWeight) | Gets or sets a value specifying the line weight to be applied to all leader lines of this
 <see cref="T:ACadSharp.Entities.MultiLeader" /> (see <see cref="P:ACadSharp.Objects.MultiLeaderStyle.LeaderLineWeight" />).
 This property overrides the value from <see cref="T:ACadSharp.Objects.MultiLeaderStyle" />
 when the <see cref="F:ACadSharp.Entities.MultiLeaderPropertyOverrideFlags.LeaderLineWeight" /> flag is set in the

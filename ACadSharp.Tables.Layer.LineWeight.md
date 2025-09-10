@@ -10,10 +10,10 @@ Specifies the line weight of an individual object or the default line weight for
 
 ```C#
 DxfCodeValueAttribute
-public LineweightType LineWeight { get; set; }
+public LineWeightType LineWeight { get; set; }
 ```
 
 ### Property Value
 
-LineweightType
+LineWeightType
 
