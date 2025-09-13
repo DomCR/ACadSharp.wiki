@@ -1,6 +1,6 @@
 # Clone Method
 
-
+Clones the current pattern.
 
 ## Definition
 

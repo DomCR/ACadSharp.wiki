@@ -1,6 +1,6 @@
 # PatternScale Property
 
-Hatch pattern scale or spacing(pattern fill only)
+Hatch pattern scale or spacing(pattern fill only).
 
 ## Definition
 
