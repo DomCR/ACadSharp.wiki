@@ -1,6 +1,10 @@
 # Index1 Property
 
-Vert index BS 71 1 - based vertex index(see DXF doc)
+Index 1 of the face.
+
+## Remarks
+
+The start value for indexes is 1, if 0 the index will not take an effect.
 
 ## Definition
 

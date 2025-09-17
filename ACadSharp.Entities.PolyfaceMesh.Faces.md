@@ -1,6 +1,6 @@
 # Faces Property
 
-
+Face records with the triangle indexes.
 
 ## Definition
 

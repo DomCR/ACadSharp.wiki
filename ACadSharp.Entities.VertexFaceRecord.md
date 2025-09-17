@@ -1,6 +1,6 @@
 # VertexFaceRecord Class
 
-Represents a <see cref="T:ACadSharp.Entities.VertexFaceRecord" /> entity
+Represents a <see cref="T:ACadSharp.Entities.VertexFaceRecord" /> entity.
 
 ## Remarks
 
@@ -23,10 +23,10 @@ public class VertexFaceRecord
 
 | Returns | Name | Summary | 
 | :-: | :- | :- | 
-| `Int16` | [Index1](ACadSharp.Entities.VertexFaceRecord.Index1) | Vert index BS 71 1 - based vertex index(see DXF doc) | 
-| `Int16` | [Index2](ACadSharp.Entities.VertexFaceRecord.Index2) | Vert index BS 72 1 - based vertex index(see DXF doc) | 
-| `Int16` | [Index3](ACadSharp.Entities.VertexFaceRecord.Index3) | Vert index BS 73 1 - based vertex index(see DXF doc) | 
-| `Int16` | [Index4](ACadSharp.Entities.VertexFaceRecord.Index4) | Vert index BS 74 1 - based vertex index(see DXF doc) | 
+| `Int16` | [Index1](ACadSharp.Entities.VertexFaceRecord.Index1) | Index 1 of the face. | 
+| `Int16` | [Index2](ACadSharp.Entities.VertexFaceRecord.Index2) | Index 2 of the face. | 
+| `Int16` | [Index3](ACadSharp.Entities.VertexFaceRecord.Index3) | Index 3 of the face. | 
+| `Int16` | [Index4](ACadSharp.Entities.VertexFaceRecord.Index4) | Index 4 of the face. | 
 | `ObjectType` | [ObjectType](ACadSharp.Entities.VertexFaceRecord.ObjectType) |  | 
 | `String` | [SubclassMarker](ACadSharp.Entities.VertexFaceRecord.SubclassMarker) |  | 
 

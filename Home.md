@@ -1,6 +1,6 @@
 # ACadSharp
 
-ACadSharp 3.2.4 Library
+ACadSharp 3.2.5 Library
 
 C# library to read/write cad files like dxf/dwg.
 
@@ -190,7 +190,7 @@ relative to the landing point. |
 | [Vertex2D](ACadSharp.Entities.Vertex2D) | Represents a <see cref="T:ACadSharp.Entities.Vertex2D" /> entity | 
 | [Vertex3D](ACadSharp.Entities.Vertex3D) | Represents a <see cref="T:ACadSharp.Entities.Vertex3D" /> entity | 
 | [VertexFaceMesh](ACadSharp.Entities.VertexFaceMesh) | Represents a <see cref="T:ACadSharp.Entities.VertexFaceMesh" /> entity | 
-| [VertexFaceRecord](ACadSharp.Entities.VertexFaceRecord) | Represents a <see cref="T:ACadSharp.Entities.VertexFaceRecord" /> entity | 
+| [VertexFaceRecord](ACadSharp.Entities.VertexFaceRecord) | Represents a <see cref="T:ACadSharp.Entities.VertexFaceRecord" /> entity. | 
 | [VertexFlags](ACadSharp.Entities.VertexFlags) | Defines the vertex flags. | 
 | [VerticalAlignmentType](ACadSharp.Entities.VerticalAlignmentType) | Text vertical justification. | 
 | [Viewport](ACadSharp.Entities.Viewport) | Represents a <see cref="T:ACadSharp.Entities.Viewport" /> entity. | 
