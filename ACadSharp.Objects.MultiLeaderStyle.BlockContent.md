@@ -6,7 +6,7 @@ to be drawn as content for the multileader.
 ## Remarks
 
 <para>
-Thw standard content block can be overridden by the <see cref="P:ACadSharp.Objects.MultiLeaderAnnotContext.BlockContent" />
+Thw standard content block can be overridden by the <see cref="P:ACadSharp.Objects.MultiLeaderObjectContextData.BlockContent" />
 property when the <see cref="F:ACadSharp.Entities.MultiLeaderPropertyOverrideFlags.BlockContent" /> flag is set in the
 <see cref="P:ACadSharp.Entities.MultiLeader.PropertyOverrideFlags" /> property.
 </para>

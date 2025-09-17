@@ -8,8 +8,8 @@ The scale factor is applied by AutoCAD.
 
 ## Remarks
 
-This property is also exposed by the <see cref="T:ACadSharp.Objects.MultiLeaderAnnotContext" /> class. Values
-should be equal, the value <see cref="P:ACadSharp.Objects.MultiLeaderAnnotContext.ScaleFactor" /> is
+This property is also exposed by the <see cref="T:ACadSharp.Objects.MultiLeaderObjectContextData" /> class. Values
+should be equal, the value <see cref="P:ACadSharp.Objects.MultiLeaderObjectContextData.ScaleFactor" /> is
 assumed to be relevant.
 
 ## Definition

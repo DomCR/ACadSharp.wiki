@@ -53,7 +53,8 @@ when the <see cref="F:ACadSharp.Entities.MultiLeaderPropertyOverrideFlags.BlockC
 <see cref="P:ACadSharp.Entities.MultiLeader.PropertyOverrideFlags" /> property). | 
 | `LeaderContentType` | [ContentType](ACadSharp.Entities.MultiLeader.ContentType) | Gets or sets a value indicating whether the content of this <see cref="T:ACadSharp.Entities.MultiLeader" />
 is a text label, a content block, or a tolerance. | 
-| `MultiLeaderAnnotContext` | [ContextData](ACadSharp.Entities.MultiLeader.ContextData) | Contains the multileader content (block/text) and the leaders. | 
+| `MultiLeaderObjectContextData` | [ContextData](ACadSharp.Entities.MultiLeader.ContextData) | Gets the embedded <see cref="T:ACadSharp.Objects.MultiLeaderObjectContextData" /> object
+contains the multileader content (block/text) and the leaders. | 
 | `Boolean` | [EnableAnnotationScale](ACadSharp.Entities.MultiLeader.EnableAnnotationScale) | Enable Annotation Scale | 
 | `Boolean` | [EnableDogleg](ACadSharp.Entities.MultiLeader.EnableDogleg) | Gets or sets a value indicating that leader lines of this <see cref="T:ACadSharp.Entities.MultiLeader" />
 are to be drawn with a dogleg (see <see cref="P:ACadSharp.Objects.MultiLeaderStyle.EnableDogleg" />).
@@ -94,7 +95,7 @@ when the <see cref="F:ACadSharp.Entities.MultiLeaderPropertyOverrideFlags.PathTy
 | `MultiLeaderPropertyOverrideFlags` | [PropertyOverrideFlags](ACadSharp.Entities.MultiLeader.PropertyOverrideFlags) | Gets or sets a value containing a list of flags indicating which multileader
 properties specified by the associated <see cref="T:ACadSharp.Objects.MultiLeaderStyle" />
 are to be overridden by properties specified by this <see cref="T:ACadSharp.Entities.MultiLeader" />
-or the attached <see cref="T:ACadSharp.Objects.MultiLeaderAnnotContext" />. | 
+or the attached <see cref="T:ACadSharp.Objects.MultiLeaderObjectContextData" />. | 
 | `Double` | [ScaleFactor](ACadSharp.Entities.MultiLeader.ScaleFactor) | Gets or sets a scale factor (see <see cref="P:ACadSharp.Objects.MultiLeaderStyle.ScaleFactor" />).
 This property overrides the value from <see cref="T:ACadSharp.Objects.MultiLeaderStyle" />
 when the <see cref="F:ACadSharp.Entities.MultiLeaderPropertyOverrideFlags.ScaleFactor" /> flag is set (see

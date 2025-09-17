@@ -8,9 +8,9 @@ when the <see cref="F:ACadSharp.Entities.MultiLeaderPropertyOverrideFlags.TextSt
 
 ## Remarks
 
-This property is also exposed by the <see cref="T:ACadSharp.Objects.MultiLeaderAnnotContext" /> class
-(<see cref="P:ACadSharp.Objects.MultiLeaderAnnotContext.TextStyle" />).
-Values should be equal, the <see cref="P:ACadSharp.Objects.MultiLeaderAnnotContext.TextStyle" />
+This property is also exposed by the <see cref="T:ACadSharp.Objects.MultiLeaderObjectContextData" /> class
+(<see cref="P:ACadSharp.Objects.MultiLeaderObjectContextData.TextStyle" />).
+Values should be equal, the <see cref="P:ACadSharp.Objects.MultiLeaderObjectContextData.TextStyle" />
 is assumed to be used.
 
 ## Definition

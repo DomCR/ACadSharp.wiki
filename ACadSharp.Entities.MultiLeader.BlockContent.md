@@ -8,8 +8,8 @@ when the <see cref="F:ACadSharp.Entities.MultiLeaderPropertyOverrideFlags.BlockC
 
 ## Remarks
 
-This property is also exposed by the <see cref="T:ACadSharp.Objects.MultiLeaderAnnotContext" /> class. Values
-should be equal, the value <see cref="P:ACadSharp.Objects.MultiLeaderAnnotContext.BlockContent" /> is
+This property is also exposed by the <see cref="T:ACadSharp.Objects.MultiLeaderObjectContextData" /> class. Values
+should be equal, the value <see cref="P:ACadSharp.Objects.MultiLeaderObjectContextData.BlockContent" /> is
 assumed to be used.
 
 ## Definition

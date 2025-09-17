@@ -11,9 +11,9 @@ the DXF reference as <i>Text Attachments point</i>.
 <para>
 This property is also exposed by the <see cref="T:ACadSharp.Entities.MultiLeader" /> class
 (<see cref="P:ACadSharp.Entities.MultiLeader.TextAttachmentPoint" />).
-The <see cref="P:ACadSharp.Objects.MultiLeaderAnnotContext.TextAttachmentPoint" /> property always has the same value
-and seems to have the respective value as <see cref="P:ACadSharp.Objects.MultiLeaderAnnotContext.TextAlignment" />.
-The <see cref="P:ACadSharp.Objects.MultiLeaderAnnotContext.TextAttachmentPoint" /> property is to be used.
+The <see cref="P:ACadSharp.Objects.MultiLeaderObjectContextData.TextAttachmentPoint" /> property always has the same value
+and seems to have the respective value as <see cref="P:ACadSharp.Objects.MultiLeaderObjectContextData.TextAlignment" />.
+The <see cref="P:ACadSharp.Objects.MultiLeaderObjectContextData.TextAttachmentPoint" /> property is to be used.
 </para>
 
 ## Definition

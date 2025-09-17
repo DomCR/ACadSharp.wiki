@@ -1,6 +1,6 @@
 # LandingDistance Property
 
-Gets or sets the landing distance, i.e. the length of the dogleg. 
+Gets or sets the landing distance, i.e. the length of the dogleg.
 
 ## Remarks
 

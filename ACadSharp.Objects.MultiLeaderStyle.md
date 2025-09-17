@@ -46,7 +46,7 @@ with this <see cref="T:ACadSharp.Objects.MultiLeaderStyle" />. |
 | `Double` | [FirstSegmentAngleConstraint](ACadSharp.Objects.MultiLeaderStyle.FirstSegmentAngleConstraint) | Gets or sets a snap angle value for the first leader segment when a leader line
 is being created for the mutileader. | 
 | `Boolean` | [IsAnnotative](ACadSharp.Objects.MultiLeaderStyle.IsAnnotative) | Is Annotative | 
-| `Double` | [LandingDistance](ACadSharp.Objects.MultiLeaderStyle.LandingDistance) | Gets or sets the landing distance, i.e. the length of the dogleg.  | 
+| `Double` | [LandingDistance](ACadSharp.Objects.MultiLeaderStyle.LandingDistance) | Gets or sets the landing distance, i.e. the length of the dogleg. | 
 | `Double` | [LandingGap](ACadSharp.Objects.MultiLeaderStyle.LandingGap) | Gets or sets the landing gap. This is the distance between the leader end point or, if present,
 the end of the dogleg and the text label or the content block. | 
 | `LeaderDrawOrderType` | [LeaderDrawOrder](ACadSharp.Objects.MultiLeaderStyle.LeaderDrawOrder) | DrawLeaderOrder Type | 
@@ -69,7 +69,7 @@ is being created for the mutileader. |
 | `String` | [SubclassMarker](ACadSharp.Objects.MultiLeaderStyle.SubclassMarker) |  | 
 | `Boolean` | [TextAlignAlwaysLeft](ACadSharp.Objects.MultiLeaderStyle.TextAlignAlwaysLeft) | Text Align Always Left | 
 | `TextAlignmentType` | [TextAlignment](ACadSharp.Objects.MultiLeaderStyle.TextAlignment) | Gets or sets the text alignment, i.e. the alignment of text lines if the a multiline
-text label, relative to the <see cref="P:ACadSharp.Objects.MultiLeaderAnnotContext.TextLocation" />. | 
+text label, relative to the <see cref="P:ACadSharp.Objects.MultiLeaderObjectContextData.TextLocation" />. | 
 | `TextAngleType` | [TextAngle](ACadSharp.Objects.MultiLeaderStyle.TextAngle) | Gets or sets a value indicating the text angle. | 
 | `TextAttachmentDirectionType` | [TextAttachmentDirection](ACadSharp.Objects.MultiLeaderStyle.TextAttachmentDirection) | Gets or sets the Text attachment direction for text or block contents, rename?
 This property defines whether the leaders attach to the left/right of the content block/text,
@@ -79,7 +79,7 @@ This value controls the position of the connection point of the leader
 attached to the bottom of the text label. | 
 | `Color` | [TextColor](ACadSharp.Objects.MultiLeaderStyle.TextColor) | Gest or sets the color for the text label of the multileader. | 
 | `Boolean` | [TextFrame](ACadSharp.Objects.MultiLeaderStyle.TextFrame) | Gets or sets a value indicating that the text label is to be drawn with a frame. | 
-| `Double` | [TextHeight](ACadSharp.Objects.MultiLeaderStyle.TextHeight) | Gest or sets the text height for the text label of the multileader. | 
+| `Double` | [TextHeight](ACadSharp.Objects.MultiLeaderStyle.TextHeight) | Gets or sets the text height for the text label of the multileader. | 
 | `TextAttachmentType` | [TextLeftAttachment](ACadSharp.Objects.MultiLeaderStyle.TextLeftAttachment) | Gets or sets the Text Left Attachment Type.
 This value controls the position of the connection point of the leader
 attached to the left side of the text label. | 

@@ -6,7 +6,7 @@ Gets or sets the scale factor for the <see cref="P:ACadSharp.Objects.MultiLeader
 ## Remarks
 
 <para>
-This value can be overridden by the <see cref="P:ACadSharp.Objects.MultiLeaderAnnotContext.ScaleFactor" /> property
+This value can be overridden by the <see cref="P:ACadSharp.Objects.MultiLeaderObjectContextData.ScaleFactor" /> property
 when the <see cref="F:ACadSharp.Entities.MultiLeaderPropertyOverrideFlags.ScaleFactor" /> flag is set in the
 <see cref="P:ACadSharp.Entities.MultiLeader.PropertyOverrideFlags" /> property.
 </para>

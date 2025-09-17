@@ -9,12 +9,12 @@ when the <see cref="F:ACadSharp.Entities.MultiLeaderPropertyOverrideFlags.Arrowh
 
 <para>
 The value for all leader lines can be overridden for each individual leader line by the
-<see cref="P:ACadSharp.Objects.MultiLeaderAnnotContext.LeaderLine.ArrowheadSize" /> property when the
+<see cref="P:ACadSharp.Objects.MultiLeaderObjectContextData.LeaderLine.ArrowheadSize" /> property when the
 <see cref="F:ACadSharp.Objects.LeaderLinePropertOverrideFlags.ArrowheadSize" /> flag is set in the
-<see cref="P:ACadSharp.Objects.MultiLeaderAnnotContext.LeaderLine.OverrideFlags" /> property.
+<see cref="P:ACadSharp.Objects.MultiLeaderObjectContextData.LeaderLine.OverrideFlags" /> property.
 </para><para>
-This property is also exposed by the <see cref="T:ACadSharp.Objects.MultiLeaderAnnotContext" /> class. Values
-should be equal, the value <see cref="P:ACadSharp.Objects.MultiLeaderAnnotContext.ArrowheadSize" /> is
+This property is also exposed by the <see cref="T:ACadSharp.Objects.MultiLeaderObjectContextData" /> class. Values
+should be equal, the value <see cref="P:ACadSharp.Objects.MultiLeaderObjectContextData.ArrowheadSize" /> is
 assumed to be used.
 </para>
 

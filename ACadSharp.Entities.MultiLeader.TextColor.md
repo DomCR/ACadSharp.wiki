@@ -7,8 +7,8 @@ when the <see cref="F:ACadSharp.Entities.MultiLeaderPropertyOverrideFlags.TextCo
 
 ## Remarks
 
-This property is also exposed by the <see cref="T:ACadSharp.Objects.MultiLeaderAnnotContext" /> class. Values
-should be equal, the value <see cref="P:ACadSharp.Objects.MultiLeaderAnnotContext.TextColor" /> is
+This property is also exposed by the <see cref="T:ACadSharp.Objects.MultiLeaderObjectContextData" /> class. Values
+should be equal, the value <see cref="P:ACadSharp.Objects.MultiLeaderObjectContextData.TextColor" /> is
 assumed to be used.
 
 ## Definition

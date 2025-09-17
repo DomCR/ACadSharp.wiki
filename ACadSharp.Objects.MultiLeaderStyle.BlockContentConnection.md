@@ -6,7 +6,7 @@ or to the content-block base point.
 ## Remarks
 
 <para>
-This value can be overridden by the <see cref="P:ACadSharp.Objects.MultiLeaderAnnotContext.BlockContentConnection" /> property
+This value can be overridden by the <see cref="P:ACadSharp.Objects.MultiLeaderObjectContextData.BlockContentConnection" /> property
 when the <see cref="F:ACadSharp.Entities.MultiLeaderPropertyOverrideFlags.BlockContentConnection" /> flag is set in the
 <see cref="P:ACadSharp.Entities.MultiLeader.PropertyOverrideFlags" /> property.
 </para>

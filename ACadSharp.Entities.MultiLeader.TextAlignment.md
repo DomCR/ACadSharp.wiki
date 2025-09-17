@@ -10,8 +10,8 @@ DXF reference as <i>Text Aligment Type</i>.
 Available DWG and DXF sample documents saved by AutoCAD return always 0=Left.
 </para>
 <para>
-This property is also exposed by the <see cref="T:ACadSharp.Objects.MultiLeaderAnnotContext" /> class. Values
-should be equal, the value <see cref="P:ACadSharp.Objects.MultiLeaderAnnotContext.TextAlignment" /> is
+This property is also exposed by the <see cref="T:ACadSharp.Objects.MultiLeaderObjectContextData" /> class. Values
+should be equal, the value <see cref="P:ACadSharp.Objects.MultiLeaderObjectContextData.TextAlignment" /> is
 assumed to be used.
 </para>
 

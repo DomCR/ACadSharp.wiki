@@ -12,9 +12,9 @@ This property defines whether the leaders attach to the left/right of the conten
 or attach to the top/bottom.
 </para><para>
 The value for all leader lines can be overridden for each individual leader line by the
-<see cref="P:ACadSharp.Objects.MultiLeaderAnnotContext.LeaderRoot.TextAttachmentDirection" /> property when the
+<see cref="P:ACadSharp.Objects.MultiLeaderObjectContextData.LeaderRoot.TextAttachmentDirection" /> property when the
 <see cref="F:ACadSharp.Entities.MultiLeaderPropertyOverrideFlags.TextAttachmentDirection" /> flag is set in the
-<see cref="P:ACadSharp.Objects.MultiLeaderAnnotContext.LeaderLine.OverrideFlags" /> property.
+<see cref="P:ACadSharp.Objects.MultiLeaderObjectContextData.LeaderLine.OverrideFlags" /> property.
 </para>
 
 ## Definition

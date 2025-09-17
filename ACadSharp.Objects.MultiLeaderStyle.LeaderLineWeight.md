@@ -10,9 +10,9 @@ This value can be overridden by the <see cref="P:ACadSharp.Entities.MultiLeader.
 <see cref="P:ACadSharp.Entities.MultiLeader.PropertyOverrideFlags" /> property.
 </para><para>
 The value for all leader lines can be overridden for each individual leader line by the
-<see cref="P:ACadSharp.Objects.MultiLeaderAnnotContext.LeaderLine.LineWeight" /> property when the
+<see cref="P:ACadSharp.Objects.MultiLeaderObjectContextData.LeaderLine.LineWeight" /> property when the
 <see cref="F:ACadSharp.Objects.LeaderLinePropertOverrideFlags.LineWeight" /> flag is set in the 
-<see cref="P:ACadSharp.Objects.MultiLeaderAnnotContext.LeaderLine.OverrideFlags" /> property.
+<see cref="P:ACadSharp.Objects.MultiLeaderObjectContextData.LeaderLine.OverrideFlags" /> property.
 </para>
 
 ## Definition

@@ -7,7 +7,7 @@ attached to the bottom of the text label.
 ## Remarks
 
 <para>
-This value can be overridden by the <see cref="P:ACadSharp.Objects.MultiLeaderAnnotContext.TextBottomAttachment" /> property
+This value can be overridden by the <see cref="P:ACadSharp.Objects.MultiLeaderObjectContextData.TextBottomAttachment" /> property
 when the <see cref="F:ACadSharp.Entities.MultiLeaderPropertyOverrideFlags.TextBottomAttachment" /> flag is set in the
 <see cref="P:ACadSharp.Entities.MultiLeader.PropertyOverrideFlags" /> property.
 </para><para>

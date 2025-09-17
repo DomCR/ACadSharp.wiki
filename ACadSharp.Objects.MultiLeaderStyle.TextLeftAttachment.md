@@ -7,7 +7,7 @@ attached to the left side of the text label.
 ## Remarks
 
 <para>
-This value can be overridden by the <see cref="P:ACadSharp.Objects.MultiLeaderAnnotContext.TextLeftAttachment" /> property
+This value can be overridden by the <see cref="P:ACadSharp.Objects.MultiLeaderObjectContextData.TextLeftAttachment" /> property
 when the <see cref="F:ACadSharp.Entities.MultiLeaderPropertyOverrideFlags.TextLeftAttachment" /> flag is set in the
 <see cref="P:ACadSharp.Entities.MultiLeader.PropertyOverrideFlags" /> property.
 </para><para>
