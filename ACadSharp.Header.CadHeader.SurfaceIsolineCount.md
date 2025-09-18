@@ -20,3 +20,7 @@ public Int16 SurfaceIsolineCount { get; set; }
 
 Int16
 
+## Value
+
+Valid values are from 0 to 2047.
+

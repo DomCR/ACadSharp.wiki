@@ -23,5 +23,5 @@ Double
 
 ## Value
 
-Valid values are from 1 to 30
+Valid values are from 1 to 30.
 

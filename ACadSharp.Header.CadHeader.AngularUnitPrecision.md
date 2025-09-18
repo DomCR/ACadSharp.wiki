@@ -21,3 +21,7 @@ public Int16 AngularUnitPrecision { get; set; }
 
 Int16
 
+## Value
+
+Valid values are from 0 to 8.
+

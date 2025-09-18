@@ -20,3 +20,7 @@ public Int16 TextQuality { get; set; }
 
 Int16
 
+## Value
+
+Valid values are from 1 to 100.
+
