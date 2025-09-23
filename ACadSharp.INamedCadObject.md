@@ -1,6 +1,6 @@
 # INamedCadObject Class
 
-Defines a CadObject with a unique name
+Defines a CadObject with a unique name.
 
 ## Definition
 
