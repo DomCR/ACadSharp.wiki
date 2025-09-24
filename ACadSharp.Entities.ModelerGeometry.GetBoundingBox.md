@@ -4,7 +4,7 @@ Gets the bounding box aligned with the axis XYZ that occupies this entity.
 
 ## Definition
 
-**Namespace:** [ACadSharp.Entities.Solid3D](ACadSharp.Entities.Solid3D)
+**Namespace:** [ACadSharp.Entities.ModelerGeometry](ACadSharp.Entities.ModelerGeometry)
 
 **C#**
 

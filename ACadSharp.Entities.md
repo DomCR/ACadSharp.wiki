@@ -14,6 +14,7 @@
 | [BackgroundFillFlags](ACadSharp.Entities.BackgroundFillFlags) | Represents a background fill flags | 
 | [BlockContentConnectionType](ACadSharp.Entities.BlockContentConnectionType) | The values of this enum indicate how the multileader connects to the content block. | 
 | [BoundaryPathFlags](ACadSharp.Entities.BoundaryPathFlags) | Defines the boundary path type of the hatch. | 
+| [CadBody](ACadSharp.Entities.CadBody) | Represents a <see cref="T:ACadSharp.Entities.CadBody" /> entity. | 
 | [CadWipeoutBase](ACadSharp.Entities.CadWipeoutBase) | Common base class for <see cref="T:ACadSharp.Entities.RasterImage" /> and <see cref="T:ACadSharp.Entities.Wipeout" />. | 
 | [Circle](ACadSharp.Entities.Circle) | Represents a <see cref="T:ACadSharp.Entities.Circle" /> entity. | 
 | [ClipMode](ACadSharp.Entities.ClipMode) | Represents the clip mode. | 
@@ -60,6 +61,7 @@
 | [MLine](ACadSharp.Entities.MLine) | Represents a <see cref="T:ACadSharp.Entities.MLine" /> entity. | 
 | [MLineFlags](ACadSharp.Entities.MLineFlags) | Flags (bit-coded values) | 
 | [MLineJustification](ACadSharp.Entities.MLineJustification) | Justification | 
+| [ModelerGeometry](ACadSharp.Entities.ModelerGeometry) | Represents a <see cref="T:ACadSharp.Entities.ModelerGeometry" /> entity. | 
 | [MText](ACadSharp.Entities.MText) | Represents a <see cref="T:ACadSharp.Entities.MText" /> entity. | 
 | [MultiLeader](ACadSharp.Entities.MultiLeader) | Represents a <see cref="T:ACadSharp.Entities.MultiLeader" /> entity. | 
 | [MultiLeaderPropertyOverrideFlags](ACadSharp.Entities.MultiLeaderPropertyOverrideFlags) |  | 
@@ -73,12 +75,13 @@
 | [ProxyEntity](ACadSharp.Entities.ProxyEntity) | Represents a <see cref="T:ACadSharp.Entities.ProxyEntity" /> entity. | 
 | [RasterImage](ACadSharp.Entities.RasterImage) | Represents a <see cref="T:ACadSharp.Entities.RasterImage" /> entity. | 
 | [Ray](ACadSharp.Entities.Ray) | Represents a <see cref="T:ACadSharp.Entities.Ray" /> entity. | 
+| [Region](ACadSharp.Entities.Region) | Represents a <see cref="T:ACadSharp.Entities.Region" /> entity. | 
 | [Seqend](ACadSharp.Entities.Seqend) | Represents a <see cref="T:ACadSharp.Entities.Seqend" /> entity | 
 | [ShadowMode](ACadSharp.Entities.ShadowMode) |  | 
 | [Shape](ACadSharp.Entities.Shape) | Represents a <see cref="T:ACadSharp.Entities.Shape" /> entity. | 
 | [SmoothSurfaceType](ACadSharp.Entities.SmoothSurfaceType) | Curves and smooth surface type. | 
 | [Solid](ACadSharp.Entities.Solid) | Represents a <see cref="T:ACadSharp.Entities.Solid" /> entity. | 
-| [Solid3D](ACadSharp.Entities.Solid3D) | Represents a <see cref="T:ACadSharp.Entities.Solid" /> entity. | 
+| [Solid3D](ACadSharp.Entities.Solid3D) | Represents a <see cref="T:ACadSharp.Entities.Solid3D" /> entity. | 
 | [Spline](ACadSharp.Entities.Spline) | Represents a <see cref="T:ACadSharp.Entities.Spline" /> entity. | 
 | [SplineFlags](ACadSharp.Entities.SplineFlags) | Defines the spline flags. | 
 | [SplineFlags1](ACadSharp.Entities.SplineFlags1) | Defines the spline flags1. | 

@@ -1,11 +1,11 @@
 # Solid3D Class
 
-Represents a <see cref="T:ACadSharp.Entities.Solid" /> entity.
+Represents a <see cref="T:ACadSharp.Entities.Solid3D" /> entity.
 
 ## Remarks
 
 Object name <see cref="F:ACadSharp.DxfFileToken.Entity3DSolid" /> <br />
-Dxf class name <see cref="F:ACadSharp.DxfSubclassMarker.ModelerGeometry" />
+Dxf class name <see cref="F:ACadSharp.DxfSubclassMarker.Solid3D" />
 
 ## Definition
 
@@ -26,11 +26,4 @@ public class Solid3D
 | `String` | [ObjectName](ACadSharp.Entities.Solid3D.ObjectName) |  | 
 | `ObjectType` | [ObjectType](ACadSharp.Entities.Solid3D.ObjectType) |  | 
 | `String` | [SubclassMarker](ACadSharp.Entities.Solid3D.SubclassMarker) |  | 
-
-## Methods
-
-| Returns | Name | Summary | 
-| :-: | :- | :- | 
-| `Void` | [ApplyTransform(CSMath.Transform)](ACadSharp.Entities.Solid3D.ApplyTransform(CSMath.Transform)) |  | 
-| `BoundingBox` | [GetBoundingBox](ACadSharp.Entities.Solid3D.GetBoundingBox) | Gets the bounding box aligned with the axis XYZ that occupies this entity. | 
 

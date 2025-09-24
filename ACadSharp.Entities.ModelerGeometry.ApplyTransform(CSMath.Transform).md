@@ -4,7 +4,7 @@
 
 ## Definition
 
-**Namespace:** [ACadSharp.Entities.Solid3D](ACadSharp.Entities.Solid3D)
+**Namespace:** [ACadSharp.Entities.ModelerGeometry](ACadSharp.Entities.ModelerGeometry)
 
 **C#**
 
