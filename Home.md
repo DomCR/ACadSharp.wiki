@@ -1,6 +1,6 @@
 # ACadSharp
 
-ACadSharp 3.2.8 Library
+ACadSharp 3.2.9 Library
 
 C# library to read/write cad files like dxf/dwg.
 
@@ -220,6 +220,7 @@ relative to the landing point. |
 | Name | Summary | 
 | :- | :- | 
 | [CadObjectExtensions](ACadSharp.Extensions.CadObjectExtensions) |  | 
+| [INamedCadObjectExtensions](ACadSharp.Extensions.INamedCadObjectExtensions) |  | 
 | [UnitExtensions](ACadSharp.Extensions.UnitExtensions) |  | 
 
 
